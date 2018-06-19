@@ -43,5 +43,27 @@ Direct
 <https://example.org/objects/1> skos:note "Lorem Ipsum Bacon" .
 ```
 
+### Role
+
+Minted
+```ttl
+<https://example.org/objects/1> relators:art <http://www.example.org/names/1> ;
+				relators:ltg <http://www.example.org/names/1> .
+<http://www.example.org/names/1> a foaf:Person ;
+				     foaf:name "Bellows, George" ;
+				     skos:exactMatch <http://id.loc.gov/rwo/agents/n50007142> 
+```
+
+Direct
+```ttl
+<https://example.org/objects/1> relators:pht "Walsh, Brenda" .
+```
+
+### License
+
+```ttl
+<https://example.org/objects/1> edm:rights <https://creativecommons.org/licenses/by-nc-nd/4.0/> .
+```
+
 Other resources:
 * https://www.loc.gov/bibframe/docs/pdf/bf2-titles-march2017.pdf

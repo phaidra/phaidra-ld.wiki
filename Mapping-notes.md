@@ -65,11 +65,15 @@ Direct
 <https://example.org/objects/1> edm:rights <https://creativecommons.org/licenses/by-nc-nd/4.0/> .
 ```
 
-Other resources:
-* https://www.loc.gov/bibframe/docs/pdf/bf2-titles-march2017.pdf
 
-Namespaces:
-	
+### Type of resource
+```ttl
+<https://example.org/objects/1> dcterms:type <http://purl.org/coar/resource_type/c_ddb1>
+
+<https://example.org/objects/2> dcterms:type <http://id.loc.gov/vocabulary/resourceTypes/img>
+```
+
+#### Namespaces:	
 
 | Vocabulary Name        | Abbreviation           | Vocabulary URL  |
 | ------------- | ------------- | ----- |
@@ -94,3 +98,6 @@ Namespaces:
 | SKOS Simple Knowledge Organization System | skos | http://www.w3.org/2004/02/skos/core# |
 | SKOS Simple Knowledge Organization System eXtension for Labels | skosxl | http://www.w3.org/2008/05/skos-xl |
 | Standard Identifiers Scheme | identifiers | http://id.loc.gov/vocabulary/identifiers |
+
+#### Other resources:
+* https://www.loc.gov/bibframe/docs/pdf/bf2-titles-march2017.pdf

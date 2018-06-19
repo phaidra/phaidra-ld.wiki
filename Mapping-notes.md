@@ -67,6 +67,9 @@ Direct
 
 
 ### Type of resource
+
+see also [COAR Resource Type Vocabulary](http://vocabularies.coar-repositories.org/documentation/resource_types/)
+
 ```ttl
 <https://example.org/objects/1> dcterms:type <http://purl.org/coar/resource_type/c_ddb1>
 

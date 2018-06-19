@@ -67,3 +67,30 @@ Direct
 
 Other resources:
 * https://www.loc.gov/bibframe/docs/pdf/bf2-titles-march2017.pdf
+
+Namespaces:
+	
+
+| Vocabulary Name        | Abbreviation           | Vocabulary URL  |
+| ------------- |:-------------:| -----:|
+| BIBFRAME (v.2) | bf |	http://id.loc.gov/ontologies/bibframe/ |
+| The Bibliographic Ontology | bibo | http://purl.org/ontology/bibo/ |
+| Bibliotek-o | bib |	https://bibliotek-o.org/ |
+| Classification Schemes | classSchemes | http://id.loc.gov/vocabulary/classSchemes |
+| DBPedia Ontology | dbo | http://dbpedia.org/ontology/  |
+| Dublin Core Metadata Element Set, Version 1.1 | dce |	http://purl.org/dc/elements/1.1/ |
+| DCMI Metadata Terms | dcterms | http://purl.org/dc/terms/ |
+| DCMI Type Vocabulary | dcmitype | http://dublincore.org/documents/2000/07/11/dcmi-type-vocabulary/# |
+| EBUCore | ebucore | https://www.ebu.ch/metadata/ontologies/ebucore/ebucore# |
+| Europeana Data Model | edm | http://www.europeana.eu/schemas/edm/ |
+| FOAF (Friend of a Friend) | foaf | http://xmlns.com/foaf/spec/# |
+| OpaqueNamespace  | opaque | http://opaquenamespace.org/ [might change]  |
+| Portland Common Data Model | pcdm |	http://pcdm.org/models# |
+| RDA Unconstrained | rdau | http://rdaregistry.info/Elements/u/# |
+| The RDF Concepts Vocabulary (RDF) | rdf | http://www.w3.org/1999/02/22-rdf-syntax-ns# |
+| RDF Schema 1.1 | rdfs | https://www.w3.org/TR/rdf-schema/ |
+| MARC Code List for Relators | relators | http://id.loc.gov/vocabulary/relators |
+| Schema.org | schema |	http://schema.org/ |
+| SKOS Simple Knowledge Organization System | skos | http://www.w3.org/2004/02/skos/core# |
+| SKOS Simple Knowledge Organization System eXtension for Labels | skosxl | http://www.w3.org/2008/05/skos-xl |
+| Standard Identifiers Scheme | identifiers | http://id.loc.gov/vocabulary/identifiers |

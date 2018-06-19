@@ -72,7 +72,7 @@ Namespaces:
 	
 
 | Vocabulary Name        | Abbreviation           | Vocabulary URL  |
-| ------------- |:-------------:| -----:|
+| ------------- | ------------- | ----- |
 | BIBFRAME (v.2) | bf |	http://id.loc.gov/ontologies/bibframe/ |
 | The Bibliographic Ontology | bibo | http://purl.org/ontology/bibo/ |
 | Bibliotek-o | bib |	https://bibliotek-o.org/ |

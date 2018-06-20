@@ -72,8 +72,6 @@ see also [COAR Resource Type Vocabulary](http://vocabularies.coar-repositories.o
 
 ```ttl
 <https://example.org/objects/1> dcterms:type <http://purl.org/coar/resource_type/c_ddb1>
-
-<https://example.org/objects/2> dcterms:type <http://id.loc.gov/vocabulary/resourceTypes/img>
 ```
 
 #### Namespaces:	

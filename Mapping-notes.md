@@ -47,9 +47,9 @@ Direct
 
 Minted
 ```ttl
-<https://example.org/objects/1> relators:art <http://www.example.org/names/1> ;
-				relators:ltg <http://www.example.org/names/1> .
-<http://www.example.org/names/1> a foaf:Person ;
+<https://example.org/objects/1> relators:art <http://example.org/names/1> ;
+				relators:ltg <http://example.org/names/1> .
+<http://example.org/names/1> a foaf:Person ;
 				     foaf:name "Bellows, George" ;
 				     skos:exactMatch <http://id.loc.gov/rwo/agents/n50007142> 
 ```

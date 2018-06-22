@@ -101,6 +101,7 @@ see also [COAR Resource Type Vocabulary](http://vocabularies.coar-repositories.o
   "bf:note": [
     {
       "@type": "bf:Note",
+      "@language": "deu",
       "rdfs:label": "Lorem Impsum"
     },
     {

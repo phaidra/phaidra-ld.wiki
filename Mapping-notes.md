@@ -79,40 +79,45 @@ see also [COAR Resource Type Vocabulary](http://vocabularies.coar-repositories.o
 
 ```json
 {
-	"@context": {
-		"bf": "http://id.loc.gov/ontologies/bibframe/",
-		"dce": "http://purl.org/dc/elements/1.1/",
-		"rdfs": "https://www.w3.org/TR/rdf-schema/",
-		"dcterms": "http://purl.org/dc/terms/",
-		"skos": "http://www.w3.org/2004/02/skos/core#",
-		"relators": "http://id.loc.gov/vocabulary/relators",
-		"foaf": "http://xmlns.com/foaf/spec/#",
-		"edm": "http://www.europeana.eu/schemas/edm/"
-	},
-	"dce.title": [{
-		"@type": "bf:Title",
-		"rdfs:label": "Blabla : Subla",
-		"@language": "deu",
-		"bf:mainTitle": "Blabla",
-		"bf:subtitle": "Subla"
-	}],
-	"bf:note": [{
-			"@type": "bf:Note",
-			"rdfs:label": "Lorem Impsum"
-		},
-		{
-			"@type": "bf:Note",
-			"rdfs:label": "XA-1234",
-			"bf:noteType": "signature"
-		}
-	],
-	"relators:aut": [{
-		"@type": "foaf:Person",
-		"foaf:firstName": "Brenda",
-		"foaf:surname": "Walsh"
-	}],
-	"edm:rights": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-	"dcterms:type": "http://purl.org/coar/resource_type/c_ecc8"
+  "@context": {
+    "bf": "http://id.loc.gov/ontologies/bibframe/",
+    "dce": "http://purl.org/dc/elements/1.1/",
+    "rdfs": "https://www.w3.org/TR/rdf-schema/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "relators": "http://id.loc.gov/vocabulary/relators",
+    "foaf": "http://xmlns.com/foaf/spec/#",
+    "edm": "http://www.europeana.eu/schemas/edm/"
+  },
+  "dce.title": [
+    {
+      "@type": "bf:Title",
+      "rdfs:label": "Blabla : Subla",
+      "@language": "deu",
+      "bf:mainTitle": "Blabla",
+      "bf:subtitle": "Subla"
+    }
+  ],
+  "bf:note": [
+    {
+      "@type": "bf:Note",
+      "rdfs:label": "Lorem Impsum"
+    },
+    {
+      "@type": "bf:Note",
+      "rdfs:label": "XA-1234",
+      "bf:noteType": "signature"
+    }
+  ],
+  "relators:aut": [
+    {
+      "@type": "foaf:Person",
+      "foaf:firstName": "Brenda",
+      "foaf:surname": "Walsh"
+    }
+  ],
+  "edm:rights": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "dcterms:type": "http://purl.org/coar/resource_type/c_ecc8"
 }
 ```
 

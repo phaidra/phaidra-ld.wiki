@@ -50,7 +50,8 @@ Minted
 <https://example.org/objects/1> relators:art <http://example.org/names/1> ;
 				relators:ltg <http://example.org/names/1> .
 <http://example.org/names/1> a foaf:Person ;
-				     foaf:name "Bellows, George" ;
+				     foaf:firstName "George" ;
+                                     foaf:surname "Bellows";
 				     skos:exactMatch <http://id.loc.gov/rwo/agents/n50007142> 
 ```
 

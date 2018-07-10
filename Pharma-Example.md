@@ -43,8 +43,8 @@ o:1 (Container)
   ],
   "edm:rights": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
   "dcterms:type": "http://purl.org/coar/resource_type/c_1843",
-  "pcdm:hasMember: "https://phaidra.univie.ac.at/o:2",
-  "pcdm:hasMember: "https://phaidra.univie.ac.at/o:3",
+  "pcdm:hasMember": "https://phaidra.univie.ac.at/o:2",
+  "pcdm:hasMember": "https://phaidra.univie.ac.at/o:3",
   "dcterms:subject": "http://purl.obolibrary.org/obo/MONDO_0001657"
 }
 ```

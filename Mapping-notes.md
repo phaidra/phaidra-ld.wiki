@@ -132,6 +132,12 @@ see [VRA Core](http://www.core.vraweb.org/)
 
 ```
 
+### Georeferencing
+
+```json
+"dce:coverage": "http://vocab.getty.edu/tgn/7003182"
+```
+
 ## JSON-LD example
 
 ```json

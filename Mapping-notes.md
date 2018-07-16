@@ -94,6 +94,44 @@ see also [COAR Resource Type Vocabulary](http://vocabularies.coar-repositories.o
 "dcterms:type": "http://purl.org/coar/resource_type/c_ecc8"
 ```
 
+### Analogue image data
+
+see [VRA Core](http://www.core.vraweb.org/)
+* [imageOf example](http://core.vraweb.org/examples/html/example029_full.html)
+* [TTL example](https://github.com/mixterj/VRA-RDF-Project/blob/master/data/sample/ttl/record2.ttl)
+
+
+```json
+"opaque:digitalOrigin": [
+  {
+    "@value": "reformatted digital"
+  }
+],
+"vra:imageOf": [
+  {
+    "@type": "vra:Work",
+    "vra:hasTechnique": "http://vocab.getty.edu/aat/300162056",
+    "vra:height": {
+      "@type": "vra:QuantitativeValue",
+      "vra:unitCode": "CMT",
+      "vra:value": "10"
+    },
+    "vra:width": {
+      "@type": "vra:QuantitativeValue",
+      "vra:unitCode": "CMT",
+      "vra:value": "13"
+    },
+    "vra:hasInscription": {
+      "@type": "vra:Inscription",
+      "vra:text": {
+        "@value": "Whatever is written on the photography"
+      }
+    }
+  }
+]
+
+```
+
 ## JSON-LD example
 
 ```json

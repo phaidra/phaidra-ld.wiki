@@ -24,11 +24,6 @@ Main resources:
       "@type": "bf:Note",
       "@language": "deu",
       "rdfs:label": "Description here"
-    },
-    {
-      "@type": "bf:Note",
-      "rdfs:label": "Dr. F. Dörbeck",
-      "bf:noteType": "signature"
     }
 ]
 ```

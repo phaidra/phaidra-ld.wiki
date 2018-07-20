@@ -45,9 +45,9 @@ Personal
 ```json
 "relators:aut": [
     {
-      "@type": "foaf:Person",
-      "foaf:firstName": "Brenda",
-      "foaf:surname": "Walsh"
+      "@type": "schema:Person",
+      "schema:givenName": "Brenda",
+      "schema:familyName": "Walsh"
     }
   ]
 ```
@@ -56,8 +56,8 @@ Corporate
 ```json
 "relators:aut": [
     {
-      "@type": "foaf:Organization",
-      "foaf:name": "University of Vienna"
+      "@type": "schema:Organization",
+      "schema:name": "University of Vienna"
     }
   ]
 ```
@@ -66,9 +66,9 @@ With ID
 ```json
 "relators:aut": [
     {
-      "@type": "foaf:Person",
-      "foaf:firstName": "Brenda",
-      "foaf:surname": "Walsh",
+      "@type": "schema:Person",
+      "schema:givenName": "Brenda",
+      "schema:familyName": "Walsh"
       "skos:exactMatch": "http://id.loc.gov/rwo/agents/n50007142"
     }
   ]

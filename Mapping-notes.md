@@ -170,9 +170,9 @@ see [VRA Core](http://www.core.vraweb.org/)
   ],
   "relators:aut": [
     {
-      "@type": "foaf:Person",
-      "foaf:firstName": "Brenda",
-      "foaf:surname": "Walsh"
+      "@type": "schema:Person",
+      "schema:givenName": "Brenda",
+      "schema:familyName": "Walsh"
     }
   ],
   "edm:rights": "https://creativecommons.org/licenses/by-nc-nd/4.0/",

@@ -115,7 +115,10 @@ Subject
   },
   {
    "@type":"mynamespace:MyAnimals",
-   "rdfs:label": "My unicorn"
+   "skos:prefLabel": {
+     "@value": "My Unicorn",
+     "@language": "eng"
+   }
   }
 ]
 ```

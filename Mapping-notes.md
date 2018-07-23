@@ -80,7 +80,6 @@ With ID
 "edm:rights": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
 ```
 
-
 ### Type of resource
 
 see also [COAR Resource Type Vocabulary](http://vocabularies.coar-repositories.org/documentation/resource_types/)
@@ -88,6 +87,43 @@ see also [COAR Resource Type Vocabulary](http://vocabularies.coar-repositories.o
 ```ttl
 "dcterms:type": "http://purl.org/coar/resource_type/c_ecc8"
 ```
+
+### Subject / Classification
+
+Subject
+```ttl
+"dcterms:subject": [
+  {
+   "@type":"skos:Concept",
+   "skos:prefLabel": {
+     "@value": "crows",
+     "@language": "eng"
+   },
+   "skos:prefLabel": {
+     "@value": "krähen",
+     "@language": "deu"
+   },
+   "rdfs:label": {
+     "@value": "crows--corvids--birds--animals",
+     "@language": "eng"
+   },
+   "rdfs:label": {
+     "@value": "krähen--rabenvögel--vögel--tiere",
+     "@language": "eng"
+   },
+   "skos:exactMatch": "https://gd.eppo.int/taxon/1CORVG"
+  },
+  {
+   "@type":"mynamespace:MyAnimals",
+   "rdfs:label": "My unicorn"
+  }
+]
+```
+
+Spatial
+Temporal
+Coverage
+schema:temporalCoverage
 
 ### Analogue image data
 

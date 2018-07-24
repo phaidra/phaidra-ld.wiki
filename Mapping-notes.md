@@ -9,9 +9,14 @@ Main resources:
 "dce.title": [
     {
       "@type": "bf:Title",
-      "@language": "deu",
-      "bf:mainTitle": "This is the main title",
-      "bf:subtitle": "This is subtitle"
+      "bf:mainTitle": {
+        "@value": "This is the main title",
+        "@language": "deu"
+      }
+      "bf:subtitle": : {
+        "@value": "This is subtitle",
+        "@language": "deu"
+      }
     }
 ]
 ```
@@ -22,8 +27,10 @@ Main resources:
 "bf:note": [
     {
       "@type": "bf:Note",
-      "@language": "deu",
-      "rdfs:label": "Description here"
+      "rdfs:label": {
+        "@value": "This is description",
+        "@language": "deu"
+      }
     }
 ]
 ```
@@ -33,7 +40,9 @@ Main resources:
 "bf:note": [
     {
       "@type": "bf:Note",
-      "rdfs:label": "From the collection of Dr. X. Y. [blue, round]",
+      "rdfs:label": {
+         "@value": "From the collection of Dr. X. Y. [blue, round]"
+      }
       "bf:noteType": "stamp"
     }
 ]
@@ -57,7 +66,9 @@ Corporate
 "relators:aut": [
     {
       "@type": "schema:Organization",
-      "schema:name": "University of Vienna"
+      "schema:name": {
+        "@value": "University of Vienna"
+      }
     }
   ]
 ```

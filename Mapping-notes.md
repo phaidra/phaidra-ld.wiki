@@ -86,7 +86,7 @@ With ID
         "@value": "Brenda"
       },
       "schema:familyName": {
-        "@value: "Walsh"
+        "@value": "Walsh"
       },
       "skos:exactMatch": "http://id.loc.gov/rwo/agents/n50007142"
     }

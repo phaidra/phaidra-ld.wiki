@@ -55,8 +55,12 @@ Personal
 "relators:aut": [
     {
       "@type": "schema:Person",
-      "schema:givenName": "Brenda",
-      "schema:familyName": "Walsh"
+      "schema:givenName": {
+        "@value": "Brenda"
+      },
+      "schema:familyName": {
+        "@value: "Walsh"
+      }
     }
   ]
 ```
@@ -78,8 +82,12 @@ With ID
 "relators:aut": [
     {
       "@type": "schema:Person",
-      "schema:givenName": "Brenda",
-      "schema:familyName": "Walsh",
+      "schema:givenName": {
+        "@value": "Brenda"
+      },
+      "schema:familyName": {
+        "@value: "Walsh"
+      },
       "skos:exactMatch": "http://id.loc.gov/rwo/agents/n50007142"
     }
   ]

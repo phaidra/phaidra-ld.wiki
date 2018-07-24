@@ -13,7 +13,7 @@ Main resources:
         "@value": "This is the main title",
         "@language": "deu"
       }
-      "bf:subtitle": : {
+      "bf:subtitle": {
         "@value": "This is subtitle",
         "@language": "deu"
       }

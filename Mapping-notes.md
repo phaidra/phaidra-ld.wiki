@@ -191,7 +191,7 @@ see [VRA Core](http://www.core.vraweb.org/)
 "dce:coverage": "http://vocab.getty.edu/tgn/7003182"
 ```
 
-## JSON-LD example
+## JSON-LD context example
 
 ```json
 {
@@ -204,37 +204,7 @@ see [VRA Core](http://www.core.vraweb.org/)
     "relators": "http://id.loc.gov/vocabulary/relators",
     "foaf": "http://xmlns.com/foaf/spec/#",
     "edm": "http://www.europeana.eu/schemas/edm/"
-  },
-  "dce.title": [
-    {
-      "@type": "bf:Title",
-      "rdfs:label": "Blabla : Subla",
-      "@language": "deu",
-      "bf:mainTitle": "Blabla",
-      "bf:subtitle": "Subla"
-    }
-  ],
-  "bf:note": [
-    {
-      "@type": "bf:Note",
-      "@language": "deu",
-      "rdfs:label": "Lorem Impsum"
-    },
-    {
-      "@type": "bf:Note",
-      "rdfs:label": "XA-1234",
-      "bf:noteType": "signature"
-    }
-  ],
-  "relators:aut": [
-    {
-      "@type": "schema:Person",
-      "schema:givenName": "Brenda",
-      "schema:familyName": "Walsh"
-    }
-  ],
-  "edm:rights": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-  "dcterms:type": "http://purl.org/coar/resource_type/c_ecc8"
+  }
 }
 ```
 

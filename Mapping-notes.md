@@ -59,7 +59,7 @@ Personal
         "@value": "Brenda"
       },
       "schema:familyName": {
-        "@value: "Walsh"
+        "@value": "Walsh"
       }
     }
   ]

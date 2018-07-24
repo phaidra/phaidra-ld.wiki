@@ -42,7 +42,7 @@ Main resources:
       "@type": "bf:Note",
       "rdfs:label": {
          "@value": "From the collection of Dr. X. Y. [blue, round]"
-      }
+      },
       "bf:noteType": "stamp"
     }
 ]

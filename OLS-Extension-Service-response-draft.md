@@ -171,7 +171,7 @@
 }
 ```
 
-### GET http://oes.example.com/children?uri=https%3A%2F%2Fsomeontology%2Ftaxon%2Fviennacity
+### GET http://oes.example.com/children?uri=https%3A%2F%2Fsomeontology%2Ftaxon%2Faustria
 
 ```json
 {
@@ -179,14 +179,14 @@
     "sot": "https://someonotoly/types/"
   },
   "@type":"sot:City",
-  "skos:exactMatch": "https://someontology/taxon/viennacity",
+  "skos:exactMatch": "https://someontology/taxon/austria",
   "skos:prefLabel": [
     {
-        "@value": "Vienna",
+        "@value": "Austria",
         "@language": "eng"
     },
     {
-        "@value": "Wien",
+        "@value": "Österreich",
         "@language": "deu"
     }
   ],

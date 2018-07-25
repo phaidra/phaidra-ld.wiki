@@ -170,4 +170,55 @@
 }
 ```
 
-### GET http://oes.example.com/someontology/austria
+### GET http://oes.example.com/children?uri=https%3A%2F%2Fsomeontology%2Ftaxon%2Fviennacity
+
+```json
+{
+  "@context": {
+    "sot": "https://someonotoly/types/"
+  },
+  "@type":"sot:City",
+  "skos:exactMatch": "https://someontology/taxon/viennacity",
+  "skos:prefLabel": [
+    {
+        "@value": "Vienna",
+        "@language": "eng"
+    },
+    {
+        "@value": "Wien",
+        "@language": "deu"
+    }
+  ],
+  "skos:narrower": [
+    {
+      "@type":"sot:State",
+      "skos:exactMatch": "https://someontology/taxon/viennastate",
+      "skos:prefLabel": [
+        {
+          "@value": "Vienna",
+          "@language": "eng"
+        },
+        {
+          "@value": "Wien",
+          "@language": "deu"
+        }
+      ]
+    },
+    {
+      "@type":"sot:State",
+      "skos:exactMatch": "https://someontology/taxon/loweraustriastate",
+      "skos:prefLabel": [
+        {
+          "@value": "Lower Autria",
+          "@language": "eng"
+        },
+        {
+          "@value": "Niederösterreich",
+          "@language": "deu"
+        }
+      ]
+    },
+    ...
+  ]
+}
+```

@@ -114,22 +114,26 @@ Subject
 "dcterms:subject": [
   {
    "@type":"skos:Concept",
-   "skos:prefLabel": {
-     "@value": "crows",
-     "@language": "eng"
-   },
-   "skos:prefLabel": {
-     "@value": "krähen",
-     "@language": "deu"
-   },
-   "rdfs:label": {
-     "@value": "crows--corvids--birds--animals",
-     "@language": "eng"
-   },
-   "rdfs:label": {
-     "@value": "krähen--rabenvögel--vögel--tiere",
-     "@language": "eng"
-   },
+   "skos:prefLabel": [
+     {
+       "@value": "crows",
+       "@language": "eng"
+     },
+     {
+       "@value": "krähen",
+       "@language": "deu"
+     }
+   ],
+   "rdfs:label": [
+     {
+       "@value": "crows--corvids--birds--animals",
+       "@language": "eng"
+     },
+     {
+       "@value": "krähen--rabenvögel--vögel--tiere",
+       "@language": "eng"
+     }
+   ],
    "skos:exactMatch": "https://gd.eppo.int/taxon/1CORVG"
   },
   {

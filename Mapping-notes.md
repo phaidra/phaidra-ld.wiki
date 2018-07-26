@@ -151,9 +151,18 @@ Subject
 ```
 
 Spatial
+```json
+
+```
+
 Temporal
-Coverage
-schema:temporalCoverage
+```json
+"schema:temporalCoverage": [
+  {
+    "@value": "1880/1889"
+  }
+]
+```
 
 ### Analogue image data
 

@@ -200,7 +200,7 @@ see [VRA Core](http://www.core.vraweb.org/)
 
 ```json
 "dcterms:spatial": {
-  "@type": "http://schema.org/GeoCoordinates",
+  "@type": "schema:GeoCoordinates",
   "skos:exactMatch": [
     "http://vocab.getty.edu/tgn/7003182"
   ],
@@ -214,18 +214,8 @@ see [VRA Core](http://www.core.vraweb.org/)
        "@value": "Gloggnitz--Niederösterreich--Österreich--Europe--World"
     } 
   ],
-  "http://schema.org/latitude": [
-    {
-      "@type": "http://www.w3.org/2001/XMLSchema#decimal",
-      "@value": "47.6833"
-    }
-  ],
-  "http://schema.org/longitude": [
-    {
-      "@type": "http://www.w3.org/2001/XMLSchema#decimal",
-      "@value": "15.95"
-    }
-  ]
+  "schema:latitude": "47.6833",
+  "schema:longitude": "15.95"
 }
 ```
 

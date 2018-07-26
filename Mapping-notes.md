@@ -96,7 +96,9 @@ With ID
 ### License
 
 ```ttl
-"edm:rights": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+"edm:rights": [
+  "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+]
 ```
 
 ### Type of resource
@@ -104,7 +106,9 @@ With ID
 see also [COAR Resource Type Vocabulary](http://vocabularies.coar-repositories.org/documentation/resource_types/)
 
 ```ttl
-"dcterms:type": "http://purl.org/coar/resource_type/c_ecc8"
+"dcterms:type": [
+  "http://purl.org/coar/resource_type/c_ecc8"
+]
 ```
 
 ### Subject / Classification
@@ -192,8 +196,19 @@ see [VRA Core](http://www.core.vraweb.org/)
 ### Georeferencing
 
 ```json
-"dce:coverage": "http://vocab.getty.edu/tgn/7003182"
+"dce:coverage": [
+  "http://vocab.getty.edu/tgn/7003182"
+]
 ```
+
+### Language
+
+```json
+"dcterms:language": [
+  "http://id.loc.gov/vocabulary/iso639-2/deu"
+]
+```
+
 
 ## JSON-LD context example
 

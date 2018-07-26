@@ -152,7 +152,21 @@ Subject
 
 Spatial
 ```json
-
+"dcterms:spatial": {
+  "@type": "http://schema.org/GeoCoordinates",
+  "http://schema.org/latitude": [
+    {
+      "@type": "http://www.w3.org/2001/XMLSchema#decimal",
+      "@value": "47.6833"
+    }
+  ],
+  "http://schema.org/longitude": [
+    {
+      "@type": "http://www.w3.org/2001/XMLSchema#decimal",
+      "@value": "15.95"
+    }
+  ]
+}
 ```
 
 Temporal

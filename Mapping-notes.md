@@ -200,7 +200,7 @@ see [VRA Core](http://www.core.vraweb.org/)
 
 ```json
 "dcterms:spatial": {
-  "@type": "schema",
+  "@type": "schema:Place",
   "skos:exactMatch": [
     "http://vocab.getty.edu/tgn/7003182"
   ],

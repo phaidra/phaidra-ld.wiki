@@ -60,6 +60,12 @@ Personal
       },
       "schema:familyName": {
         "@value": "Walsh"
+      },
+      "schema:affiliation": {
+        "@type": "schema:Organization",
+        "schema:name": {
+          "@value": "University of Vienna"
+        }
       }
     }
   ]

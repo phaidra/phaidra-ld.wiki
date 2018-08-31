@@ -101,7 +101,7 @@ With ID
 
 ### License
 
-```ttl
+```json
 "edm:rights": [
   "https://creativecommons.org/licenses/by-nc-nd/4.0/"
 ]
@@ -111,7 +111,7 @@ With ID
 
 see also [COAR Resource Type Vocabulary](http://vocabularies.coar-repositories.org/documentation/resource_types/)
 
-```ttl
+```json
 "dcterms:type": [
   "http://purl.org/coar/resource_type/c_ecc8"
 ]
@@ -120,7 +120,7 @@ see also [COAR Resource Type Vocabulary](http://vocabularies.coar-repositories.o
 ### Subject / Classification
 
 Subject
-```ttl
+```json
 "dcterms:subject": [
   {
    "@type":"skos:Concept",
@@ -160,6 +160,39 @@ Temporal
 "schema:temporalCoverage": [
   {
     "@value": "1880/1889"
+  }
+]
+```
+### Funding
+
+Project
+```json
+"frapo:isOutputOf": [
+  {
+   "@type":"foaf:Project",
+   "rdfs:label": [
+     {
+       "@value": "Vom Vorbild zum Abbild",
+       "@language": "deu"
+     }
+   ],
+   "skos:exactMatch": "P25958"
+  }
+]
+```
+
+Funder
+```json
+"frapo:hasFundingAgency": [
+  {
+   "@type":"frapo:FundingAgency",
+   "rdfs:label": [
+     {
+       "@value": "Austrian Science Fund",
+       "@language": "eng"
+     }
+   ],
+   "skos:exactMatch": "http://dx.doi.org/10.13039/501100002428"
   }
 ]
 ```

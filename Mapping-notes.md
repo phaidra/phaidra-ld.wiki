@@ -284,7 +284,10 @@ see [VRA Core](http://www.core.vraweb.org/)
     "dcterms": "http://purl.org/dc/terms/",
     "skos": "http://www.w3.org/2004/02/skos/core#",
     "role": "https://phaidra.org/vocabulary/roles",
-    "edm": "http://www.europeana.eu/schemas/edm/"
+    "edm": "http://www.europeana.eu/schemas/edm/",
+    "schema": "http://schema.org/",
+    "vra": "http://purl.org/vra/",
+    "frapo": "http://purl.org/cerif/frapo/"
   }
 }
 ```

@@ -314,6 +314,7 @@ see [VRA Core](http://www.core.vraweb.org/)
 | SKOS Simple Knowledge Organization System | skos | http://www.w3.org/2004/02/skos/core# |
 | SKOS Simple Knowledge Organization System eXtension for Labels | skosxl | http://www.w3.org/2008/05/skos-xl |
 | Standard Identifiers Scheme | identifiers | http://id.loc.gov/vocabulary/identifiers |
+| The Funding, Research Administration and Projects Ontology | frapo | http://purl.org/cerif/frapo |
 
 #### Other resources:
 * https://www.loc.gov/bibframe/docs/pdf/bf2-titles-march2017.pdf

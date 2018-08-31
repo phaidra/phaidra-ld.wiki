@@ -170,12 +170,10 @@ Project
 "frapo:isOutputOf": [
   {
    "@type":"foaf:Project",
-   "rdfs:label": [
-     {
-       "@value": "Vom Vorbild zum Abbild",
-       "@language": "deu"
-     }
-   ],
+   "rdfs:label": {
+     "@value": "Vom Vorbild zum Abbild",
+     "@language": "deu"
+   },
    "skos:exactMatch": "P25958"
   }
 ]
@@ -186,12 +184,10 @@ Funder
 "frapo:hasFundingAgency": [
   {
    "@type":"frapo:FundingAgency",
-   "rdfs:label": [
-     {
-       "@value": "Austrian Science Fund",
-       "@language": "eng"
-     }
-   ],
+   "rdfs:label": {
+     "@value": "Austrian Science Fund",
+     "@language": "eng"
+   },
    "skos:exactMatch": "http://dx.doi.org/10.13039/501100002428"
   }
 ]

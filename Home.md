@@ -1,1 +1,2 @@
-Welcome to the phaidra-ld wiki!
+[[Phaidra Metadata]]
+[[Mapping notes]]

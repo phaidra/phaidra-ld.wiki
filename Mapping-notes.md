@@ -1,5 +1,3 @@
-Welcome to the phaidra-ld wiki!
-
 Main resources:
 * [Samvera MODS to RDF Working Group: MODS to RDF Mapping Recommendations](https://docs.google.com/document/d/1ffCyIirUkESLefBehafbacsLb_Rq7KJbTxxeoQCyLpw)
 

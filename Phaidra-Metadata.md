@@ -1,3 +1,7 @@
+* [An example](#an-example)
+* [Metadata types](#metadata-types)
+* [More examples](#more-examples)
+
 # An example
 
 Assume we digitized this photography:

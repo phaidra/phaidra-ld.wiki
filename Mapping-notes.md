@@ -4,7 +4,7 @@ Main resources:
 ### Title
 
 ```json
-"dce.title": [
+"dce:title": [
     {
       "@type": "bf:Title",
       "bf:mainTitle": {

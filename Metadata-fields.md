@@ -1,5 +1,13 @@
 [General](#general) 
 * [Title](#title)
+* [Description](#description)
+
+[Provenance](#provenance)
+
+[Georeference](#georeference)
+
+[Technical](#technical)
+
 [Namespaces](#namespaces) 
 
 ## General

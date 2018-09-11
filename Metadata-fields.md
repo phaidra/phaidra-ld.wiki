@@ -7,15 +7,16 @@
 [Georeference](#georeference)
 
 [Technical](#technical)
+* [Duration](#duration)
 
 [Namespaces](#namespaces) 
 
 ## General
+
 ### Title
 
-
 ```json
-"dce.title": [
+"dce:title": [
     {
       "@type": "bf:Title",
       "bf:mainTitle": {
@@ -29,6 +30,22 @@
     }
 ]
 ```
+
+
+## Provenance
+
+## Georeference
+
+## Technical
+
+### Duration
+
+The [duration](https://schema.org/duration) of the item (movie, audio recording, event, etc.) in [ISO 8601 date format](https://en.wikipedia.org/wiki/ISO_8601#Durations).
+
+```json
+"schema:duration": "PT4M5S"
+```
+
 ## Namespaces	
 
 | Vocabulary Name        | Abbreviation           | Vocabulary URL  |

@@ -1,12 +1,61 @@
-# Metadatastructure
+# Metadata structure - Picture
 
-**Digital Object Metadata** - all metadata available for the digital object (including administrative metadata)
+Assume we digitized this photography:
+
+![nicholas](https://github.com/phaidra/phaidra-ld/blob/master/nicholas.png)
+
+In natural language, a short description could look like this:
+
+A digitized photography of a mural painting from St. John the Babtist Church in Çavuşin, modern Turkey. It depicts St. Nicholas, an early Christian bishop. The photography was taken by Jeannine Le Brun in 1965 and was digitized in 2016 as part of the collection of The Digital Research Archive for Byzantium (DiFaB)...
+
+...or in general, we're trying to answer the basic questions:
+
+* What is on the picture?
+* Since it's a painting: Who painted it and when? What technique was used?
+* Who took the photography and when? What technique was used?
+* Who digitized it, when and how? Who holds the rights and what license applies?
+* Where is/was the painting?
+
+Some questions target the digital object itself, some the analog object it was derived from, and some it's subject (the artwork which it represents, in this case). Since some of these layers might require the same metadata (eg author, dimensions, temporal coverage), we should to split them accordingly.
+
+**Digital Object Metadata** - metadata describing the digital object
+
+Example:
+* persistent identifier
+* owner
+* license
+* format
+* upload date
+* title
+* description
+* roles
+* "links" to analog object metadata and subject metadata
+* description of the digitizing process
+* size
+* ...etc
 
 **Analog Object Metadata** - if the digital object isn't born digital, these additional metadata describe the analogue object which was digitized
 
-**Subject Metadata** - for both, digital born and digitized objects, these metadata add additional layers of metadata. These do not directly describe the digital or analogue object itself, but rather concepts related to it, especially in cases, where it might not be clear what the metadata relate to.
+Example:
+* identifier
+* description
+* location
+* roles
+* production technique
+* material
+* ...etc
 
-What metadata an object contains depends on it's type and content. Some examples:
+**Subject Metadata** - concepts related to the digital object, or the work it represents
+
+* title
+* description
+* location
+* roles
+* production technique
+* material
+* ...etc
+
+What metadata an object contains might depend on it's type and content. Some examples:
 
 ### Digitized photography
 - digital object metadata
@@ -30,7 +79,7 @@ Research data:
 
 ![PhaidraMetadataSchemaPicture](https://github.com/phaidra/phaidra-ld/blob/master/PhaidraMetadataSchemaPicture.jpg)
 
-# Metadatastructure - Container object
+# Metadata structure - Container object
 
 ![PhaidraMetadataSchemaContainer](https://github.com/phaidra/phaidra-ld/blob/master/PhaidraMetadataSchemaContainer.jpg)
 

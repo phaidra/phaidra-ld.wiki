@@ -86,7 +86,7 @@ Since the digital object represents the physical book (which only represents its
 
 - digital object metadata
 
-Likely, a digital born object. It does not need analog object metadata (since there is no analog object) and probably does not need subject metadata (since we only want to point that the subject of the digital object is "mathematics", but we don't need to describe the subject itself).
+Likely, a digital born object. It does not need analog object metadata (since there is no analog object) and probably does not need subject metadata (since we only want to point out that the subject of the digital object is "mathematics", but we don't need to describe the subject itself).
 
 ### Research data
 

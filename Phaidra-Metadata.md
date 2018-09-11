@@ -1,4 +1,4 @@
-# Metadata structure - Picture
+# Metadata structure
 
 Assume we digitized this photography:
 
@@ -87,9 +87,14 @@ Likely a digital born object, which does not need analog object metadata (since 
 
 If these are eg. GML (Geography Markup Language) files taken at an archaeological site, then subject metadata might be useful to describe the subject (the archaeological site) in more detail.
 
-# Metadata structure - Container object
+# Container object
+
+In cases, where multiple digital objects are constituents of a larger, closely related set (eg. audio files and cover pictures taken while digitizing a tape or multiple audio channels taken when recording a single music piece), container object might be practical, since the components will be presented in the context of container's metadata.
+Also, unlike in a collection, user can only create a container from his/her own digital objects.
 
 ![PhaidraMetadataSchemaContainer](https://github.com/phaidra/phaidra-ld/blob/master/PhaidraMetadataSchemaContainer.jpg)
+
+# Metadata fields
 
 ### Title
 

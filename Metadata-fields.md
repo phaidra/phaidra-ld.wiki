@@ -99,7 +99,7 @@ Use for identification number assigned to a particular donation or acquisition o
 "opaque:cco_accessionNumber": [ "XA1234" ]
 ```
 
-### Call number
+Call number
 
 Identifies the location of the analogue object in a library or an archive.
 

@@ -44,7 +44,7 @@ Example:
 * material
 * ...etc
 
-**Subject Metadata** - concepts related to the digital object, or the work it represents
+**Subject Metadata** - information related to the subject of the digital object (eg the artwork it represents)
 
 Example:
 * title

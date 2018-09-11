@@ -47,6 +47,7 @@ Example:
 
 **Subject Metadata** - concepts related to the digital object, or the work it represents
 
+Example:
 * title
 * description
 * location
@@ -55,16 +56,16 @@ Example:
 * material
 * ...etc
 
-What metadata an object contains might depend on it's type and content. Some examples:
+What metadata an object contain might depend on it's type and content. Some examples:
 
 ### Digitized photography
+
 - digital object metadata
 - analog object metadata
 - subject metadata
 
-Here we might need subject metadata, otherwise it's not clear whether eg dimensions describe the dimensions of the photography or the photographed object.
-
 ### Digitized book
+
 - digital object metadata
 - analog object metadata
 

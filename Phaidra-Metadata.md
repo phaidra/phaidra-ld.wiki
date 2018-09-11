@@ -82,7 +82,7 @@ As the example demonstrates, we might need subject metadata, otherwise it's not 
 
 Since the digital object represents the physical book (which only represents itself), there is no mishmash in what dimensions refer to, or what the description is describing. Hence me might not need subject metadata.
 
-### A PDF article
+### Scientific article
 
 - digital object metadata
 

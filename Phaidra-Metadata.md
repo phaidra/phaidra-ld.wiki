@@ -19,7 +19,7 @@ A digitized photography of a mural painting from St. John the Babtist Church in 
 * Who took the photography, when and where? What technique was used?
 * Who digitized it, when and how? Who holds the rights and what license applies?
 
-Some questions target the digital object itself, some the analog object it was derived from, and some it's subject (the artwork which it represents, in this case). Since some of these layers might require the same metadata (eg author, dimensions, temporal coverage), we should split them accordingly.
+Some questions target the digital object itself, some the analog object it was derived from, and some it's subject (the artwork which it represents, in this case). Since some of these layers might require the same metadata (eg author, dimensions, temporal coverage), we should separate them accordingly.
 
 # Metadata types
 

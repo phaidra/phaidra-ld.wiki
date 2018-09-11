@@ -1,4 +1,4 @@
-# Metadata structure
+# An example
 
 Assume we digitized this photography:
 
@@ -16,6 +16,8 @@ A digitized photography of a mural painting from St. John the Babtist Church in 
 * Who digitized it, when and how? Who holds the rights and what license applies?
 
 Some questions target the digital object itself, some the analog object it was derived from, and some it's subject (the artwork which it represents, in this case). Since some of these layers might require the same metadata (eg author, dimensions, temporal coverage), we should split them accordingly.
+
+# Metadata types
 
 **Digital Object Metadata** - metadata describing the digital object
 
@@ -55,7 +57,9 @@ Example:
 * material
 * ...etc
 
-What metadata an object contain might depend on it's type and content. Some examples:
+# More examples
+
+What metadata an object contain might depend on it's type and content.
 
 ### Digitized photography
 

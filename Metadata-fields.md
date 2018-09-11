@@ -57,20 +57,60 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
     {
       "@type": "bf:Note",
       "rdfs:label": {
-         "@value": "From the collection of Dr. X. Y. [blue, round]"
+         "@value": "Top-left corner damaged by plasma cannon"
       },
-      "bf:noteType": "stamp"
+      "bf:noteType": "condition"
     }
 ]
 ```
 
 #### Description type vocabulary
 
-| Type | Comment |
-| ------------- | ------------- |
-| notice | Notice |
-| condition | Condition of the analogue object |
-| ethnographic | A sociocultural category |
+| Type | Label | Comment |
+| ------------- | ------------- | ------------- |
+| note | Note | Secondary description |
+| condition | Condition | Condition of the analogue object |
+| reproduction | Reproduction note | States if the analogue object is a copy or original |
+
+## Subject
+
+### Ethnographic term
+
+Descriptive terms related to ethnographic subject matter like folklore, ethnomusicology, cultural anthropology, and related fields.
+
+```json
+"opaque:ethnographic": [ "marcomanni" ]
+```
+
+## Analogue object
+
+### Description
+
+see [description type vocabulary](#description-type-vocabulary)
+
+### Accession number
+
+Use for identification number assigned to a particular donation or acquisition of the analogue object.
+
+```json
+"opaque:cco_accessionNumber": [ "XA1234" ]
+```
+
+### Call number
+
+Identifies the location of the analogue object in a library or an archive.
+
+```json
+"phaidra:callNumber": [ "XA1234" ]
+```
+
+### Stamp
+
+Identifies the stamp on the analogue object.
+
+```json
+"phaidra:stamp": [ "From the collection of Dr. X. Y. [blue, round]" ]
+```
 
 ## Provenance
 

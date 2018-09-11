@@ -64,21 +64,29 @@ What metadata an object contain might depend on it's type and content. Some exam
 - analog object metadata
 - subject metadata
 
+![PhaidraMetadataSchemaPicture](https://github.com/phaidra/phaidra-ld/blob/master/PhaidraMetadataSchemaPicture.jpg)
+
+As the example demonstrates, we might need subject metadata, otherwise it's not clear whether eg. dimensions describe the dimensions of the photography or of the photographed object.
+
 ### Digitized book
 
 - digital object metadata
 - analog object metadata
 
-Metadata about the book can probably be expressed in analog object metadata without the need for subject metadata.
+Since the digital object represents the physical book (which only represents itself), there is no mishmash in what dimensions refer to, or what the description is describing. Hence me might not need subject metadata.
 
-A PDF article:
+### A PDF article
+
 - digital object metadata
 
-Research data:
+Likely a digital born object, which does not need analog object metadata (since there is no analog object) and probably does not need subject metadata (since we only want to point that the subject of the digital object is "mathematics", but we don't need to describe the subject itself).
+
+### Research data
+
 - digital object metadata
 - subject metadata
 
-![PhaidraMetadataSchemaPicture](https://github.com/phaidra/phaidra-ld/blob/master/PhaidraMetadataSchemaPicture.jpg)
+If these are eg. GML (Geography Markup Language) files taken at an archaeological site, then subject metadata might be useful to describe the subject (the archaeological site) in more detail.
 
 # Metadata structure - Container object
 

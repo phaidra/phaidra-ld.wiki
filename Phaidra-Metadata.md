@@ -19,7 +19,7 @@ A digitized photography of a mural painting from St. John the Babtist Church in 
 * Who took the photography, when and where? What technique was used?
 * Who digitized it, when and how? Who holds the rights and what license applies?
 
-Some questions target the digital object itself, some the analog object it was derived from, and some it's subject (the artwork which it represents, in this case). Since some of these layers might require the same metadata (eg author, dimensions, temporal coverage), we should separate them accordingly.
+Some questions target the digital object itself, some the analogue object it was derived from, and some it's subject (the artwork which it represents, in this case). Since some of these layers might require the same metadata (eg author, dimensions, temporal coverage), we should separate them accordingly.
 
 # Metadata types
 
@@ -34,12 +34,12 @@ Example:
 * title
 * description
 * roles
-* "links" to analog object metadata and subject metadata
+* "links" to analogue object metadata and subject metadata
 * description of the digitizing process
 * size
 * ...etc
 
-**Analog Object Metadata** - if the digital object isn't born digital, these additional metadata describe the analogue object which was digitized
+**Analogue Object Metadata** - if the digital object isn't born digital, these additional metadata describe the analogue object which was digitized
 
 Example:
 * identifier
@@ -68,7 +68,7 @@ What metadata an object contain might depend on it's type and content.
 ### Digitized photography
 
 - digital object metadata
-- analog object metadata
+- analogue object metadata
 - subject metadata
 
 ![PhaidraMetadataSchemaPicture](https://github.com/phaidra/phaidra-ld/blob/master/PhaidraMetadataSchemaPicture.jpg)
@@ -78,7 +78,7 @@ As the example demonstrates, we might need subject metadata, otherwise it's not 
 ### Digitized book
 
 - digital object metadata
-- analog object metadata
+- analogue object metadata
 
 Since the digital object represents the physical book (which only represents itself), there is no mishmash in what dimensions refer to, or what the description is describing. Hence me might not need subject metadata.
 
@@ -86,7 +86,7 @@ Since the digital object represents the physical book (which only represents its
 
 - digital object metadata
 
-Likely, a digital born object. It does not need analog object metadata (since there is no analog object) and probably does not need subject metadata (since we only want to point out that the subject of the digital object is "mathematics", but we don't need to describe the subject itself).
+Likely, a digital born object. It does not need analogue object metadata (since there is no analogue object) and probably does not need subject metadata (since we only want to point out that the subject of the digital object is "mathematics", but we don't need to describe the subject itself).
 
 ### Research data
 

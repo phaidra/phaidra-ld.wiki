@@ -1,12 +1,14 @@
 [General](#general) 
 * [Title](#title)
-* [Description](#description)
+* [Description](#description)  
 
-[Provenance](#provenance)
+[Subject](#subject)  
 
-[Georeference](#georeference)
+[Provenance](#provenance)  
 
-[Technical](#technical)
+[Georeference](#georeference)  
+
+[Technical](#technical)  
 * [Duration](#duration)
 
 [Namespaces](#namespaces) 
@@ -55,22 +57,21 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 ```json
 "bf:note": [
     {
-      "@type": "bf:Note",
+      "@type": "phaidra:ConditionNote",
       "rdfs:label": {
          "@value": "Top-left corner damaged by plasma cannon"
-      },
-      "bf:noteType": "condition"
+      }
     }
 ]
 ```
 
 #### Description type vocabulary
 
-| Type | Label | Comment |
+| Class | Label | Comment |
 | ------------- | ------------- | ------------- |
-| note | Note | Secondary description |
-| condition | Condition | Condition of the analogue object |
-| reproduction | Reproduction note | States if the analogue object is a copy or original |
+| Remark | Remark | Secondary description |
+| ConditionNote | Condition | Condition of the analogue object |
+| ReproductionNote | Reproduction note | States if the analogue object is a copy or original |
 
 ## Subject
 
@@ -88,7 +89,9 @@ Descriptive terms related to ethnographic subject matter like folklore, ethnomus
 
 see [description type vocabulary](#description-type-vocabulary)
 
-### Accession number
+### Identifier
+
+Accession number
 
 Use for identification number assigned to a particular donation or acquisition of the analogue object.
 

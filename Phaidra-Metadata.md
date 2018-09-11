@@ -8,7 +8,7 @@ In natural language, a short description could look like this:
 
 A digitized photography of a mural painting from St. John the Babtist Church in Çavuşin, modern Turkey. It depicts St. Nicholas, an early Christian bishop. The photography was taken by Jeannine Le Brun in 1965 and was digitized in 2016 as part of the collection of The Digital Research Archive for Byzantium (DiFaB)...
 
-...or in general, we're trying to answer the basic questions:
+...or in general, we're trying to answer some basic questions:
 
 * What is on the picture?
 * Since it's a painting: Who painted it and when? What technique was used?

@@ -15,6 +15,8 @@
 
 ### Title
 
+A name given to the resource. Typically, a Title will be a name by which the resource is formally known.
+
 ```json
 "dce:title": [
     {
@@ -31,6 +33,44 @@
 ]
 ```
 
+### Description
+
+Information, usually in textual form, on attributes of a resource or some aspect of a resource.
+
+```json
+"bf:note": [
+    {
+      "@type": "bf:Note",
+      "rdfs:label": {
+        "@value": "This is a description",
+        "@language": "deu"
+      }
+    }
+]
+```
+
+A note may have a type, expressed by class. There are no specific note classes defined within
+BIBFRAME, so the class would be from our own [vocabulary](#description-type-vocabulary). 
+
+```json
+"bf:note": [
+    {
+      "@type": "bf:Note",
+      "rdfs:label": {
+         "@value": "From the collection of Dr. X. Y. [blue, round]"
+      },
+      "bf:noteType": "stamp"
+    }
+]
+```
+
+#### Description type vocabulary
+
+| Type | Comment |
+| ------------- | ------------- |
+| notice | Notice |
+| condition | Condition of the analogue object |
+| ethnographic | A sociocultural category |
 
 ## Provenance
 
@@ -40,7 +80,7 @@
 
 ### Duration
 
-The [duration](https://schema.org/duration) of the item (movie, audio recording, event, etc.) in [ISO 8601 date format](https://en.wikipedia.org/wiki/ISO_8601#Durations).
+The duration of the item (movie, audio recording, event, etc.) in [ISO 8601 date format](https://en.wikipedia.org/wiki/ISO_8601#Durations).
 
 ```json
 "schema:duration": "PT4M5S"
@@ -50,6 +90,7 @@ The [duration](https://schema.org/duration) of the item (movie, audio recording,
 
 | Vocabulary Name        | Abbreviation           | Vocabulary URL  |
 | ------------- | ------------- | ----- |
+| Phaidra | phaidra | https://phaidra.org/ns/ |
 | BIBFRAME (v.2) | bf |	http://id.loc.gov/ontologies/bibframe/ |
 | The Bibliographic Ontology | bibo | http://purl.org/ontology/bibo/ |
 | Bibliotek-o | bib |	https://bibliotek-o.org/ |

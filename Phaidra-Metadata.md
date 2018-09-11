@@ -93,23 +93,3 @@ In cases, where multiple digital objects are components of a larger, closely rel
 Also, unlike in a collection, user can only create a container from his/her own digital objects.
 
 ![PhaidraMetadataSchemaContainer](https://github.com/phaidra/phaidra-ld/blob/master/PhaidraMetadataSchemaContainer.jpg)
-
-# Metadata fields
-
-### Title
-
-```json
-"dce.title": [
-    {
-      "@type": "bf:Title",
-      "bf:mainTitle": {
-        "@value": "This is the main title",
-        "@language": "deu"
-      },
-      "bf:subtitle": {
-        "@value": "This is subtitle",
-        "@language": "deu"
-      }
-    }
-]
-```

@@ -73,8 +73,6 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 | Condition | ConditionNote | Condition of the analogue object |
 | Reproduction note | ReproductionNote | States if the analogue object is a copy or an original |
 | Digitization note | DigitizationNote | Describes the digitization process (eg. scanner, OCR process...) |
-| Production note | Production note | Describes the production process (eg. type of objective, painting technique...) |
-| Material description | MaterialNote | Describes the material used in the analogue object (eg. celluloid ) |
 | Stamp | StampNote | Describes a stamp found on the analogue object |
 
 ## Subject
@@ -93,9 +91,7 @@ Descriptive terms related to ethnographic subject matter like folklore, ethnomus
 
 see [description type vocabulary](#description-type-vocabulary)
 
-### Identifier
-
-Accession number
+### Accession number
 
 Use for identification number assigned to a particular donation or acquisition of the analogue object.
 
@@ -103,7 +99,7 @@ Use for identification number assigned to a particular donation or acquisition o
 "opaque:cco_accessionNumber": [ "XA1234" ]
 ```
 
-Call number
+### Call number
 
 Identifies the location of the analogue object in a library or an archive.
 
@@ -117,6 +113,40 @@ Identifies the stamp on the analogue object.
 
 ```json
 "phaidra:stamp": [ "From the collection of Dr. X. Y. [blue, round]" ]
+```
+
+### Material
+
+The substance of which a work or an image is composed. 
+
+```json
+"vra:material": [
+    {
+      "@type": "vra:Material",
+      "rdfs:label": {
+        "@value": "celluloid",
+        "@language": "deu"
+      }
+    }
+]
+```
+
+### Technique
+
+The production or manufacturing processes, techniques, and methods incorporated in the
+fabrication or alteration of the work or image.
+
+```json
+"vra:technique": [
+    {
+      "@type": "vra:Technique",
+      "rdfs:label": {
+        "@value": "mural painting",
+        "@language": "eng"
+      },
+      "skos:exactMatch": "http://vocab.getty.edu/aat/300178677"
+    }
+]
 ```
 
 ## Provenance

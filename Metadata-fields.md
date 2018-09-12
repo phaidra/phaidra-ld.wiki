@@ -4,6 +4,14 @@
 
 [Subject](#subject)  
 
+[Analogue object](#analogue-object)
+* [Description](#description)
+* [Accession number](#accession-number)
+* [Call number](#call-number)
+* [Stamp](#stamp)
+* [Material](#material)
+* [Technique](#technique)  
+
 [Provenance](#provenance)  
 
 [Georeference](#georeference)  

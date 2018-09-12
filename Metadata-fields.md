@@ -71,7 +71,11 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 | ------------- | ------------- | ------------- |
 | Remark | Remark | Secondary description |
 | ConditionNote | Condition | Condition of the analogue object |
-| ReproductionNote | Reproduction note | States if the analogue object is a copy or original |
+| ReproductionNote | Reproduction note | States if the analogue object is a copy or an original |
+| DigitizationNote | Digitization note | Describes the digitization process (eg. scanner, OCR process...) |
+| ProductionNote | Production note | Describes the production process (eg. type of objective, painting technique...) |
+| MaterialNote | Material description | Describes the material used in the analogue object (eg. celluloid ) |
+| StampNote | Stamp | Describes a stamp found on the analogue object |
 
 ## Subject
 
@@ -156,6 +160,7 @@ The duration of the item (movie, audio recording, event, etc.) in [ISO 8601 date
 | SKOS Simple Knowledge Organization System eXtension for Labels | skosxl | http://www.w3.org/2008/05/skos-xl |
 | Standard Identifiers Scheme | identifiers | http://id.loc.gov/vocabulary/identifiers |
 | The Funding, Research Administration and Projects Ontology | frapo | http://purl.org/cerif/frapo |
+| EBUCore - the Dublin Core for media | ebucore | http://www.ebu.ch/metadata/ontologies/ebucore/ebucore |
 
 ## Resources
 * [Samvera MODS to RDF Working Group: MODS to RDF Mapping Recommendations](https://docs.google.com/document/d/1ffCyIirUkESLefBehafbacsLb_Rq7KJbTxxeoQCyLpw)

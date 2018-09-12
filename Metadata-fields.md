@@ -5,7 +5,7 @@
 [Subject](#subject)  
 
 [Analogue object](#analogue-object)
-* [Description](#description)
+* [Description](#description-1)
 * [Accession number](#accession-number)
 * [Call number](#call-number)
 * [Stamp](#stamp)

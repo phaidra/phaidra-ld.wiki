@@ -67,15 +67,15 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 
 #### Description type vocabulary
 
-| Class | Label | Comment |
-| ------------- | ------------- | ------------- |
+| Label | Class | Comment |
+| ------------------ | ------------------------ | ----------------- |
 | Remark | Remark | Secondary description |
-| ConditionNote | Condition | Condition of the analogue object |
-| ReproductionNote | Reproduction note | States if the analogue object is a copy or an original |
-| DigitizationNote | Digitization note | Describes the digitization process (eg. scanner, OCR process...) |
-| ProductionNote | Production note | Describes the production process (eg. type of objective, painting technique...) |
-| MaterialNote | Material description | Describes the material used in the analogue object (eg. celluloid ) |
-| StampNote | Stamp | Describes a stamp found on the analogue object |
+| Condition | ConditionNote | Condition of the analogue object |
+| Reproduction note | ReproductionNote | States if the analogue object is a copy or an original |
+| Digitization note | DigitizationNote | Describes the digitization process (eg. scanner, OCR process...) |
+| Production note | Production note | Describes the production process (eg. type of objective, painting technique...) |
+| Material description | MaterialNote | Describes the material used in the analogue object (eg. celluloid ) |
+| Stamp | StampNote | Describes a stamp found on the analogue object |
 
 ## Subject
 

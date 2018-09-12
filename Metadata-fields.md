@@ -68,7 +68,7 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 #### Description type vocabulary
 
 | Label | Class | Comment |
-| ------------------ | ------------------------ | ----------------- |
+| ----------------------- | ------------------------ | ----------------- |
 | Remark | Remark | Secondary description |
 | Condition | ConditionNote | Condition of the analogue object |
 | Reproduction note | ReproductionNote | States if the analogue object is a copy or an original |

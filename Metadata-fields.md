@@ -18,6 +18,7 @@
 
 [Technical](#technical)  
 * [Duration](#duration)
+* [File name](#file-name)
 
 [Namespaces](#namespaces) 
 
@@ -169,6 +170,14 @@ The duration of the item (movie, audio recording, event, etc.) in [ISO 8601 date
 
 ```json
 "schema:duration": "PT4M5S"
+```
+
+### File name
+
+The name of the file containing the Resource.
+
+```json
+"ebucore:filename": "test.jpg"
 ```
 
 ## Namespaces	

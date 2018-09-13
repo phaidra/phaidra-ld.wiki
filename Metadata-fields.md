@@ -145,7 +145,7 @@ The production or manufacturing processes, techniques, and methods incorporated 
 fabrication or alteration of the work or image.
 
 ```json
-"vra:technique": [
+"vra:hasTechnique": [
     {
       "@type": "vra:Technique",
       "rdfs:label": {

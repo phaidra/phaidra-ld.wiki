@@ -87,25 +87,7 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 
 ### Membership
 
-
-dbo:collection
-
-Literal
-
-Use for the physical collection the item belongs to, if the value is a string literal.
-
-dbo:isPartOf
-
-URI
-
-Use for the physical collection the item belongs to, if the value is a URI.
-
-dcterms:isPartOf
-
-URI
-
-Use to indicate the administrative or primary digital collection the item belongs to.
-
+TODO see mods:relatedItem in samvera mapping
 
 ## Subject
 

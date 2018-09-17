@@ -8,7 +8,7 @@
 [Analogue object](#analogue-object)
 * [Description](#description-1)
 * [Accession number](#accession-number)
-* [Call number](#call-number)
+* [Call number / Shelf mark](#call-number--shelf-mark)
 * [Stamp](#stamp)
 * [Material](#material)
 * [Technique](#technique)  

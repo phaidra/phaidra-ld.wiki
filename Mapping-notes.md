@@ -50,7 +50,7 @@ Main resources:
 
 Personal
 ```json
-"relators:aut": [
+"role:aut": [
     {
       "@type": "schema:Person",
       "schema:givenName": {
@@ -71,7 +71,7 @@ Personal
 
 Corporate
 ```json
-"relators:aut": [
+"role:aut": [
     {
       "@type": "schema:Organization",
       "schema:name": {
@@ -83,7 +83,7 @@ Corporate
 
 With ID
 ```json
-"relators:aut": [
+"role:aut": [
     {
       "@type": "schema:Person",
       "schema:givenName": {

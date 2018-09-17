@@ -78,7 +78,7 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 
 | Label | Class | Comment |
 | ----------------------- | ------------------------ | ----------------- |
-| Remark | Remark | Secondary description |
+| Remark | Remark | Additional information |
 | Condition | ConditionNote | Condition of the analogue object |
 | Reproduction note | ReproductionNote | States if the analogue object is a copy or an original |
 | Digitization note | DigitizationNote | Describes the digitization process (eg. scanner, OCR process...) |

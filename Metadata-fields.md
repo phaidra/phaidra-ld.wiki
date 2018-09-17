@@ -1,6 +1,7 @@
 [General](#general) 
 * [Title](#title)
 * [Description](#description)  
+* [Membership](#membership)
 
 [Subject](#subject)  
 
@@ -83,6 +84,28 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 | Reproduction note | ReproductionNote | States if the analogue object is a copy or an original |
 | Digitization note | DigitizationNote | Describes the digitization process (eg. scanner, OCR process...) |
 | Stamp | StampNote | Describes a stamp found on the analogue object |
+
+### Membership
+
+
+dbo:collection
+
+Literal
+
+Use for the physical collection the item belongs to, if the value is a string literal.
+
+dbo:isPartOf
+
+URI
+
+Use for the physical collection the item belongs to, if the value is a URI.
+
+dcterms:isPartOf
+
+URI
+
+Use to indicate the administrative or primary digital collection the item belongs to.
+
 
 ## Subject
 

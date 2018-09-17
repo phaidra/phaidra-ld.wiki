@@ -115,7 +115,7 @@ Use for identification number assigned to a particular donation or acquisition o
 
 ### Call number / Shelf mark
 
-Identifies the location of the analogue object in a library or an archive.
+Piece identifier, such as a call or other type of number.
 
 ```json
 "bf:shelfMark": [ "XA1234" ]

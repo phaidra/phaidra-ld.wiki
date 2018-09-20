@@ -25,7 +25,11 @@
 
 ## General
 
-### Title
+### Title 
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
 
 A name given to the resource. Typically, a Title will be a name by which the resource is formally known.
 
@@ -46,6 +50,10 @@ A name given to the resource. Typically, a Title will be a name by which the res
 ```
 
 ### Description
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
 
 Information, usually in textual form, on attributes of a resource or some aspect of a resource.
 
@@ -92,6 +100,10 @@ TODO see mods:relatedItem in samvera mapping
 ## Subject
 
 ### Ethnographic term
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :x: | :x: | :heavy_check_mark: | 
 
 Descriptive terms related to ethnographic subject matter like folklore, ethnomusicology, cultural anthropology, and related fields.
 

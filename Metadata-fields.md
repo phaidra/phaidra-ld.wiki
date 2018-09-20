@@ -103,7 +103,7 @@ TODO see mods:relatedItem in samvera mapping
 
 | Digital | Analog | Subject |
 | :----: | :----: | :----: |
-| :x: | :x: | :heavy_check_mark: | 
+| :heavy_check_mark: | :x: | :heavy_check_mark: | 
 
 Descriptive terms related to ethnographic subject matter like folklore, ethnomusicology, cultural anthropology, and related fields.
 

@@ -181,10 +181,10 @@ With ID
 ### Rights statement
 
 ```json
-dce:rights: [
+"dce:rights": [
   {
-    @value: "vdvfdvdvfdv",
-    @language: "deu"
+    "@value": "vdvfdvdvfdv",
+    "@language": "deu"
   }
 ]
 ```

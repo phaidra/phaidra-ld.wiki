@@ -4,22 +4,22 @@
 * [Membership](#membership)
 
 [Subject](#subject)  
+* [Ethnographic term](#ethnographic-term)
 
-[Analogue object](#analogue-object)
-* [Description](#description-1)
+[Digitized object](#digitized-object)
 * [Accession number](#accession-number)
 * [Call number / Shelf mark](#call-number--shelf-mark)
 * [Stamp](#stamp)
 * [Material](#material)
 * [Technique](#technique)  
 
-[Provenance](#provenance)  
-
-[Georeference](#georeference)  
-
 [Technical](#technical)  
 * [Duration](#duration)
 * [File name](#file-name)
+
+[Provenance](#provenance)  
+
+[Georeference](#georeference)  
 
 [Namespaces](#namespaces) 
 
@@ -111,11 +111,7 @@ Descriptive terms related to ethnographic subject matter like folklore, ethnomus
 "opaque:ethnographic": [ "marcomanni" ]
 ```
 
-## Analogue object
-
-### Description
-
-see [description type vocabulary](#description-type-vocabulary)
+## Digitized object
 
 ### Accession number
 

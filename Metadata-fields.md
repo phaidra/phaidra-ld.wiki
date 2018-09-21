@@ -1,7 +1,15 @@
 [General](#general) 
 * [Title](#title)
 * [Description](#description)  
+* [Type of resource](#type-of-resource)
 * [Membership](#membership)
+
+[Bibliographic](#bibliographic) 
+* [Roles](#roles)
+
+[Rights](#rights) 
+* [License](#license)
+* [Rights statement](#rights-statement)
 
 [Subject](#subject)  
 * [Ethnographic term](#ethnographic-term)
@@ -93,9 +101,93 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 | Digitization note | DigitizationNote | Describes the digitization process (eg. scanner, OCR process...) |
 | Stamp | StampNote | Describes a stamp found on the analogue object |
 
+### Type of resource
+
+see also [COAR Resource Type Vocabulary](http://vocabularies.coar-repositories.org/documentation/resource_types/)
+
+```json
+"dcterms:type": [
+  "http://purl.org/coar/resource_type/c_ecc8"
+]
+```
+
 ### Membership
 
 TODO see mods:relatedItem in samvera mapping
+
+## Bibliographic
+
+### Roles
+
+Personal
+```json
+"role:aut": [
+    {
+      "@type": "schema:Person",
+      "schema:givenName": {
+        "@value": "Brenda"
+      },
+      "schema:familyName": {
+        "@value": "Walsh"
+      },
+      "schema:affiliation": {
+        "@type": "schema:Organization",
+        "schema:name": {
+          "@value": "University of Vienna"
+        }
+      }
+    }
+  ]
+```
+
+Corporate
+```json
+"role:aut": [
+    {
+      "@type": "schema:Organization",
+      "schema:name": {
+        "@value": "University of Vienna"
+      }
+    }
+]
+```
+
+With ID
+```json
+"role:aut": [
+    {
+      "@type": "schema:Person",
+      "schema:givenName": {
+        "@value": "Brenda"
+      },
+      "schema:familyName": {
+        "@value": "Walsh"
+      },
+      "skos:exactMatch": "http://id.loc.gov/rwo/agents/n50007142"
+    }
+  ]
+```
+
+## Rights
+
+### License
+
+```json
+"edm:rights": [
+  "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+]
+```
+
+### Rights statement
+
+```json
+dce:rights: [
+  {
+    @value: "vdvfdvdvfdv",
+    @language: "deu"
+  }
+]
+```
 
 ## Subject
 

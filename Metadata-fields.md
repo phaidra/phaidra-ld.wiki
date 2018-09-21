@@ -351,9 +351,7 @@ The name of the file containing the Resource.
 To specify the Mime type of a Resource.
 
 ```json
-"ebucore:hasMimeType": [
-"image/tiff"
-]
+"ebucore:hasMimeType": "image/tiff"
 ```
 
 ## Namespaces	

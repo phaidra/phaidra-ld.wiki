@@ -24,6 +24,7 @@
 [Technical](#technical)  
 * [Duration](#duration)
 * [File name](#file-name)
+* [MIME type](#mime-type)
 
 [Provenance](#provenance)  
 
@@ -339,6 +340,20 @@ The name of the file containing the Resource.
 
 ```json
 "ebucore:filename": "test.jpg"
+```
+
+### MIME type
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :x: | :x: | 
+
+To specify the Mime type of a Resource.
+
+```json
+"ebucore:hasMimeType": [
+"image/tiff"
+]
 ```
 
 ## Namespaces	

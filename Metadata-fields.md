@@ -103,6 +103,10 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 
 ### Type of resource
 
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :x: | :x: |
+
 see also [COAR Resource Type Vocabulary](http://vocabularies.coar-repositories.org/documentation/resource_types/)
 
 ```json
@@ -113,11 +117,19 @@ see also [COAR Resource Type Vocabulary](http://vocabularies.coar-repositories.o
 
 ### Membership
 
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :x: | :x: |
+
 TODO see mods:relatedItem in samvera mapping
 
 ## Bibliographic
 
 ### Roles
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
 Personal
 ```json
@@ -172,6 +184,10 @@ With ID
 
 ### License
 
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :x: | :x: |
+
 ```json
 "edm:rights": [
   "https://creativecommons.org/licenses/by-nc-nd/4.0/"
@@ -179,6 +195,10 @@ With ID
 ```
 
 ### Rights statement
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :x: | :x: |
 
 ```json
 "dce:rights": [
@@ -207,6 +227,10 @@ Descriptive terms related to ethnographic subject matter like folklore, ethnomus
 
 ### Accession number
 
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :x: | :heavy_check_mark: | :x: | 
+
 Use for identification number assigned to a particular donation or acquisition of the analogue object.
 
 ```json
@@ -214,6 +238,10 @@ Use for identification number assigned to a particular donation or acquisition o
 ```
 
 ### Call number / Shelf mark
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :x: | :heavy_check_mark: | :x: | 
 
 Piece identifier, such as a call or other type of number.
 
@@ -223,6 +251,10 @@ Piece identifier, such as a call or other type of number.
 
 ### Stamp
 
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :x: | :heavy_check_mark: | :x: | 
+
 Identifies the stamp on the analogue object.
 
 ```json
@@ -230,6 +262,10 @@ Identifies the stamp on the analogue object.
 ```
 
 ### Material
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :x: | :heavy_check_mark: | :heavy_check_mark: | 
 
 The substance of which a work or an image is composed. 
 
@@ -246,6 +282,10 @@ The substance of which a work or an image is composed.
 ```
 
 ### Technique
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :x: | :heavy_check_mark: | :heavy_check_mark: | 
 
 The production or manufacturing processes, techniques, and methods incorporated in the
 fabrication or alteration of the work or image.
@@ -265,11 +305,23 @@ fabrication or alteration of the work or image.
 
 ## Provenance
 
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :x: | :heavy_check_mark: | :x: | 
+
 ## Georeference
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :x: | :heavy_check_mark: | :heavy_check_mark: | 
 
 ## Technical
 
 ### Duration
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :x: | 
 
 The duration of the item (movie, audio recording, event, etc.) in [ISO 8601 date format](https://en.wikipedia.org/wiki/ISO_8601#Durations).
 
@@ -278,6 +330,10 @@ The duration of the item (movie, audio recording, event, etc.) in [ISO 8601 date
 ```
 
 ### File name
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :x: | :x: | 
 
 The name of the file containing the Resource.
 

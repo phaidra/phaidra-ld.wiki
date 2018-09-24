@@ -35,6 +35,7 @@
   * [Call number / Shelf mark](#call-number--shelf-mark)
   * [Physical location](#physical-location)
   * [Stamp](#stamp)
+  * [Inscription](#inscription)
   * [Material](#material)
   * [Technique](#technique)  
 
@@ -633,6 +634,24 @@ Identifies the stamp on the analogue object.
 
 ```json
 "phaidra:stamp": [ "From the collection of Dr. X. Y. [blue, round]" ]
+```
+
+### Inscription
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :x: | :heavy_check_mark: | :x: | 
+
+```json
+"vra:hasInscription": [ 
+  {
+    "@type": "vra:Inscription",
+    "vra:text": {
+      "@value": "I was here. F.",
+      "@language": "eng"
+    }
+  }
+]
 ```
 
 ### Material

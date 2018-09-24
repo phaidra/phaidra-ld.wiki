@@ -7,8 +7,9 @@
 * [General](#general) 
   * [Title](#title)
   * [Description](#description)  
-  * [Type of resource](#type-of-resource)
-  * [Membership](#membership)
+  * [Language](#language)  
+  * [Type of resource](#type-of-resource)  
+  * [Membership](#membership)  
 
 * [Bibliographic](#bibliographic) 
   * [Roles](#roles)
@@ -34,6 +35,10 @@
   * [Material](#material)
   * [Technique](#technique)  
 
+* [Provenance](#provenance)  
+
+* [Georeference](#georeference)  
+
 * [Technical](#technical)  
   * [Duration](#duration)
   * [File name](#file-name)
@@ -45,9 +50,6 @@
   * [Depth](#depth)
   * [Weight](#weight)
 
-* [Provenance](#provenance)  
-
-* [Georeference](#georeference)  
 
 [Namespaces](#namespaces) 
 
@@ -273,6 +275,18 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 | Reproduction note | ReproductionNote | States if the analogue object is a copy or an original |
 | Digitization note | DigitizationNote | Describes the digitization process (eg. scanner, OCR process...) |
 | Stamp | StampNote | Describes a stamp found on the analogue object |
+
+### Language
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+
+```json
+"dcterms:language": [
+  "http://id.loc.gov/vocabulary/iso639-2/deu"
+]
+```
 
 ### Type of resource
 
@@ -611,6 +625,33 @@ fabrication or alteration of the work or image.
 | :----: | :----: | :----: |
 | :x: | :heavy_check_mark: | :heavy_check_mark: | 
 
+```json
+"dcterms:spatial": {
+  "@type": "schema:Place",
+  "skos:exactMatch": [
+    "http://vocab.getty.edu/tgn/7003182"
+  ],
+  "skos:prefLabel": [
+    {
+       "@value": "Gloggnitz"
+    } 
+  ],
+  "rdfs:label": [
+    {
+       "@value": "Gloggnitz--Niederösterreich--Österreich--Europe--World"
+    } 
+  ],
+  "schema:geo": [
+    {
+      "@type": "schema:GeoCoordinates",
+      "schema:latitude": "47.6833",
+      "schema:longitude": "15.95"
+    }
+  ]
+  
+}
+```
+
 ## Technical
 
 ### Duration
@@ -653,6 +694,10 @@ To specify the Mime type of a Resource.
 
 ### Width
 
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :x: | :heavy_check_mark: | :heavy_check_mark: | 
+
 ```json
 "schema:width": {
   "@type": "schema:QuantitativeValue",
@@ -662,6 +707,10 @@ To specify the Mime type of a Resource.
 ```
 
 ### Height
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :x: | :heavy_check_mark: | :heavy_check_mark: | 
 
 ```json
 "schema:height": {
@@ -673,6 +722,10 @@ To specify the Mime type of a Resource.
 
 ### Depth
 
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :x: | :heavy_check_mark: | :heavy_check_mark: | 
+
 ```json
 "schema:depth": {
   "@type": "schema:QuantitativeValue",
@@ -682,6 +735,10 @@ To specify the Mime type of a Resource.
 ```
 
 ### Weight
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :x: | :heavy_check_mark: | :heavy_check_mark: | 
 
 ```json
 "schema:weight": {
@@ -723,3 +780,6 @@ To specify the Mime type of a Resource.
 # Resources
 * [Samvera MODS to RDF Working Group: MODS to RDF Mapping Recommendations](https://docs.google.com/document/d/1ffCyIirUkESLefBehafbacsLb_Rq7KJbTxxeoQCyLpw)
 * [Notes to BIBFRAME title use](https://www.loc.gov/bibframe/docs/pdf/bf2-titles-march2017.pdf)
+* [VRA Core](http://www.core.vraweb.org/)  
+  * [imageOf example](http://core.vraweb.org/examples/html/example029_full.html)  
+  * [TTL example](https://github.com/mixterj/VRA-RDF-Project/blob/master/data/sample/ttl/record2.ttl)

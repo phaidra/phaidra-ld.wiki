@@ -13,7 +13,8 @@
 
 * [Bibliographic](#bibliographic) 
   * [Roles](#roles)
-  * [Publication](#publication)
+  * [Publisher](#publisher)  
+  * [Journal](#journal)
 
 * [Rights](#rights) 
   * [License](#license)
@@ -384,7 +385,11 @@ With date
   ]
 ```
 
-### Publication
+### Publisher
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :x: |
 
 ```json
 "bf:provisionActivity": [
@@ -412,7 +417,12 @@ With date
 ]
 ```
 
-Journal info
+### Journal
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :x: |
+
 ```json
 "rdau:containedIn.en": {
   "@type": "schema:CreativeWork",

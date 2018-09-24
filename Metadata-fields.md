@@ -33,6 +33,7 @@
 * [Digitized object](#digitized-object)
   * [Accession number](#accession-number)
   * [Call number / Shelf mark](#call-number--shelf-mark)
+  * [Physical location](#physical-location)
   * [Stamp](#stamp)
   * [Material](#material)
   * [Technique](#technique)  
@@ -612,6 +613,16 @@ Piece identifier, such as a call or other type of number.
 "bf:shelfMark": [ "XA1234" ]
 ```
 
+### Physical location
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :x: | :heavy_check_mark: | :x: | 
+
+```json
+"bf:physicalLocation": "Some Collection, Some institution"
+```
+
 ### Stamp
 
 | Digital | Analog | Subject |
@@ -671,6 +682,18 @@ fabrication or alteration of the work or image.
 | Digital | Analog | Subject |
 | :----: | :----: | :----: |
 | :x: | :heavy_check_mark: | :x: | 
+
+```json
+"dctems:provenance": [
+  {
+    "@type": "dcterms:ProvenanceStatement",
+    "rdfs:label": {
+      "@value": "bla bla bla",
+      "@language": "deu"
+    }
+  }
+]
+```
 
 ## Georeference
 

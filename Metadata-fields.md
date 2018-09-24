@@ -23,6 +23,10 @@
   * [Temporal coverage](#temporal-coverage)
   * [Ethnographic term](#ethnographic-term)
 
+* [Funding](#funding)
+  * [Funder](#funder)
+  * [Project](#project)
+
 * [Digitized object](#digitized-object)
   * [Accession number](#accession-number)
   * [Call number / Shelf mark](#call-number--shelf-mark)
@@ -443,8 +447,6 @@ With date
 ]
 ```
 
-
-
 ### Temporal coverage
 
 | Digital | Analog | Subject |
@@ -469,6 +471,46 @@ Descriptive terms related to ethnographic subject matter like folklore, ethnomus
 
 ```json
 "opaque:ethnographic": [ "marcomanni" ]
+```
+
+## Funding
+
+### Funder
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :x: | 
+
+```json
+"frapo:hasFundingAgency": [
+  {
+   "@type":"frapo:FundingAgency",
+   "rdfs:label": {
+     "@value": "Austrian Science Fund",
+     "@language": "eng"
+   },
+   "skos:exactMatch": "http://dx.doi.org/10.13039/501100002428"
+  }
+]
+```
+
+### Project
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :x: | 
+
+```json
+"frapo:isOutputOf": [
+  {
+   "@type":"foaf:Project",
+   "rdfs:label": {
+     "@value": "Vom Vorbild zum Abbild",
+     "@language": "deu"
+   },
+   "skos:exactMatch": "P25958"
+  }
+]
 ```
 
 ## Digitized object

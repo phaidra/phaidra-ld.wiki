@@ -1,6 +1,6 @@
 [Digital object metadata](#digital-object-metadata)
 
-[Digitized object metadata](#digitized-object-metadata)
+[Analog object metadata](#analog-object-metadata)
 
 [Subject metadata](#subject-metadata)
 
@@ -42,13 +42,128 @@
 
 # Digital object metadata
 
-# Digitized object metadata
+Digital object metadata can contain all metadata fields where 'digital' has a  :heavy_check_mark:
+
+```json
+"role:dtc": [
+  {
+    "@type": "schema:Organization",
+    "schema:name": {
+      "@value": "Digital Archive of This and That"
+    }
+  }
+],
+"role:uploader": [
+  {
+    "@type": "schema:Person",
+    "schema:givenName": {
+      "@value": "Rasta"
+    },
+    "schema:familyName": {
+      "@value": "Blasta"
+    }
+  }
+],
+"edm:rights": [
+  "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+],
+"phaidra:digitizedObject": [ ... see Analog object metadata ... ],
+"dcterms:subject": [ 
+  {
+   "@type":"skos:Concept",
+   "skos:prefLabel": [
+     {
+       "@value": "krähen",
+       "@language": "deu"
+     }
+   ],
+   "skos:exactMatch": "https://gd.eppo.int/taxon/1CORVG"
+  },
+  {
+    "@type":"phaidra:Subject",
+    ... see Subject metadata ...
+  }
+]
+```
+
+# Analog object metadata
+
+Analog object metadata can contain all metadata fields where 'analog' has a  :heavy_check_mark:
+
+```json
+"phaidra:digitizedObject": {
+  "dce:title": [
+    {
+      "@type": "bf:Title",
+      "bf:mainTitle": {
+        "@value": "Violine und Klavier",
+        "@language": "deu"
+      }
+    }
+  ],
+  "bf:note": [
+    {
+      "@type": "bf:Note",
+      "rdfs:label": {
+        "@value": "Weihnachtskonzert von Erika und Max",
+        "@language": "deu"
+      }
+    }
+  ],
+  "role:cmp": [
+    {
+      "@type": "schema:Person",
+      "schema:givenName": {
+        "@value": "Max"
+      },
+      "schema:familyName": {
+        "@value": "Mustermann"
+      }
+    }
+  ],
+  "role:itr": [
+    {
+      "@type": "schema:Person",
+      "schema:givenName": {
+        "@value": "Erika"
+      },
+      "schema:familyName": {
+        "@value": "Mustermann"
+      }
+    }
+  ],
+  "bf:provisionActivity": [
+    {
+      "@type": "bf:Publication",
+      "bf:agent": {
+        "@type": "schema:Organization",
+        "schema:name": {
+          "@value": "Example Publishing"
+        }
+      },
+      "bf:place": {
+        "@type": "schema:Place",
+        "skos:exactMatch": [
+          "http://vocab.getty.edu/page/tgn/7003097"
+        ],
+        "skos:prefLabel": [
+          {
+            "@value": "Graz"
+          } 
+        ]
+      },
+      "bf:date": "1996"
+    }
+  ],
+  "bf:shelfMark": [ "CD5009" ],
+  "opaque:cco_accessionNumber": [ "XA 11/96" ],
+  "schema:duration": "PT44M5S"
+}
+```
 
 # Subject metadata
 
-## Subject metadata
-
-A complex subject can contain all metadata fields where subject metadata has a :heavy_check_mark:
+Subject metadata can contain all metadata fields where 'subject' has a  :heavy_check_mark:
 
 ```json
 "dcterms:subject": [

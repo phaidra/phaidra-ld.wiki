@@ -13,6 +13,7 @@
 
 * [Bibliographic](#bibliographic) 
   * [Roles](#roles)
+  * [Publication](#publication)
 
 * [Rights](#rights) 
   * [License](#license)
@@ -381,6 +382,48 @@ With date
       "dcterms:date": "2018-09-11"
     }
   ]
+```
+
+### Publication
+
+```json
+"bf:provisionActivity": [
+  {
+    "@type": "bf:Publication",
+    "bf:agent": {
+      "@type": "schema:Organization",
+      "schema:name": {
+        "@value": "Example Publishing"
+      }
+    },
+    "bf:place": {
+      "@type": "schema:Place",
+      "skos:exactMatch": [
+        "http://vocab.getty.edu/page/tgn/7003097"
+      ],
+      "skos:prefLabel": [
+        {
+          "@value": "Graz"
+        } 
+      ]
+    },
+    "bf:date": "1996"
+  }
+]
+```
+
+Journal info
+```json
+"rdau:containedIn.en": {
+  "@type": "schema:CreativeWork",
+  "rdfs:label": "Journal of Clinical Investigation",
+  "bibo:volume": "1",
+  "bibo:issue": "10",
+  "identifiers:issn": "0021-9738",
+  "dcterms:issued": "2017-05-10"
+},
+"schema:pageStart": "4387",
+"schema:pageEnd": "4394"
 ```
 
 ## Rights

@@ -1,3 +1,11 @@
+[Digital object metadata](#digital-object-metadata)
+
+[Digitized object metadata](#digitized-object-metadata)
+
+[Subject metadata](#subject-metadata)
+
+[Metadata fields](#metadata-fields)
+
 [General](#general) 
 * [Title](#title)
 * [Description](#description)  
@@ -31,6 +39,44 @@
 [Georeference](#georeference)  
 
 [Namespaces](#namespaces) 
+
+# Digital object metadata
+
+# Digitized object metadata
+
+# Subject metadata
+
+## Subject metadata
+
+A complex subject can contain all metadata fields where subject metadata has a :heavy_check_mark:
+
+```json
+"dcterms:subject": [
+  {
+   "@type":"phaidra:Subject",
+   "skos:prefLabel": {
+     "@value": "Painting of St. Nicholas",
+     "@language": "eng"
+   },
+   "role:art": [
+    {
+      "@type": "schema:Person",
+      "schema:name": {
+        "@value": "Anonymous"
+      },
+    }
+   ],
+   "schema:temporalCoverage": [
+      {
+        "@value": "11th century"
+      }
+    ]
+  }
+]
+```
+
+
+# Metadata fields
 
 ## General
 
@@ -230,6 +276,10 @@ With date
 
 ### Classification
 
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+
 ```json
 "dcterms:subject": [
   {
@@ -261,6 +311,10 @@ With date
 
 ### Ad hoc classification
 
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+
 ```json
 "dcterms:subject": [
   {
@@ -273,35 +327,14 @@ With date
 ]
 ```
 
-### Complex subject
-
-```json
-"dcterms:subject": [
-  {
-   "@type":"phaidra:Subject",
-   "skos:prefLabel": {
-     "@value": "Painting of St. Nicholas",
-     "@language": "eng"
-   },
-   "role:art": [
-    {
-      "@type": "schema:Person",
-      "schema:name": {
-        "@value": "Anonymous"
-      },
-    }
-   ],
-   "schema:temporalCoverage": [
-      {
-        "@value": "11th century"
-      }
-    ]
-  }
-]
-```
 
 
 ### Temporal coverage
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :x: | :heavy_check_mark: |
+
 ```json
 "schema:temporalCoverage": [
   {
@@ -452,7 +485,7 @@ To specify the Mime type of a Resource.
 "ebucore:hasMimeType": "image/tiff"
 ```
 
-## Namespaces	
+# Namespaces	
 
 | Vocabulary Name        | Abbreviation           | Vocabulary URL  |
 | ------------- | ------------- | ----- |
@@ -481,6 +514,6 @@ To specify the Mime type of a Resource.
 | The Funding, Research Administration and Projects Ontology | frapo | http://purl.org/cerif/frapo |
 | EBUCore - the Dublin Core for media | ebucore | http://www.ebu.ch/metadata/ontologies/ebucore/ebucore |
 
-## Resources
+# Resources
 * [Samvera MODS to RDF Working Group: MODS to RDF Mapping Recommendations](https://docs.google.com/document/d/1ffCyIirUkESLefBehafbacsLb_Rq7KJbTxxeoQCyLpw)
 * [Notes to BIBFRAME title use](https://www.loc.gov/bibframe/docs/pdf/bf2-titles-march2017.pdf)

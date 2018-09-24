@@ -40,6 +40,10 @@
   * [MIME type](#mime-type)
 
 * [Dimensions](#dimensions)
+  * [Width](#width)
+  * [Height](#height)
+  * [Depth](#depth)
+  * [Weight](#weight)
 
 * [Provenance](#provenance)  
 
@@ -649,6 +653,43 @@ To specify the Mime type of a Resource.
 
 ### Width
 
+```json
+"schema:width": {
+  "@type": "schema:QuantitativeValue",
+  "schema:unitCode": "CMT",
+  "schema:value": "10"
+}
+```
+
+### Height
+
+```json
+"schema:height": {
+  "@type": "schema:QuantitativeValue",
+  "schema:unitCode": "CMT",
+  "schema:value": "10"
+}
+```
+
+### Depth
+
+```json
+"schema:depth": {
+  "@type": "schema:QuantitativeValue",
+  "schema:unitCode": "CMT",
+  "schema:value": "10"
+}
+```
+
+### Weight
+
+```json
+"schema:weight": {
+  "@type": "schema:QuantitativeValue",
+  "schema:unitCode": "KGM",
+  "schema:value": "10"
+}
+```
 
 # Namespaces	
 

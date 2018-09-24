@@ -19,7 +19,7 @@
 
 * [Subject](#subject)  
   * [Classification](#classification)
-  * [Ad hoc lassification](#ad-hoc-classification)
+  * [Ad hoc classification](#ad-hoc-classification)
   * [Temporal coverage](#temporal-coverage)
   * [Ethnographic term](#ethnographic-term)
 

@@ -1,42 +1,40 @@
-[Digital object metadata](#digital-object-metadata)
-
-[Analog object metadata](#analog-object-metadata)
-
-[Subject metadata](#subject-metadata)
+[Introduction](#introduction)
+* [Digital object metadata](#digital-object-metadata)  
+* [Analog object metadata](#analog-object-metadata)  
+* [Subject metadata](#subject-metadata)  
 
 [Metadata fields](#metadata-fields)
+* [General](#general) 
+  * [Title](#title)
+  * [Description](#description)  
+  * [Type of resource](#type-of-resource)
+  * [Membership](#membership)
 
-[General](#general) 
-* [Title](#title)
-* [Description](#description)  
-* [Type of resource](#type-of-resource)
-* [Membership](#membership)
+* [Bibliographic](#bibliographic) 
+  * [Roles](#roles)
 
-[Bibliographic](#bibliographic) 
-* [Roles](#roles)
+* [Rights](#rights) 
+  * [License](#license)
+  * [Rights statement](#rights-statement)
 
-[Rights](#rights) 
-* [License](#license)
-* [Rights statement](#rights-statement)
+* [Subject](#subject)  
+  * [Ethnographic term](#ethnographic-term)
 
-[Subject](#subject)  
-* [Ethnographic term](#ethnographic-term)
+* [Digitized object](#digitized-object)
+  * [Accession number](#accession-number)
+  * [Call number / Shelf mark](#call-number--shelf-mark)
+  * [Stamp](#stamp)
+  * [Material](#material)
+  * [Technique](#technique)  
 
-[Digitized object](#digitized-object)
-* [Accession number](#accession-number)
-* [Call number / Shelf mark](#call-number--shelf-mark)
-* [Stamp](#stamp)
-* [Material](#material)
-* [Technique](#technique)  
+* [Technical](#technical)  
+  * [Duration](#duration)
+  * [File name](#file-name)
+  * [MIME type](#mime-type)
 
-[Technical](#technical)  
-* [Duration](#duration)
-* [File name](#file-name)
-* [MIME type](#mime-type)
+* [Provenance](#provenance)  
 
-[Provenance](#provenance)  
-
-[Georeference](#georeference)  
+* [Georeference](#georeference)  
 
 [Namespaces](#namespaces) 
 

@@ -18,6 +18,9 @@
   * [Rights statement](#rights-statement)
 
 * [Subject](#subject)  
+  * [Classification](#classification)
+  * [Ad hoc lassification](#ad-hoc-classification)
+  * [Temporal coverage](#temporal-coverage)
   * [Ethnographic term](#ethnographic-term)
 
 * [Digitized object](#digitized-object)

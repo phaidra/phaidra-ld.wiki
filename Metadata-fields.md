@@ -39,6 +39,8 @@
   * [File name](#file-name)
   * [MIME type](#mime-type)
 
+* [Dimensions](#dimensions)
+
 * [Provenance](#provenance)  
 
 * [Georeference](#georeference)  
@@ -642,6 +644,11 @@ To specify the Mime type of a Resource.
 ```json
 "ebucore:hasMimeType": "image/tiff"
 ```
+
+## Dimensions
+
+### Width
+
 
 # Namespaces	
 

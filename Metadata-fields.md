@@ -171,12 +171,28 @@ With ID
     {
       "@type": "schema:Person",
       "schema:givenName": {
-        "@value": "Brenda"
+        "@value": "Erika"
       },
       "schema:familyName": {
-        "@value": "Walsh"
+        "@value": "Mustermann"
       },
       "skos:exactMatch": "http://id.loc.gov/rwo/agents/n50007142"
+    }
+  ]
+```
+
+With date
+```json
+"role:aut": [
+    {
+      "@type": "schema:Person",
+      "schema:givenName": {
+        "@value": "Max"
+      },
+      "schema:familyName": {
+        "@value": "Mustermann"
+      },
+      "dcterms:date": "2018-09-11"
     }
   ]
 ```
@@ -211,6 +227,88 @@ With ID
 ```
 
 ## Subject
+
+### Classification
+
+```json
+"dcterms:subject": [
+  {
+   "@type":"skos:Concept",
+   "skos:prefLabel": [
+     {
+       "@value": "crows",
+       "@language": "eng"
+     },
+     {
+       "@value": "krähen",
+       "@language": "deu"
+     }
+   ],
+   "rdfs:label": [
+     {
+       "@value": "crows--corvids--birds--animals",
+       "@language": "eng"
+     },
+     {
+       "@value": "krähen--rabenvögel--vögel--tiere",
+       "@language": "eng"
+     }
+   ],
+   "skos:exactMatch": "https://gd.eppo.int/taxon/1CORVG"
+  }
+]
+```
+
+### Ad hoc classification
+
+```json
+"dcterms:subject": [
+  {
+   "@type":"mynamespace:MyAnimals",
+   "skos:prefLabel": {
+     "@value": "My Unicorn",
+     "@language": "eng"
+   }
+  }
+]
+```
+
+### Complex subject
+
+```json
+"dcterms:subject": [
+  {
+   "@type":"phaidra:Subject",
+   "skos:prefLabel": {
+     "@value": "Painting of St. Nicholas",
+     "@language": "eng"
+   },
+   "role:art": [
+    {
+      "@type": "schema:Person",
+      "schema:name": {
+        "@value": "Anonymous"
+      },
+    }
+   ],
+   "schema:temporalCoverage": [
+      {
+        "@value": "11th century"
+      }
+    ]
+  }
+]
+```
+
+
+### Temporal coverage
+```json
+"schema:temporalCoverage": [
+  {
+    "@value": "1880/1889"
+  }
+]
+```
 
 ### Ethnographic term
 

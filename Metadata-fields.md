@@ -298,9 +298,17 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 | :----: | :----: | :----: |
 | :heavy_check_mark: | :x: | :x: |
 
-| Predicate | Component | Required | Multiplicable | Multilingual | Ordered |
-| :----: | :----: | :----: | :----: | :----: | :----: |
-| dcterms:type | p-select | :heavy_check_mark: | :x: | :x: | :x: |
+```json
+{
+  predicate: 'dcterms:type',
+  component: 'p-select',
+  vocabulary: 'http://purl.org/coar/resource_type/',
+  multiplicable: false,
+  required: true,
+  label: 'Resource type',
+  value: ''
+}
+```
 
 see also [COAR Resource Type Vocabulary](http://vocabularies.coar-repositories.org/documentation/resource_types/)
 

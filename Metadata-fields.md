@@ -182,6 +182,8 @@ Analog object metadata can contain all metadata fields where 'analog' has a  :he
 
 Subject metadata can contain all metadata fields where 'subject' has a  :heavy_check_mark:
 
+Subject metadata are distinguished from a usual subject by using the type phaidra:Subject.
+
 ```json
 "dcterms:subject": [
   {
@@ -202,12 +204,26 @@ Subject metadata can contain all metadata fields where 'subject' has a  :heavy_c
       {
         "@value": "11th century"
       }
-    ],
-    "schema:url": "https://wikipedia.org/wiki/Saint_Nicholas"
+    ]
   }
 ]
 ```
 
+```json
+"dcterms:subject": [
+  {
+   "@type":"phaidra:Subject",
+   "skos:prefLabel": {
+     "@value": "External resources",
+     "@language": "eng"
+   },
+   "schema:url": [
+     "https://wikipedia.org/wiki/Saint_Nicholas",
+     "https://www.heiligenlexikon.de/BiographienN/Nikolaus_von_Myra.htm"
+   ]
+  }
+]
+```
 
 # Metadata fields
 

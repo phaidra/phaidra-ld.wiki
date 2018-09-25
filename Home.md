@@ -1,5 +1,2 @@
 [[Phaidra Metadata]]
-
-[[Metadata fields]]
-
-[[Mapping notes]]
+* [[Metadata fields]]

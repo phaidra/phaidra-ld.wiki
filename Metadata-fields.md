@@ -300,13 +300,13 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 
 ```json
 {
-  predicate: 'dcterms:type',
-  component: 'p-select',
-  vocabulary: 'http://purl.org/coar/resource_type/',
-  multiplicable: false,
-  required: true,
-  label: 'Resource type',
-  value: ''
+  "predicate": "dcterms:type",
+  "component": "p-select",
+  "vocabulary": "http://purl.org/coar/resource_type/",
+  "multiplicable": false,
+  "required": true,
+  "label": "Resource type",
+  "value": ""
 }
 ```
 

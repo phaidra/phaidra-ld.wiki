@@ -227,8 +227,8 @@ A name given to the resource. Typically, a Title will be a name by which the res
 ```js
 {
   predicate: 'dce:title',
-  component: 'p-title',
   metadataset: 'digital',
+  component: 'p-title',
   required: true,
   multiplicable: true,
   multilingual: true,
@@ -272,10 +272,11 @@ Information, usually in textual form, on attributes of a resource or some aspect
 ```js
 {
   predicate: 'bf:note',
+  metadataset: 'digital',
   component: 'p-text-field',
-  multiline: true,
   multiplicable: true,
   multilingual: true,
+  multiline: true,
   label: 'Description',
   value: '',
   language: ''
@@ -326,6 +327,23 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 | :----: | :----: | :----: |
 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
+#### Form definition example
+
+```js
+{
+  predicate: 'dcterms:language',
+  metadataset: 'digital',
+  component: 'p-select',
+  vocabulary: 'http://id.loc.gov/vocabulary/iso639-2',
+  required: true,
+  multiplicable: true,
+  label: 'Language',
+  value: ''
+}
+```
+
+#### JSON-LD example
+
 ```json
 "dcterms:language": [
   "http://id.loc.gov/vocabulary/iso639-2/deu"
@@ -349,11 +367,11 @@ The Resource Type vocabulary defines concepts to identify the genre of a resourc
 ```js
 {
   predicate: 'dcterms:type',
-  component: 'p-select',
   metadataset: 'digital',
+  component: 'p-select',
   vocabulary: 'http://purl.org/coar/resource_type/',
-  multiplicable: false,
   required: true,
+  multiplicable: false,
   label: 'Resource type',
   value: ''
 }

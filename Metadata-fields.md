@@ -31,7 +31,7 @@
   * [Funder](#funder)
   * [Project](#project)
 
-* [Digitized object](#digitized-object)
+* [Physical object](#physical-object)
   * [Accession number](#accession-number)
   * [Call number / Shelf mark](#call-number--shelf-mark)
   * [Physical location](#physical-location)
@@ -39,6 +39,10 @@
   * [Inscription](#inscription)
   * [Material](#material)
   * [Technique](#technique)  
+  * [Width](#width)
+  * [Height](#height)
+  * [Depth](#depth)
+  * [Weight](#weight)
 
 * [Provenance](#provenance)  
 
@@ -48,13 +52,6 @@
   * [Duration](#duration)
   * [File name](#file-name)
   * [MIME type](#mime-type)
-
-* [Dimensions](#dimensions)
-  * [Width](#width)
-  * [Height](#height)
-  * [Depth](#depth)
-  * [Weight](#weight)
-
 
 [Namespaces](#namespaces) 
 
@@ -801,15 +798,31 @@ Descriptive terms related to ethnographic subject matter like folklore, ethnomus
 ]
 ```
 
-## Digitized object
+## Physical object
 
 ### Accession number
 
 | Digital | Analog | Subject |
 | :----: | :----: | :----: |
-| :x: | :heavy_check_mark: | :x: | 
+| :x: | :heavy_check_mark: | :heavy_check_mark: | 
+
+#### Description
 
 Use for identification number assigned to a particular donation or acquisition of the analogue object.
+
+#### Form definition example
+
+```js
+{
+  predicate: 'opaque:cco_accessionNumber',
+  metadataset: 'analog',
+  component: 'p-text-field',
+  label: 'Accession number',
+  value: ''
+}
+```
+
+#### JSON-LD example
 
 ```json
 "opaque:cco_accessionNumber": [ 
@@ -823,7 +836,7 @@ Use for identification number assigned to a particular donation or acquisition o
 
 | Digital | Analog | Subject |
 | :----: | :----: | :----: |
-| :x: | :heavy_check_mark: | :x: | 
+| :x: | :heavy_check_mark: | :heavy_check_mark: | 
 
 #### Description
 
@@ -856,7 +869,7 @@ Piece identifier, such as a call or other type of number.
 
 | Digital | Analog | Subject |
 | :----: | :----: | :----: |
-| :x: | :heavy_check_mark: | :x: | 
+| :x: | :heavy_check_mark: | :heavy_check_mark: | 
 
 #### Description
 
@@ -889,7 +902,7 @@ Location in the holding agency where the item is shelved or stored.
 
 | Digital | Analog | Subject |
 | :----: | :----: | :----: |
-| :x: | :heavy_check_mark: | :x: | 
+| :x: | :heavy_check_mark: | :heavy_check_mark: | 
 
 #### Description 
 
@@ -926,7 +939,7 @@ Identifies the stamp on the analogue object.
 
 | Digital | Analog | Subject |
 | :----: | :----: | :----: |
-| :x: | :heavy_check_mark: | :x: | 
+| :x: | :heavy_check_mark: | :heavy_check_mark: | 
 
 #### Description
 
@@ -935,7 +948,17 @@ Inscription on the analog object
 #### Form definition example
 
 ```js
-
+{
+  predicate: 'vra:hasInscription',
+  metadataset: 'analog',
+  component: 'p-text-field',
+  multiline: true,
+  multiplicable: true,
+  multilingual: true,
+  label: 'Inscription',
+  value: '',
+  language: ''
+}
 ```
 
 #### JSON-LD example
@@ -992,6 +1015,62 @@ fabrication or alteration of the work or image.
       "skos:exactMatch": "http://vocab.getty.edu/aat/300178677"
     }
 ]
+```
+
+### Width
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :x: | :heavy_check_mark: | :heavy_check_mark: | 
+
+```json
+"schema:width": {
+  "@type": "schema:QuantitativeValue",
+  "schema:unitCode": "CMT",
+  "schema:value": "10"
+}
+```
+
+### Height
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :x: | :heavy_check_mark: | :heavy_check_mark: | 
+
+```json
+"schema:height": {
+  "@type": "schema:QuantitativeValue",
+  "schema:unitCode": "CMT",
+  "schema:value": "10"
+}
+```
+
+### Depth
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :x: | :heavy_check_mark: | :heavy_check_mark: | 
+
+```json
+"schema:depth": {
+  "@type": "schema:QuantitativeValue",
+  "schema:unitCode": "CMT",
+  "schema:value": "10"
+}
+```
+
+### Weight
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :x: | :heavy_check_mark: | :heavy_check_mark: | 
+
+```json
+"schema:weight": {
+  "@type": "schema:QuantitativeValue",
+  "schema:unitCode": "KGM",
+  "schema:value": "10"
+}
 ```
 
 ## Provenance
@@ -1081,64 +1160,6 @@ To specify the Mime type of a Resource.
 
 ```json
 "ebucore:hasMimeType": "image/tiff"
-```
-
-## Dimensions
-
-### Width
-
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :x: | :heavy_check_mark: | :heavy_check_mark: | 
-
-```json
-"schema:width": {
-  "@type": "schema:QuantitativeValue",
-  "schema:unitCode": "CMT",
-  "schema:value": "10"
-}
-```
-
-### Height
-
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :x: | :heavy_check_mark: | :heavy_check_mark: | 
-
-```json
-"schema:height": {
-  "@type": "schema:QuantitativeValue",
-  "schema:unitCode": "CMT",
-  "schema:value": "10"
-}
-```
-
-### Depth
-
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :x: | :heavy_check_mark: | :heavy_check_mark: | 
-
-```json
-"schema:depth": {
-  "@type": "schema:QuantitativeValue",
-  "schema:unitCode": "CMT",
-  "schema:value": "10"
-}
-```
-
-### Weight
-
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :x: | :heavy_check_mark: | :heavy_check_mark: | 
-
-```json
-"schema:weight": {
-  "@type": "schema:QuantitativeValue",
-  "schema:unitCode": "KGM",
-  "schema:value": "10"
-}
 ```
 
 # Namespaces	

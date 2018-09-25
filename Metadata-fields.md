@@ -422,6 +422,22 @@ TODO see mods:relatedItem in samvera mapping
 
 #### Description
 
+Contributors. The list of possible roles comes from [MARC Code List for Relators](https://www.loc.gov/marc/relators/relaterm.html) with following Phaidra extensions:
+
+```js
+'initiator': 'Initiator',
+'evaluator': 'Evaluator',
+'technicalinspector': 'Technical inspector',
+'textprocessor': 'Textprocessor',
+'pedagogicexpert': 'Pedagogic expert',
+'interpreter': 'Interpreter',
+'digitiser': 'Digitiser',
+'keeperoftheoriginal': 'Keeper of the original',
+'adviser': 'Adviser',
+'degreegrantor': 'Degree grantor',
+'uploader': 'Uploader',
+```
+
 #### Form definition example
 
 ```js

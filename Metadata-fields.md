@@ -298,6 +298,10 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 | :----: | :----: | :----: |
 | :heavy_check_mark: | :x: | :x: |
 
+| Predicate | Component | Required | Multiplicable | Multilingual | Ordered |
+| :----: | :----: | :----: | :----: | :----: | :----: |
+| dcterms:type | p-select | :heavy_check_mark: | :x: | :x: | :x: |
+
 see also [COAR Resource Type Vocabulary](http://vocabularies.coar-repositories.org/documentation/resource_types/)
 
 ```json

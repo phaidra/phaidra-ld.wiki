@@ -57,7 +57,9 @@
 
 [Namespaces](#namespaces) 
 
-# Digital object metadata
+# Introduction
+
+## Digital object metadata
 
 Digital object metadata can contain all metadata fields where 'digital' has a  :heavy_check_mark:
 
@@ -103,7 +105,7 @@ Digital object metadata can contain all metadata fields where 'digital' has a  :
 ]
 ```
 
-# Analog object metadata
+## Analog object metadata
 
 Analog object metadata can contain all metadata fields where 'analog' has a  :heavy_check_mark:
 
@@ -178,7 +180,7 @@ Analog object metadata can contain all metadata fields where 'analog' has a  :he
 }
 ```
 
-# Subject metadata
+## Subject metadata
 
 Subject metadata can contain all metadata fields where 'subject' has a  :heavy_check_mark:
 

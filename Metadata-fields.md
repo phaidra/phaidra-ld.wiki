@@ -23,6 +23,7 @@
 * [Subject](#subject)  
   * [Classification](#classification)
   * [Ad hoc classification](#ad-hoc-classification)
+  * [Keywords](#keywords)
   * [Temporal coverage](#temporal-coverage)
   * [Ethnographic term](#ethnographic-term)
 
@@ -324,7 +325,8 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
     {
       "@type": "phaidra:ConditionNote",
       "rdfs:label": {
-         "@value": "Top-left corner damaged by plasma cannon"
+         "@value": "Top-left corner damaged by plasma cannon",
+         "@language": "eng"
       }
     }
 ]
@@ -334,11 +336,11 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 
 | Label | Class | Comment |
 | ----------------------- | ------------------------ | ----------------- |
-| Remark | Remark | Additional information |
-| Condition | ConditionNote | Condition of the analogue object |
-| Reproduction note | ReproductionNote | States if the analogue object is a copy or an original |
-| Digitization note | DigitizationNote | Describes the digitization process (eg. scanner, OCR process...) |
-| Stamp | StampNote | Describes a stamp found on the analogue object |
+| Remark | phaidra:Remark | Additional information |
+| Condition | phaidra:ConditionNote | Condition of the analogue object |
+| Reproduction note | phaidra:ReproductionNote | States if the analogue object is a copy or an original |
+| Digitization note | phaidra:DigitizationNote | Describes the digitization process (eg. scanner, OCR process...) |
+| Stamp | phaidra:Stamp | Describes a stamp found on the analogue object |
 
 ### Language
 
@@ -435,7 +437,7 @@ Contributors. The list of possible roles comes from [MARC Code List for Relators
 'keeperoftheoriginal': 'Keeper of the original',
 'adviser': 'Adviser',
 'degreegrantor': 'Degree grantor',
-'uploader': 'Uploader',
+'uploader': 'Uploader'
 ```
 
 #### Form definition example
@@ -655,6 +657,52 @@ With date
      "@value": "My Unicorn",
      "@language": "eng"
    }
+  }
+]
+```
+
+### Keywords
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+
+#### Description
+
+Keywords
+
+#### Form definition example
+
+```js
+{
+  predicate: 'dce:subject',
+  metadataset: 'digital',
+  component: 'p-text-field-suggest',
+  suggester: 'keywordsuggester'
+  multiplicable: true,
+  multilingual: true,
+  label: 'Keyword',
+  value: ''
+}
+```
+
+#### JSON-LD Example
+
+```json
+"dce:subject": [
+  {
+    "@type": "skos:Concept",
+    "skos:prefLabel": {
+      "@language": "eng",
+      "@value": "barbaricum"
+    }
+  },
+  {
+    "@type": "skos:Concept",
+    "skos:prefLabel": {
+      "@language": "eng",
+      "@value": "rome"
+    }
   }
 ]
 ```

@@ -581,6 +581,25 @@ With date
 | :----: | :----: | :----: |
 | :heavy_check_mark: | :x: | :x: |
 
+#### Description
+
+Defines license of the digital object.
+
+#### Form definition example
+
+```js
+{
+  predicate: 'edm:rights',
+  metadataset: 'digital',
+  component: 'p-select',
+  vocabulary: 'licenses',
+  label: 'License',
+  value: ''
+}
+```
+
+#### JSON-LD example
+
 ```json
 "edm:rights": [
   "https://creativecommons.org/licenses/by-nc-nd/4.0/"
@@ -593,11 +612,32 @@ With date
 | :----: | :----: | :----: |
 | :heavy_check_mark: | :x: | :x: |
 
+#### Description
+
+Additional rights statement.
+
+#### Form definition example
+
+```js
+{
+  predicate: 'dce:rights',
+  metadataset: 'digital',
+  component: 'p-text-field',
+  multiline: true,
+  multilingual: true,
+  label: 'Rights statement',
+  value: '',
+  language: ''
+}
+```
+
+#### JSON-LD example
+
 ```json
 "dce:rights": [
   {
-    "@value": "vdvfdvdvfdv",
-    "@language": "deu"
+    "@value": "You may find additional information about the copyright status of the Item on the website of the organization that has made the Item available.",
+    "@language": "eng"
   }
 ]
 ```
@@ -762,7 +802,27 @@ Descriptive terms related to ethnographic subject matter like folklore, ethnomus
 
 | Digital | Analog | Subject |
 | :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :x: | 
+| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
+
+#### Description
+
+Describes the funding agency associated with the resource.
+
+#### Form definition example
+
+```js
+{
+  predicate: 'frapo:hasFundingAgency',
+  metadataset: 'digital',
+  component: 'p-funder',
+  multiplicable: true,
+  name: '',
+  nameLanguage: '',
+  identifier: ''
+}
+```
+
+#### JSON-LD example
 
 ```json
 "frapo:hasFundingAgency": [
@@ -781,7 +841,31 @@ Descriptive terms related to ethnographic subject matter like folklore, ethnomus
 
 | Digital | Analog | Subject |
 | :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :x: | 
+| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
+
+#### Description
+
+Describes the project that is associated with the resource.
+
+#### Form definition example
+
+```js
+{
+  predicate: 'frapo:isOutputOf',
+  metadataset: 'digital',
+  component: 'p-project',
+  multiplicable: true,
+  name: '',
+  nameLanguage: '',
+  description: '',
+  descriptionLanguage: '',
+  identifier: '',
+  homepage: ''
+}
+```
+
+#### JSON-LD example
+
 
 ```json
 "frapo:isOutputOf": [

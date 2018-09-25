@@ -681,6 +681,8 @@ Descriptive terms related to ethnographic subject matter like folklore, ethnomus
      "@value": "Vom Vorbild zum Abbild",
      "@language": "deu"
    },
+   "rdfs:comment": "From Object to Icon is an interdisciplinary research project, conducted at the Institute of Egyptology in cooperation with the research group Multimedia Information Systems at the University of Vienna. It is based on the research that was initiated with the project MeKeTRE."
+   "foaf:homepage": "http://meketre.org/"
    "skos:exactMatch": "P25958"
   }
 ]

@@ -420,6 +420,29 @@ TODO see mods:relatedItem in samvera mapping
 | :----: | :----: | :----: |
 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
+#### Description
+
+#### Form definition example
+
+```js
+{
+  predicate: 'role',
+  metadataset: 'digital',
+  component: 'p-entity',
+  type: 'personal',
+  multiplicable: true,
+  ordered: true,
+  ordergroup: 'general-entity',
+  label: 'Contributions',
+  firstname: '',
+  lastname: '',
+  role: '',
+  date: ''
+}
+```
+
+#### JSON-LD example
+
 Personal
 ```json
 "role:aut": [

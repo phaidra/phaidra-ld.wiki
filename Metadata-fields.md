@@ -621,7 +621,27 @@ With date
 | :----: | :----: | :----: |
 | :heavy_check_mark: | :x: | :heavy_check_mark: | 
 
+#### Description
+
 Descriptive terms related to ethnographic subject matter like folklore, ethnomusicology, cultural anthropology, and related fields.
+
+#### Form definition example
+
+```js
+{
+  id: 103,
+  predicate: 'opaque:ethnographic',
+  metadataset: 'digital',
+  component: 'p-text-field-suggest',
+  suggester: 'keywordsuggester',
+  multiplicable: true,
+  multilingual: true,
+  label: 'Sociocultural category',
+  value: ''
+}
+```
+
+#### JSON-LD example
 
 ```json
 "opaque:ethnographic": [ "marcomanni" ]

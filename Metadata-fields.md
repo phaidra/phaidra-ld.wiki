@@ -218,7 +218,27 @@ Subject metadata can contain all metadata fields where 'subject' has a  :heavy_c
 | :----: | :----: | :----: |
 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
 
+#### Description
+
 A name given to the resource. Typically, a Title will be a name by which the resource is formally known.
+
+#### Form definition
+
+```js
+{
+  predicate: 'dce:title',
+  component: 'p-title',
+  required: true,
+  multiplicable: true,
+  multilingual: true,
+  label: 'Title',
+  title: '',
+  subtitle: '',
+  language: '',
+}
+```
+
+#### JSON-LD Example
 
 ```json
 "dce:title": [
@@ -298,6 +318,14 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 | :----: | :----: | :----: |
 | :heavy_check_mark: | :x: | :x: |
 
+#### Description
+
+The Resource Type vocabulary defines concepts to identify the genre of a resource. Such resources, like publications, research data, audio and video objects, are typically deposited in institutional and thematic repositories or published in ejournals. This vocabulary supports a hierarchical model that relates narrower and broader concepts. Multilingual labels regard regional distinctions in language and term. Concepts of this vocabulary are mapped with terms and concepts of similar vocabularies and dictionaries.
+
+[COAR Resource Type Vocabulary](http://vocabularies.coar-repositories.org/documentation/resource_types/)
+
+#### Form definition
+
 ```json
 {
   "predicate": "dcterms:type",
@@ -310,7 +338,7 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 }
 ```
 
-see also [COAR Resource Type Vocabulary](http://vocabularies.coar-repositories.org/documentation/resource_types/)
+#### JSON-LD Example
 
 ```json
 "dcterms:type": [

@@ -263,7 +263,26 @@ A name given to the resource. Typically, a Title will be a name by which the res
 | :----: | :----: | :----: |
 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
 
+#### Description
+
 Information, usually in textual form, on attributes of a resource or some aspect of a resource.
+
+#### From definition example
+
+```js
+{
+  predicate: 'bf:note',
+  component: 'p-text-field',
+  multiline: true,
+  multiplicable: true,
+  multilingual: true,
+  label: 'Description',
+  value: '',
+  language: ''
+}
+```
+
+#### JSON-LD example
 
 ```json
 "bf:note": [

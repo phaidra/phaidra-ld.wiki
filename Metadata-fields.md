@@ -340,7 +340,6 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 | Condition | phaidra:ConditionNote | Condition of the analogue object |
 | Reproduction note | phaidra:ReproductionNote | States if the analogue object is a copy or an original |
 | Digitization note | phaidra:DigitizationNote | Describes the digitization process (eg. scanner, OCR process...) |
-| Stamp | phaidra:Stamp | Describes a stamp found on the analogue object |
 
 ### Language
 
@@ -749,7 +748,15 @@ Descriptive terms related to ethnographic subject matter like folklore, ethnomus
 #### JSON-LD example
 
 ```json
-"opaque:ethnographic": [ "marcomanni" ]
+"opaque:ethnographic": [ 
+  {
+    "@type": "skos:Concept",
+    "skos:prefLabel": {
+      "@value": "marcomanni",
+      "@language": "eng"
+    }
+  }
+]
 ```
 
 ## Funding
@@ -805,7 +812,11 @@ Descriptive terms related to ethnographic subject matter like folklore, ethnomus
 Use for identification number assigned to a particular donation or acquisition of the analogue object.
 
 ```json
-"opaque:cco_accessionNumber": [ "XA1234" ]
+"opaque:cco_accessionNumber": [ 
+  {
+    "@value": "XA1234"
+  }
+]
 ```
 
 ### Call number / Shelf mark
@@ -814,10 +825,31 @@ Use for identification number assigned to a particular donation or acquisition o
 | :----: | :----: | :----: |
 | :x: | :heavy_check_mark: | :x: | 
 
+#### Description
+
 Piece identifier, such as a call or other type of number.
 
+#### Form definition example
+
+```js
+{
+  predicate: 'bf:shelfMark',
+  metadataset: 'analog',
+  component: 'p-text-field',
+  multiplicable: true,
+  label: 'Call number',
+  value: ''
+}
+```
+
+#### JSON-LD example
+
 ```json
-"bf:shelfMark": [ "XA1234" ]
+"bf:shelfMark": [ 
+  {
+    "@value": "XA1234"
+  }
+]
 ```
 
 ### Physical location
@@ -826,8 +858,31 @@ Piece identifier, such as a call or other type of number.
 | :----: | :----: | :----: |
 | :x: | :heavy_check_mark: | :x: | 
 
+#### Description
+
+Location in the holding agency where the item is shelved or stored.
+
+#### Form definition example
+
+```js
+{
+  predicate: 'bf:physicalLocation',
+  metadataset: 'analog',
+  component: 'p-text-field',
+  label: 'Physical location',
+  value: ''
+}
+```
+
+#### JSON-LD example
+
 ```json
-"bf:physicalLocation": "Some Collection, Some institution"
+"bf:physicalLocation": [
+  {
+    "@value": "Some Collection, Some institution",
+    "@language": "eng"
+  }
+]
 ```
 
 ### Stamp
@@ -836,10 +891,35 @@ Piece identifier, such as a call or other type of number.
 | :----: | :----: | :----: |
 | :x: | :heavy_check_mark: | :x: | 
 
+#### Description 
+
 Identifies the stamp on the analogue object.
 
+#### Form definition example
+
+```js
+{
+  predicate: 'phaidra:stamp',
+  metadataset: 'analog',
+  component: 'select',
+  vocabulary: 'https://phaidra.org/vocabularies/stamp/',
+  label: 'Stamp',
+  value: '',
+}
+```
+
+#### JSON-LD example
+
 ```json
-"phaidra:stamp": [ "From the collection of Dr. X. Y. [blue, round]" ]
+"phaidra:stamp": [ 
+  {
+    "@type": "phaidra:Stamp",
+    "rdfs:label": {
+      "@value": "Aus dem Nachlass Frh. Heinrich v. Ferstel"
+    },
+    "skos:exactMatch": "https://phaidra.org/vocabularies/stamp/10891"
+  }
+]
 ```
 
 ### Inscription
@@ -847,6 +927,18 @@ Identifies the stamp on the analogue object.
 | Digital | Analog | Subject |
 | :----: | :----: | :----: |
 | :x: | :heavy_check_mark: | :x: | 
+
+#### Description
+
+Inscription on the analog object
+
+#### Form definition example
+
+```js
+
+```
+
+#### JSON-LD example
 
 ```json
 "vra:hasInscription": [ 

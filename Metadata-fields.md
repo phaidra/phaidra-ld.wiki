@@ -222,12 +222,13 @@ Subject metadata can contain all metadata fields where 'subject' has a  :heavy_c
 
 A name given to the resource. Typically, a Title will be a name by which the resource is formally known.
 
-#### Form definition
+#### Form definition example
 
 ```js
 {
   predicate: 'dce:title',
   component: 'p-title',
+  metadataset: 'digital',
   required: true,
   multiplicable: true,
   multilingual: true,
@@ -324,17 +325,18 @@ The Resource Type vocabulary defines concepts to identify the genre of a resourc
 
 [COAR Resource Type Vocabulary](http://vocabularies.coar-repositories.org/documentation/resource_types/)
 
-#### Form definition
+#### Form definition example
 
-```json
+```js
 {
-  "predicate": "dcterms:type",
-  "component": "p-select",
-  "vocabulary": "http://purl.org/coar/resource_type/",
-  "multiplicable": false,
-  "required": true,
-  "label": "Resource type",
-  "value": ""
+  predicate: 'dcterms:type',
+  component: 'p-select',
+  metadataset: 'digital',
+  vocabulary: 'http://purl.org/coar/resource_type/',
+  multiplicable: false,
+  required: true,
+  label: 'Resource type',
+  value: ''
 }
 ```
 

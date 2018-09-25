@@ -629,7 +629,6 @@ Descriptive terms related to ethnographic subject matter like folklore, ethnomus
 
 ```js
 {
-  id: 103,
   predicate: 'opaque:ethnographic',
   metadataset: 'digital',
   component: 'p-text-field-suggest',

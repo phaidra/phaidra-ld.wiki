@@ -6,7 +6,7 @@
 [Metadata fields](#metadata-fields)
 * [General](#general) 
   * [Title](#title)
-  * [Description](#description)  
+  * [Description](#description-1)  
   * [Language](#language)  
   * [Type of resource](#type-of-resource)  
   * [Membership](#membership)  

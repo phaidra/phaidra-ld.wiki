@@ -35,7 +35,6 @@
   * [Accession number](#accession-number)
   * [Call number / Shelf mark](#call-number--shelf-mark)
   * [Physical location](#physical-location)
-  * [Stamp](#stamp)
   * [Inscription](#inscription)
   * [Material](#material)
   * [Technique](#technique)  
@@ -1002,43 +1001,6 @@ Location in the holding agency where the item is shelved or stored.
 ]
 ```
 
-### Stamp
-
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :x: | :heavy_check_mark: | :heavy_check_mark: | 
-
-#### Description 
-
-Identifies the stamp on the analogue object.
-
-#### Form definition examples
-
-```js
-{
-  predicate: 'phaidra:stamp',
-  metadataset: 'analog',
-  component: 'select',
-  vocabulary: 'https://phaidra.org/vocabularies/stamp/',
-  label: 'Stamp',
-  value: '',
-}
-```
-
-#### JSON-LD example
-
-```json
-"phaidra:stamp": [ 
-  {
-    "@type": "phaidra:Stamp",
-    "rdfs:label": {
-      "@value": "Aus dem Nachlass Frh. Heinrich v. Ferstel"
-    },
-    "skos:exactMatch": "https://phaidra.org/vocabularies/stamp/10891"
-  }
-]
-```
-
 ### Inscription
 
 | Digital | Analog | Subject |
@@ -1047,9 +1009,22 @@ Identifies the stamp on the analogue object.
 
 #### Description
 
-Inscription on the analog object
+All marks or written words added to the object at the time of production or in its subsequent
+history, including signatures, dates, dedications, texts, and colophons, as well as marks, such as the
+stamps of silversmiths, publishers, or printers.
 
 #### Form definition examples
+
+```js
+{
+  predicate: 'vra:hasInscription',
+  metadataset: 'analog',
+  component: 'select',
+  vocabulary: 'https://phaidra.org/vocabularies/stamp/',
+  label: 'Stamp',
+  value: '',
+}
+```
 
 ```js
 {
@@ -1074,6 +1049,13 @@ Inscription on the analog object
     "vra:text": {
       "@value": "I was here. F.",
       "@language": "eng"
+    }
+  },
+  {
+    "@type": "vra:Inscription",
+    "vra:text": {
+      "@value": "Aus dem Nachlass Frh. Heinrich v. Ferstel",
+      "@language": "deu"
     }
   }
 ]

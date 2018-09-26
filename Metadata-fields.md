@@ -241,7 +241,7 @@ Subject metadata are distinguished from a usual subject by using the type phaidr
 
 A name given to the resource. Typically, a Title will be a name by which the resource is formally known.
 
-#### Form definition example
+#### Form definition examples
 
 ```js
 {
@@ -346,7 +346,7 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 | :----: | :----: | :----: |
 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
-#### Form definition example
+#### Form definition examples
 
 ```js
 {
@@ -381,7 +381,7 @@ The Resource Type vocabulary defines concepts to identify the genre of a resourc
 
 [COAR Resource Type Vocabulary](http://vocabularies.coar-repositories.org/documentation/resource_types/)
 
-#### Form definition example
+#### Form definition examples
 
 ```js
 {
@@ -438,7 +438,7 @@ Contributors. The list of possible roles comes from [MARC Code List for Relators
 'uploader': 'Uploader'
 ```
 
-#### Form definition example
+#### Form definition examples
 
 ```js
 {
@@ -587,7 +587,7 @@ With date
 
 Defines license of the digital object.
 
-#### Form definition example
+#### Form definition examples
 
 ```js
 {
@@ -618,7 +618,7 @@ Defines license of the digital object.
 
 Additional rights statement.
 
-#### Form definition example
+#### Form definition examples
 
 ```js
 {
@@ -709,7 +709,7 @@ Additional rights statement.
 
 Keywords
 
-#### Form definition example
+#### Form definition examples
 
 ```js
 {
@@ -755,7 +755,7 @@ Keywords
 
 The temporalCoverage indicates the period that the content applies to, i.e. that it describes.
 
-#### Form definition example
+#### Form definition examples
 
 ```js
 {
@@ -787,7 +787,7 @@ The temporalCoverage indicates the period that the content applies to, i.e. that
 
 Descriptive terms related to ethnographic subject matter like folklore, ethnomusicology, cultural anthropology, and related fields.
 
-#### Form definition example
+#### Form definition examples
 
 ```js
 {
@@ -828,7 +828,7 @@ Descriptive terms related to ethnographic subject matter like folklore, ethnomus
 
 Describes the funding agency associated with the resource.
 
-#### Form definition example
+#### Form definition examples
 
 ```js
 {
@@ -867,7 +867,7 @@ Describes the funding agency associated with the resource.
 
 Describes the project that is associated with the resource.
 
-#### Form definition example
+#### Form definition examples
 
 ```js
 {
@@ -914,7 +914,7 @@ Describes the project that is associated with the resource.
 
 Use for identification number assigned to a particular donation or acquisition of the analogue object.
 
-#### Form definition example
+#### Form definition examples
 
 ```js
 {
@@ -946,7 +946,7 @@ Use for identification number assigned to a particular donation or acquisition o
 
 Piece identifier, such as a call or other type of number.
 
-#### Form definition example
+#### Form definition examples
 
 ```js
 {
@@ -979,7 +979,7 @@ Piece identifier, such as a call or other type of number.
 
 Location in the holding agency where the item is shelved or stored.
 
-#### Form definition example
+#### Form definition examples
 
 ```js
 {
@@ -1012,7 +1012,7 @@ Location in the holding agency where the item is shelved or stored.
 
 Identifies the stamp on the analogue object.
 
-#### Form definition example
+#### Form definition examples
 
 ```js
 {
@@ -1049,7 +1049,7 @@ Identifies the stamp on the analogue object.
 
 Inscription on the analog object
 
-#### Form definition example
+#### Form definition examples
 
 ```js
 {
@@ -1085,7 +1085,27 @@ Inscription on the analog object
 | :----: | :----: | :----: |
 | :x: | :heavy_check_mark: | :heavy_check_mark: | 
 
+#### Description
+
 The substance of which a work or an image is composed. 
+
+#### Form definition examples
+
+```js
+{
+  predicate: 'vra:material',
+  type: 'vra:Material',
+  metadataset: 'analog',
+  component: 'p-text-field',
+  multilingual: true,
+  multiplicable: true,
+  label: 'Material description',
+  value: '',
+  language: ''
+}
+```
+
+#### JSON-LD example
 
 ```json
 "vra:material": [
@@ -1105,8 +1125,40 @@ The substance of which a work or an image is composed.
 | :----: | :----: | :----: |
 | :x: | :heavy_check_mark: | :heavy_check_mark: | 
 
+#### Description
+
 The production or manufacturing processes, techniques, and methods incorporated in the
 fabrication or alteration of the work or image.
+
+#### Form definition examples
+
+```js
+{
+  predicate: 'vra:technique',
+  type: 'vra:Technique',
+  metadataset: 'analog',
+  component: 'select',
+  vocabulary: 'getty-aat-photo',
+  label: 'Technique',
+  value: 'http://vocab.getty.edu/aat/300162056'
+}
+```
+
+```js
+{
+  predicate: 'vra:technique',
+  type: 'vra:Technique',
+  metadataset: 'analog',
+  component: 'p-text-field',
+  multilingual: true,
+  multiplicable: true,
+  label: 'Technique',
+  value: '',
+  language: ''
+}
+```
+
+#### JSON-LD example
 
 ```json
 "vra:hasTechnique": [
@@ -1117,6 +1169,13 @@ fabrication or alteration of the work or image.
         "@language": "eng"
       },
       "skos:exactMatch": "http://vocab.getty.edu/aat/300178677"
+    },
+    {
+      "@type": "vra:Technique",
+      "rdfs:label": {
+        "@value": "in mehreren Schichten aufgebaut",
+        "@language": "deu"
+      }
     }
 ]
 ```
@@ -1126,6 +1185,25 @@ fabrication or alteration of the work or image.
 | Digital | Analog | Subject |
 | :----: | :----: | :----: |
 | :x: | :heavy_check_mark: | :heavy_check_mark: | 
+
+#### Description
+
+The width of the item.
+
+#### Form definition examples
+
+```js
+{
+  predicate: 'schma:width',
+  metadataset: 'analog',
+  component: 'p-dimension',
+  label: 'Width',
+  unit: 'CMT',
+  value: ''
+}
+```
+
+#### JSON-LD example
 
 ```json
 "schema:width": {
@@ -1141,6 +1219,25 @@ fabrication or alteration of the work or image.
 | :----: | :----: | :----: |
 | :x: | :heavy_check_mark: | :heavy_check_mark: | 
 
+#### Description
+
+The height of the item.
+
+#### Form definition examples
+
+```js
+{
+  predicate: 'schma:height',
+  metadataset: 'analog',
+  component: 'p-dimension',
+  label: 'Height',
+  unit: 'CMT',
+  value: ''
+}
+```
+
+#### JSON-LD example
+
 ```json
 "schema:height": {
   "@type": "schema:QuantitativeValue",
@@ -1155,6 +1252,25 @@ fabrication or alteration of the work or image.
 | :----: | :----: | :----: |
 | :x: | :heavy_check_mark: | :heavy_check_mark: | 
 
+#### Description
+
+The depth of the item.
+
+#### Form definition examples
+
+```js
+{
+  predicate: 'schma:depth',
+  metadataset: 'analog',
+  component: 'p-dimension',
+  label: 'Depth',
+  unit: 'CMT',
+  value: ''
+}
+```
+
+#### JSON-LD example
+
 ```json
 "schema:depth": {
   "@type": "schema:QuantitativeValue",
@@ -1168,6 +1284,25 @@ fabrication or alteration of the work or image.
 | Digital | Analog | Subject |
 | :----: | :----: | :----: |
 | :x: | :heavy_check_mark: | :heavy_check_mark: | 
+
+#### Description
+
+The weight of the product or person.
+
+#### Form definition examples
+
+```js
+{
+  predicate: 'schma:weight',
+  metadataset: 'analog',
+  component: 'p-dimension',
+  label: 'Weight',
+  unit: 'KGM',
+  value: ''
+}
+```
+
+#### JSON-LD example
 
 ```json
 "schema:weight": {
@@ -1187,7 +1322,7 @@ fabrication or alteration of the work or image.
 
 A statement of any changes in ownership and custody of the resource since its creation that are significant for its authenticity, integrity, and interpretation. The statement may include a description of any changes successive custodians made to the resource.
 
-#### Form definition example
+#### Form definition examples
 
 ```js
 {

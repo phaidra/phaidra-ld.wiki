@@ -751,6 +751,24 @@ Keywords
 | :----: | :----: | :----: |
 | :heavy_check_mark: | :x: | :heavy_check_mark: |
 
+#### Description
+
+The temporalCoverage indicates the period that the content applies to, i.e. that it describes.
+
+#### Form definition example
+
+```js
+{
+  predicate: 'schema:temporalCoverage',
+  metadataset: 'analog',
+  component: 'p-text-field',
+  label: 'Temporal coverage',
+  value: ''
+}
+```
+
+#### JSON-LD Example
+
 ```json
 "schema:temporalCoverage": [
   {
@@ -1164,6 +1182,27 @@ fabrication or alteration of the work or image.
 | Digital | Analog | Subject |
 | :----: | :----: | :----: |
 | :x: | :heavy_check_mark: | :x: | 
+
+#### Description
+
+A statement of any changes in ownership and custody of the resource since its creation that are significant for its authenticity, integrity, and interpretation. The statement may include a description of any changes successive custodians made to the resource.
+
+#### Form definition example
+
+```js
+{
+  predicate: 'dcterms:provenance',
+  metadataset: 'analog',
+  component: 'p-text-field',
+  multiline: true,
+  multilingual: true,
+  label: 'Provenance',
+  value: '',
+  language: ''
+}
+```
+
+#### JSON-LD example
 
 ```json
 "dctems:provenance": [

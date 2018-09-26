@@ -1392,7 +1392,17 @@ A statement of any changes in ownership and custody of the resource since its cr
 | :----: | :----: | :----: |
 | :heavy_check_mark: | :heavy_check_mark: | :x: | 
 
+#### Description
+
 The duration of the item (movie, audio recording, event, etc.) in [ISO 8601 date format](https://en.wikipedia.org/wiki/ISO_8601#Durations).
+
+#### Form definition examples
+
+```js
+TODO
+```
+
+#### JSON-LD example
 
 ```json
 "schema:duration": "PT4M5S"

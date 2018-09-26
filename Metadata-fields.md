@@ -1339,8 +1339,39 @@ A statement of any changes in ownership and custody of the resource since its cr
 | :----: | :----: | :----: |
 | :x: | :heavy_check_mark: | :heavy_check_mark: | 
 
+#### Description
+
+#### Form definition examples
+
+```js
+{
+  predicate: 'dcterms:spatial',
+  metadataset: 'analog',
+  component: 'p-gbv-suggest-getty',
+  voc: 'tgn',
+  label: 'Place',
+  value: '',
+}
+```
+
+```js
+{
+  predicate: 'dcterms:spatial',
+  metadataset: 'analog',
+  inputtype: 'p-text-field',
+  multilingual: true,
+  multiplicable: true,
+  label: 'Place (local name)',
+  value: '',
+  language: ''
+}
+```
+
+#### JSON-LD example
+
 ```json
-"dcterms:spatial": {
+"dcterms:spatial": [
+ {
   "@type": "schema:Place",
   "skos:exactMatch": [
     "http://vocab.getty.edu/tgn/7003182"
@@ -1362,8 +1393,17 @@ A statement of any changes in ownership and custody of the resource since its cr
       "schema:longitude": "15.95"
     }
   ]
-  
-}
+ },
+ {
+  "@type": "schema:Place",
+  "skos:prefLabel": [
+    {
+       "@value": "Klokotnica",
+       "@language": "sla"
+    }
+  ]
+ }
+]
 ```
 
 ## Technical

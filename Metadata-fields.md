@@ -1516,7 +1516,8 @@ To specify the Mime type of a Resource.
 | EBUCore - the Dublin Core for media | ebucore | http://www.ebu.ch/metadata/ontologies/ebucore/ebucore |
 
 # Resources
-* [Samvera MODS to RDF Working Group: MODS to RDF Mapping Recommendations](https://docs.google.com/document/d/1ffCyIirUkESLefBehafbacsLb_Rq7KJbTxxeoQCyLpw)
+* [Samvera MODS to RDF Working Group: MODS to RDF Mapping Recommendations](https://goo.gl/SGCfev)
+* [Predicate decision tree](https://docs.google.com/document/d/1oMvVlGuBwD5U1251oxNmTZn7WgkNTj6tF-k1hOYjnac/edit)
 * [Notes to BIBFRAME title use](https://www.loc.gov/bibframe/docs/pdf/bf2-titles-march2017.pdf)
 * [VRA Core](http://www.core.vraweb.org/)  
   * [imageOf example](http://core.vraweb.org/examples/html/example029_full.html)  

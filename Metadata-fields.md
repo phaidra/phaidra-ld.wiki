@@ -507,7 +507,8 @@ With ID
   ]
 ```
 
-With date
+With date  
+:exclamation: dcterms:date is not valid in schema:Person, but I find it practical because the role (eg photographer) often implicitly defines an event (was photographed) and simply adding a date as it was in uwmetadata is a simple solution to otherwise rather complex modeling of roles and events separately.
 ```json
 "role:aut": [
     {

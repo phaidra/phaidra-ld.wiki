@@ -1436,7 +1436,23 @@ TODO
 | :----: | :----: | :----: |
 | :heavy_check_mark: | :x: | :x: | 
 
+#### Description
+
 The name of the file containing the Resource.
+
+#### Form definition examples
+
+```js
+{
+  predicate: 'ebucore:filename',
+  metadataset: 'digital',
+  component: 'p-text-field',
+  label: 'Filename',
+  value: ''
+}
+```
+
+#### JSON-LD example
 
 ```json
 "ebucore:filename": "test.jpg"
@@ -1448,7 +1464,24 @@ The name of the file containing the Resource.
 | :----: | :----: | :----: |
 | :heavy_check_mark: | :x: | :x: | 
 
+#### Description
+
 To specify the Mime type of a Resource.
+
+#### Form definition example
+
+```js
+{
+  predicate: 'ebucore:hasMimeType',
+  metadataset: 'digital',
+  component: 'p-select',
+  vocabulary: 'mime-types',
+  label: 'MIME type',
+  value: 'image/tiff'
+}
+```
+
+#### JSON-LD example
 
 ```json
 "ebucore:hasMimeType": "image/tiff"

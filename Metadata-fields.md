@@ -54,6 +54,8 @@
 
 [Namespaces](#namespaces) 
 
+[Resources](#resources) 
+
 # Introduction
 
 See [Phaidra Metadata](https://github.com/phaidra/phaidra-ld/wiki/Phaidra-Metadata) wiki page for a brief introduction to the concept of "digital object", "analog object" and "subject" metadata.

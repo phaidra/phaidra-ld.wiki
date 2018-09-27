@@ -508,7 +508,7 @@ With ID
 ```
 
 With date  
-:exclamation: dcterms:date is not valid in schema:Person, but I find it practical because the role (eg photographer) often implicitly defines an event (was photographed) and adding a date to it (as it is in uwmetadata) is a simple solution to otherwise rather complex modeling of roles and events separately.
+:exclamation: dcterms:date is not valid in schema:Person, but I find it practical because the role (eg photographer) often implicitly defines an event (was photographed) and adding a date to it (as it is in uwmetadata) is a simple solution to otherwise rather complex modeling of roles through events. Samvera mapping does not seem to respect the ontologies 100% either, so I guess we can get away with this.
 ```json
 "role:aut": [
     {

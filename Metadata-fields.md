@@ -82,9 +82,7 @@ Digital object metadata can contain all metadata fields where 'digital' has a  :
     }
   }
 ],
-"edm:rights": [
-  "https://creativecommons.org/licenses/by-nc-nd/4.0/"
-],
+"edm:rights": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
 "phaidra:digitizedObject": [ ... see Analog object metadata ... ],
 "dcterms:subject": [ 
   {
@@ -603,9 +601,7 @@ Defines license of the digital object.
 #### JSON-LD example
 
 ```json
-"edm:rights": [
-  "https://creativecommons.org/licenses/by-nc-nd/4.0/"
-]
+"edm:rights": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
 ```
 
 ### Rights statement

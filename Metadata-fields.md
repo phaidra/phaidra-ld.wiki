@@ -1062,18 +1062,20 @@ stamps of silversmiths, publishers, or printers.
 
 #### JSON-LD example
 
+:exclamation: The text should probably be under vra:text but it does not bring much (?) so I stay with rdfs:label
+
 ```json
 "vra:hasInscription": [ 
   {
     "@type": "vra:Inscription",
-    "vra:text": {
+    "rdfs:label": {
       "@value": "I was here. F.",
       "@language": "eng"
     }
   },
   {
     "@type": "vra:Inscription",
-    "vra:text": {
+    "rdfs:label": {
       "@value": "Aus dem Nachlass Frh. Heinrich v. Ferstel",
       "@language": "deu"
     }

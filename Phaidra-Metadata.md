@@ -71,7 +71,7 @@ What metadata an object contain might depend on it's type and content.
 - analogue object metadata
 - subject metadata
 
-![PhaidraMetadataSchemaPicture](https://github.com/phaidra/phaidra-ld/blob/master/PhaidraMetadataSchemaPicture.jpg)
+![PhaidraMetadataSchemaPicture](https://github.com/phaidra/phaidra-ld/blob/master/PhaidraMetadataSchemaPicture.svg)
 
 As the example demonstrates, we might need subject metadata, otherwise it's not clear whether eg. dimensions describe the dimensions of the photography or of the photographed object.
 

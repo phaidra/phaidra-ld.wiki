@@ -112,7 +112,8 @@ Digital object metadata can contain all metadata fields where 'digital' has a  :
 Analog object metadata can contain all metadata fields where 'analog' has a  :heavy_check_mark:
 
 ```json
-"phaidra:digitizedObject": {
+"dcterms:subject": {
+  "@type":"phaidra:digitizedObject",
   "dce:title": [
     {
       "@type": "bf:Title",

@@ -1144,7 +1144,9 @@ fabrication or alteration of the work or image.
   component: 'select',
   vocabulary: 'getty-aat-photo',
   label: 'Technique',
-  value: 'http://vocab.getty.edu/aat/300162056'
+  value: 'http://vocab.getty.edu/aat/300162056',
+  preflabels: {},
+  rdfslabels: {}
 }
 ```
 

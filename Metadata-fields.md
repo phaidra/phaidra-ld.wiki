@@ -919,7 +919,10 @@ Describes the project that is associated with the resource.
      "@value": "Vom Vorbild zum Abbild",
      "@language": "deu"
    },
-   "rdfs:comment": "From Object to Icon is an interdisciplinary research project, conducted at the Institute of Egyptology in cooperation with the research group Multimedia Information Systems at the University of Vienna. It is based on the research that was initiated with the project MeKeTRE.",
+   "rdfs:comment": {
+      "@value": "From Object to Icon is an interdisciplinary research project, conducted at the Institute of Egyptology in cooperation with the research group Multimedia Information Systems at the University of Vienna. It is based on the research that was initiated with the project MeKeTRE.",
+      "@language": "eng"
+   },
    "foaf:homepage": "http://meketre.org/",
    "skos:exactMatch": "P25958"
   }

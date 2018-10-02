@@ -85,7 +85,6 @@ Digital object metadata can contain all metadata fields where 'digital' has a  :
   }
 ],
 "edm:rights": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-"phaidra:digitizedObject": [ ... see Analog object metadata ... ],
 "dcterms:subject": [ 
   {
    "@type":"skos:Concept",
@@ -100,6 +99,10 @@ Digital object metadata can contain all metadata fields where 'digital' has a  :
   {
     "@type":"phaidra:Subject",
     ... see Subject metadata ...
+  },
+  {
+    "@type":"phaidra:digitizedObject",
+    ... see Analog object metadata ...
   }
 ]
 ```

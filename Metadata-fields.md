@@ -1128,7 +1128,7 @@ The substance of which a work or an image is composed.
 
 | Digital | Analog | Subject |
 | :----: | :----: | :----: |
-| :x: | :heavy_check_mark: | :heavy_check_mark: | 
+| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
 
 #### Description
 

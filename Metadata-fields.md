@@ -534,6 +534,16 @@ With date
 | :----: | :----: | :----: |
 | :heavy_check_mark: | :heavy_check_mark: | :x: |
 
+#### Description
+
+TODO
+
+#### Form definition examples
+
+TODO
+
+#### JSON-LD example
+
 ```json
 "bf:provisionActivity": [
   {
@@ -565,6 +575,16 @@ With date
 | Digital | Analog | Subject |
 | :----: | :----: | :----: |
 | :heavy_check_mark: | :heavy_check_mark: | :x: |
+
+#### Description
+
+TODO
+
+#### Form definition examples
+
+TODO
+
+#### JSON-LD example
 
 ```json
 "rdau:containedIn.en": {

@@ -1145,7 +1145,6 @@ fabrication or alteration of the work or image.
   vocabulary: 'getty-aat-photo',
   label: 'Technique',
   value: 'http://vocab.getty.edu/aat/300162056',
-  preflabels: {},
   rdfslabels: {}
 }
 ```
@@ -1375,6 +1374,8 @@ A statement of any changes in ownership and custody of the resource since its cr
   voc: 'tgn',
   label: 'Place',
   value: '',
+  preflabels: {},
+  rdfslabels: {}
 }
 ```
 

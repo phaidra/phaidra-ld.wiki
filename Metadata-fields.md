@@ -956,11 +956,7 @@ Use for identification number assigned to a particular donation or acquisition o
 #### JSON-LD example
 
 ```json
-"opaque:cco_accessionNumber": [ 
-  {
-    "@value": "XA1234"
-  }
-]
+"opaque:cco_accessionNumber": [ "XA1234" ]
 ```
 
 ### Call number / Shelf mark
@@ -989,11 +985,7 @@ Piece identifier, such as a call or other type of number.
 #### JSON-LD example
 
 ```json
-"bf:shelfMark": [ 
-  {
-    "@value": "XA1234"
-  }
-]
+"bf:shelfMark": [ "XA1234" ]
 ```
 
 ### Physical location

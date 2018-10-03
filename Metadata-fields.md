@@ -1203,7 +1203,7 @@ The width of the item.
   metadataset: 'analog',
   component: 'p-dimension',
   label: 'Width',
-  unit: 'CMT',
+  unitCode: 'CMT',
   value: ''
 }
 ```
@@ -1236,7 +1236,7 @@ The height of the item.
   metadataset: 'analog',
   component: 'p-dimension',
   label: 'Height',
-  unit: 'CMT',
+  unitCode: 'CMT',
   value: ''
 }
 ```
@@ -1269,7 +1269,7 @@ The depth of the item.
   metadataset: 'analog',
   component: 'p-dimension',
   label: 'Depth',
-  unit: 'CMT',
+  unitCode: 'CMT',
   value: ''
 }
 ```
@@ -1302,7 +1302,7 @@ The weight of the product or person.
   metadataset: 'analog',
   component: 'p-dimension',
   label: 'Weight',
-  unit: 'KGM',
+  unitCode: 'KGM',
   value: ''
 }
 ```

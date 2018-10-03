@@ -296,6 +296,7 @@ Information, usually in textual form, on attributes of a resource or some aspect
 ```js
 {
   predicate: 'bf:note',
+  type: 'bf:Note',
   metadataset: 'digital',
   component: 'p-text-field',
   multiplicable: true,
@@ -340,6 +341,7 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 
 | Label | Class | Comment |
 | ----------------------- | ------------------------ | ----------------- |
+| <default> | bf:Note | General description |
 | Remark | phaidra:Remark | Additional information |
 | Condition | phaidra:ConditionNote | Condition of the analogue object |
 | Reproduction note | phaidra:ReproductionNote | States if the analogue object is a copy or an original |

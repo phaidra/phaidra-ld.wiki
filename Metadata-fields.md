@@ -1421,7 +1421,7 @@ A statement of any changes in ownership and custody of the resource since its cr
  },
  {
   "@type": "schema:Place",
-  "skos:prefLabel": [
+  "rdfs:label": [
     {
        "@value": "Klokotnica",
        "@language": "sla"

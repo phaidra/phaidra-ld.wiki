@@ -99,12 +99,12 @@ Digital object metadata can contain all metadata fields where 'digital' has a  :
   {
     "@type":"phaidra:Subject",
     ... see Subject metadata ...
-  },
-  {
-    "@type":"phaidra:DigitizedObject",
-    ... see Analog object metadata ...
   }
-]
+],
+"phaidra:digitizedObject": {
+  "@type":"phaidra:DigitizedObject",
+  ... see Analog object metadata ...
+}
 ```
 
 ## Analog object metadata

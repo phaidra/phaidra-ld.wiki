@@ -1550,3 +1550,4 @@ To specify the Mime type of a Resource.
 * [VRA Core](http://www.core.vraweb.org/)  
   * [imageOf example](http://core.vraweb.org/examples/html/example029_full.html)  
   * [TTL example](https://github.com/mixterj/VRA-RDF-Project/blob/master/data/sample/ttl/record2.ttl)
+  * [Mapping of fcrepo3 attributes](https://github.com/fcrepo4-exts/migration-utils)

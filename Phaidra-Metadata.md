@@ -1,3 +1,5 @@
+:exclamation: :exclamation: :exclamation: This specification is a draft :exclamation: :exclamation: :exclamation: 
+
 * [An example](#an-example)
 * [Metadata types](#metadata-types)
 * [More examples](#more-examples)

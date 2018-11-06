@@ -1,3 +1,5 @@
+:exclamation: :exclamation: :exclamation: This specification is a draft :exclamation: :exclamation: :exclamation: 
+
 [Introduction](#introduction)
 * [Digital object metadata](#digital-object-metadata)  
 * [Analog object metadata](#analog-object-metadata)  

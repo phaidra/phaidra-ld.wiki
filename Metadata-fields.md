@@ -17,6 +17,7 @@
   * [Roles](#roles)
   * [Publisher](#publisher)  
   * [Journal](#journal)
+  * [Bibliographic relations](#bibliographic-relations)
 
 * [Rights](#rights) 
   * [License](#license)
@@ -576,7 +577,7 @@ TODO
 ]
 ```
 
-### Journal
+### Contained In
 
 | Digital | Analog | Subject |
 | :----: | :----: | :----: |
@@ -605,6 +606,38 @@ TODO
 },
 "schema:pageStart": "4387",
 "schema:pageEnd": "4394"
+```
+
+### Adaptation of
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:  |
+
+#### Description
+
+Relates a work to a work that has been modified for a purpose, use, or medium other than that for which it was originally intended.
+
+#### Form definition examples
+
+TODO
+
+:question: Should we not use dce:title->bf:Title for the title of the journal?
+
+#### JSON-LD example
+
+```json
+"rdau:adaptationOf.en": {
+  "@type": "schema:CreativeWork",
+  "dce:title": {
+    "@type": "bf:Title",
+    "bf:mainTitle": {
+      "@value": "The Third Son",
+      !"@language": "eng"
+    },
+    
+  }
+}
 ```
 
 ## Rights
@@ -1536,7 +1569,7 @@ To specify the Mime type of a Resource.
 | FOAF (Friend of a Friend) | foaf | http://xmlns.com/foaf/spec/# |
 | OpaqueNamespace  | opaque | http://opaquenamespace.org/ [might change]  |
 | Portland Common Data Model | pcdm |	http://pcdm.org/models# |
-| RDA Unconstrained | rdau | http://rdaregistry.info/Elements/u/# |
+| RDA Unconstrained | rdau | http://rdaregistry.info/Elements/u/ |
 | The RDF Concepts Vocabulary (RDF) | rdf | http://www.w3.org/1999/02/22-rdf-syntax-ns# |
 | RDF Schema 1.1 | rdfs | https://www.w3.org/TR/rdf-schema/ |
 | MARC Code List for Relators | relators | http://id.loc.gov/vocabulary/relators |

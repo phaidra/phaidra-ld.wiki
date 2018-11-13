@@ -590,6 +590,8 @@ TODO
 
 TODO
 
+:question: Should we not use dce:title->bf:Title for the title of the journal?
+
 #### JSON-LD example
 
 ```json

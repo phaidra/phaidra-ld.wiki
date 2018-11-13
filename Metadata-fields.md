@@ -7,31 +7,33 @@
 
 [Metadata fields](#metadata-fields)
 * [General](#general) 
-  * [Title](#title)
-  * [Description](#description-1)  
-  * [Language](#language)  
   * [Type of resource](#type-of-resource)  
   * [Membership](#membership)  
 
 * [Bibliographic](#bibliographic) 
+  * [Title](#title)
+  * [Language](#language)  
   * [Roles](#roles)
   * [Publisher](#publisher)  
-  * [Genre](#genre)
+  * [Awards](#awards)  
+
 * [Bibliographic relations](#bibliographic-relations)
   * [Contained In](#contained-in)
   * [Adaptation Of](#adaptation-of)
 
-* [Rights](#rights) 
-  * [License](#license)
-  * [Rights statement](#rights-statement)
-
 * [Content](#content)  
+  * [Description](#description-1)  
+  * [Genre](#genre)
   * [Classification](#classification)
   * [Ad hoc classification](#ad-hoc-classification)
   * [Keywords](#keywords)
   * [Temporal coverage](#temporal-coverage)
   * [Ethnographic term](#ethnographic-term)
   * [Supplementary material](#supplementary-material)
+
+* [Rights](#rights) 
+  * [License](#license)
+  * [Rights statement](#rights-statement)
 
 * [Funding](#funding)
   * [Funder](#funder)
@@ -245,145 +247,8 @@ Subject metadata are distinguished from a usual subject by using the type phaidr
 
 ## General
 
-### Title 
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
 
-#### Description
-
-A name given to the resource. Typically, a Title will be a name by which the resource is formally known.
-
-#### Form definition examples
-
-```js
-{
-  predicate: 'dce:title',
-  metadataset: 'digital',
-  component: 'p-title',
-  required: true,
-  multiplicable: true,
-  multilingual: true,
-  label: 'Title',
-  title: '',
-  subtitle: '',
-  language: '',
-}
-```
-
-#### JSON-LD Example
-
-```json
-"dce:title": [
-    {
-      "@type": "bf:Title",
-      "bf:mainTitle": {
-        "@value": "This is the main title",
-        "@language": "deu"
-      },
-      "bf:subtitle": {
-        "@value": "This is subtitle",
-        "@language": "deu"
-      }
-    }
-]
-```
-
-### Description
-
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
-
-#### Description
-
-Information, usually in textual form, on attributes of a resource or some aspect of a resource.
-
-#### From definition example
-
-```js
-{
-  predicate: 'bf:note',
-  type: 'bf:Note',
-  metadataset: 'digital',
-  component: 'p-text-field',
-  multiplicable: true,
-  multilingual: true,
-  multiline: true,
-  label: 'Description',
-  value: '',
-  language: ''
-}
-```
-
-#### JSON-LD example
-
-```json
-"bf:note": [
-    {
-      "@type": "bf:Note",
-      "rdfs:label": {
-        "@value": "This is a description",
-        "@language": "deu"
-      }
-    }
-]
-```
-
-A note may have a type, expressed by class. There are no specific note classes defined within
-BIBFRAME, so the class would be from our own [vocabulary](#description-type-vocabulary). 
-
-```json
-"bf:note": [
-    {
-      "@type": "phaidra:ConditionNote",
-      "rdfs:label": {
-         "@value": "Top-left corner damaged by plasma cannon",
-         "@language": "eng"
-      }
-    }
-]
-```
-
-#### Description type vocabulary
-
-| Label | Class | Comment |
-| ----------------------- | ------------------------ | ----------------- |
-| <default> | bf:Note | General description |
-| Remark | phaidra:Remark | Additional information |
-| Condition | phaidra:ConditionNote | Condition of the analogue object |
-| Reproduction note | phaidra:ReproductionNote | States if the analogue object is a copy or an original |
-| Digitization note | phaidra:DigitizationNote | Describes the digitization process (eg. scanner, OCR process...) |
-
-### Language
-
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-
-#### Form definition examples
-
-```js
-{
-  predicate: 'dcterms:language',
-  metadataset: 'digital',
-  component: 'p-select',
-  vocabulary: 'lang',
-  required: true,
-  multiplicable: true,
-  label: 'Language',
-  value: ''
-}
-```
-
-#### JSON-LD example
-
-```json
-"dcterms:language": [
-  "deu"
-]
-```
 
 ### Type of resource
 
@@ -429,6 +294,79 @@ The Resource Type vocabulary defines concepts to identify the genre of a resourc
 TODO see mods:relatedItem in samvera mapping
 
 ## Bibliographic
+
+### Title 
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
+
+#### Description
+
+A name given to the resource. Typically, a Title will be a name by which the resource is formally known.
+
+#### Form definition examples
+
+```js
+{
+  predicate: 'dce:title',
+  metadataset: 'digital',
+  component: 'p-title',
+  required: true,
+  multiplicable: true,
+  multilingual: true,
+  label: 'Title',
+  title: '',
+  subtitle: '',
+  language: '',
+}
+```
+
+#### JSON-LD Example
+
+```json
+"dce:title": [
+    {
+      "@type": "bf:Title",
+      "bf:mainTitle": {
+        "@value": "This is the main title",
+        "@language": "deu"
+      },
+      "bf:subtitle": {
+        "@value": "This is subtitle",
+        "@language": "deu"
+      }
+    }
+]
+```
+### Language
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+
+#### Form definition examples
+
+```js
+{
+  predicate: 'dcterms:language',
+  metadataset: 'digital',
+  component: 'p-select',
+  vocabulary: 'lang',
+  required: true,
+  multiplicable: true,
+  label: 'Language',
+  value: ''
+}
+```
+
+#### JSON-LD example
+
+```json
+"dcterms:language": [
+  "deu"
+]
+```
 
 ### Roles
 
@@ -583,34 +521,7 @@ TODO
 ]
 ```
 
-### Genre
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-
-#### Description
-
-A term or terms that designate a category characterizing a particular style, form, or content, such as artistic, musical, literary composition, etc.
-
-#### Form definition examples
-
-TODO
-
-#### JSON-LD example
-
-```json
-"edm:hasType": [
-  {
-    "@type": "skos:Concept",
-    "rdfs:label": {
-      "@value": "science-fiction film",
-      "@language": "eng"
-    },
-    "skos:exactMatch": "http://vocab.getty.edu/aat/300375155"
-  }
-]
-```
 
 ## Bibliographic relations
 
@@ -691,57 +602,30 @@ TODO
 ]
 ```
 
-## Rights
+## Content
 
-### License
-
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :x: | :x: |
-
-#### Description
-
-Defines license of the digital object.
-
-#### Form definition examples
-
-```js
-{
-  predicate: 'edm:rights',
-  metadataset: 'digital',
-  component: 'p-select',
-  vocabulary: 'licenses',
-  label: 'License',
-  value: ''
-}
-```
-
-#### JSON-LD example
-
-```json
-"edm:rights": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
-```
-
-### Rights statement
+### Description
 
 | Digital | Analog | Subject |
 | :----: | :----: | :----: |
-| :heavy_check_mark: | :x: | :x: |
+| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
 
 #### Description
 
-Additional rights statement.
+Information, usually in textual form, on attributes of a resource or some aspect of a resource.
 
-#### Form definition examples
+#### From definition example
 
 ```js
 {
-  predicate: 'dce:rights',
+  predicate: 'bf:note',
+  type: 'bf:Note',
   metadataset: 'digital',
   component: 'p-text-field',
-  multiline: true,
+  multiplicable: true,
   multilingual: true,
-  label: 'Rights statement',
+  multiline: true,
+  label: 'Description',
   value: '',
   language: ''
 }
@@ -750,15 +634,70 @@ Additional rights statement.
 #### JSON-LD example
 
 ```json
-"dce:rights": [
-  {
-    "@value": "You may find additional information about the copyright status of the Item on the website of the organization that has made the Item available.",
-    "@language": "eng"
-  }
+"bf:note": [
+    {
+      "@type": "bf:Note",
+      "rdfs:label": {
+        "@value": "This is a description",
+        "@language": "deu"
+      }
+    }
 ]
 ```
 
-## Content
+A note may have a type, expressed by class. There are no specific note classes defined within
+BIBFRAME, so the class would be from our own [vocabulary](#description-type-vocabulary). 
+
+```json
+"bf:note": [
+    {
+      "@type": "phaidra:ConditionNote",
+      "rdfs:label": {
+         "@value": "Top-left corner damaged by plasma cannon",
+         "@language": "eng"
+      }
+    }
+]
+```
+
+#### Description type vocabulary
+
+| Label | Class | Comment |
+| ----------------------- | ------------------------ | ----------------- |
+| <default> | bf:Note | General description |
+| Remark | phaidra:Remark | Additional information |
+| Condition | phaidra:ConditionNote | Condition of the analogue object |
+| Reproduction note | phaidra:ReproductionNote | States if the analogue object is a copy or an original |
+| Digitization note | phaidra:DigitizationNote | Describes the digitization process (eg. scanner, OCR process...) |
+
+### Genre
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+
+#### Description
+
+A term or terms that designate a category characterizing a particular style, form, or content, such as artistic, musical, literary composition, etc.
+
+#### Form definition examples
+
+TODO
+
+#### JSON-LD example
+
+```json
+"edm:hasType": [
+  {
+    "@type": "skos:Concept",
+    "rdfs:label": {
+      "@value": "science-fiction film",
+      "@language": "eng"
+    },
+    "skos:exactMatch": "http://vocab.getty.edu/aat/300375155"
+  }
+]
+```
 
 ### Classification
 
@@ -966,6 +905,75 @@ TODO
   }
 ]
 ```
+
+## Rights
+
+### License
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :x: | :x: |
+
+#### Description
+
+Defines license of the digital object.
+
+#### Form definition examples
+
+```js
+{
+  predicate: 'edm:rights',
+  metadataset: 'digital',
+  component: 'p-select',
+  vocabulary: 'licenses',
+  label: 'License',
+  value: ''
+}
+```
+
+#### JSON-LD example
+
+```json
+"edm:rights": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+```
+
+### Rights statement
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :x: | :x: |
+
+#### Description
+
+Additional rights statement.
+
+#### Form definition examples
+
+```js
+{
+  predicate: 'dce:rights',
+  metadataset: 'digital',
+  component: 'p-text-field',
+  multiline: true,
+  multilingual: true,
+  label: 'Rights statement',
+  value: '',
+  language: ''
+}
+```
+
+#### JSON-LD example
+
+```json
+"dce:rights": [
+  {
+    "@value": "You may find additional information about the copyright status of the Item on the website of the organization that has made the Item available.",
+    "@language": "eng"
+  }
+]
+```
+
+
 
 ## Funding
 

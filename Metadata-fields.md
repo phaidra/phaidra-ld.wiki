@@ -1570,6 +1570,30 @@ TODO
 ]
 ```
 
+### Sound characteristic
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :x: | 
+
+#### Description
+
+Technical specification relating to the encoding of sound in a resource.
+
+#### Form definition examples
+
+```js
+TODO
+```
+
+#### JSON-LD example
+
+```json
+"bf:soundCharacteristic": [
+  "DD 1.0 Mono"
+]
+```
+	
 ### Duration
 
 | Digital | Analog | Subject |

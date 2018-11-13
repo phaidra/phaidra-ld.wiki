@@ -521,7 +521,45 @@ TODO
 ]
 ```
 
+### Awards
 
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+
+#### Description
+
+Information on awards associated with the described resource.
+
+:exclamation: Bibframe says this should be literal, but I can see it being exactMatch to some awards vocabulary? So I keep it as skos:Concept.
+
+#### Form definition examples
+
+TODO
+
+#### JSON-LD example
+
+```json
+"bf:awards": [
+  {
+    "@type": "skos:Concept",
+    "skos:prefLabel": [
+      {
+        "@value": "Butaca Awards 2002: Millor actor català de cinema"
+      } 
+    ]
+  },
+  {
+    "@type": "skos:Concept",
+    "skos:prefLabel": [
+      {
+        "@value": "Karlovy Vary International Film Festival 2002: Special Mention",
+        "@language": "eng"
+      } 
+    ]
+  }
+]
+```
 
 ## Bibliographic relations
 

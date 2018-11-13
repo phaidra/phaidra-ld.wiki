@@ -16,8 +16,9 @@
 * [Bibliographic](#bibliographic) 
   * [Roles](#roles)
   * [Publisher](#publisher)  
-  * [Journal](#journal)
-  * [Bibliographic relations](#bibliographic-relations)
+* [Bibliographic relations](#bibliographic-relations)
+  * [Contained In](#contained-in)
+  * [Adaptation Of](#adaptation-of)
 
 * [Rights](#rights) 
   * [License](#license)
@@ -576,6 +577,8 @@ TODO
   }
 ]
 ```
+
+## Bibliographic relations
 
 ### Contained In
 

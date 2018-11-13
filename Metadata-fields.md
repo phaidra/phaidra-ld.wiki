@@ -25,12 +25,13 @@
   * [License](#license)
   * [Rights statement](#rights-statement)
 
-* [Subject](#subject)  
+* [Content](#content)  
   * [Classification](#classification)
   * [Ad hoc classification](#ad-hoc-classification)
   * [Keywords](#keywords)
   * [Temporal coverage](#temporal-coverage)
   * [Ethnographic term](#ethnographic-term)
+  * [Supplementary material](#supplementary-material)
 
 * [Funding](#funding)
   * [Funder](#funder)
@@ -757,7 +758,7 @@ Additional rights statement.
 ]
 ```
 
-## Subject
+## Content
 
 ### Classification
 
@@ -924,6 +925,43 @@ Descriptive terms related to ethnographic subject matter like folklore, ethnomus
     "skos:prefLabel": {
       "@value": "marcomanni",
       "@language": "eng"
+    }
+  }
+]
+```
+
+### Supplementary material
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :x: | 
+
+#### Description
+
+Material such as an index, bibliography, appendix intended to supplement the primary content of a resource.
+
+#### Form definition examples
+
+```js
+TODO
+```
+
+#### JSON-LD example
+
+```json
+"bf:supplementaryContent": [ 
+  {
+    "@type": "bf:SupplementaryContent",
+    "skos:prefLabel": {
+      "@value": "Interaktive Menü",
+      "@language": "deu"
+    }
+  },
+  {
+    "@type": "bf:SupplementaryContent",
+    "skos:prefLabel": {
+      "@value": "Szenenauswahl",
+      "@language": "deu"
     }
   }
 ]

@@ -53,6 +53,8 @@
 * [Georeference](#georeference)  
 
 * [Technical](#technical)  
+  * [Available language](#available-language)
+  * [Subtitle language](#subtitle-language)
   * [Duration](#duration)
   * [File name](#file-name)
   * [MIME type](#mime-type)
@@ -365,7 +367,7 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
   predicate: 'dcterms:language',
   metadataset: 'digital',
   component: 'p-select',
-  vocabulary: 'http://id.loc.gov/vocabulary/iso639-2',
+  vocabulary: 'lang',
   required: true,
   multiplicable: true,
   label: 'Language',
@@ -377,7 +379,7 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 
 ```json
 "dcterms:language": [
-  "http://id.loc.gov/vocabulary/iso639-2/deu"
+  "deu"
 ]
 ```
 
@@ -1518,6 +1520,54 @@ A statement of any changes in ownership and custody of the resource since its cr
 ```
 
 ## Technical
+
+### Subtitle language
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :x: | 
+
+#### Description
+
+Languages in which subtitles/captions are available.
+
+#### Form definition examples
+
+```js
+TODO
+```
+
+#### JSON-LD example
+
+```json
+"schema:subtitleLanguage": [
+  "eng", "deu"
+]
+```
+
+### Available language
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :x: | 
+
+#### Description
+
+A language someone may use with or at the item, service or place.
+
+#### Form definition examples
+
+```js
+TODO
+```
+
+#### JSON-LD example
+
+```json
+"schema:availableLanguage": [
+  "eng", "deu"
+]
+```
 
 ### Duration
 

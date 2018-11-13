@@ -630,13 +630,16 @@ TODO
 ```json
 "rdau:adaptationOf.en": {
   "@type": "schema:CreativeWork",
-  "dce:title": {
+  "dce:title": [
+   {
     "@type": "bf:Title",
     "bf:mainTitle": {
       "@value": "The Third Son",
       "@language": "eng"
-    },
-    "role:aut": [
+    }
+   }
+  ],
+  "role:aut": [
     {
       "@type": "schema:Person",
       "schema:givenName": {
@@ -646,7 +649,7 @@ TODO
         "@value": "Platanov"
       }
     }
-  }
+  ]
 }
 ```
 

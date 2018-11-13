@@ -55,6 +55,7 @@
 * [Technical](#technical)  
   * [Available language](#available-language)
   * [Subtitle language](#subtitle-language)
+  * [Sound characteristic](#sound-characteristic)
   * [Duration](#duration)
   * [File name](#file-name)
   * [MIME type](#mime-type)

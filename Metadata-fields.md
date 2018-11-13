@@ -599,14 +599,16 @@ TODO
 #### JSON-LD example
 
 ```json
-"rdau:containedIn.en": {
-  "@type": "schema:CreativeWork",
-  "rdfs:label": "Journal of Clinical Investigation",
-  "bibo:volume": "1",
-  "bibo:issue": "10",
-  "identifiers:issn": "0021-9738",
-  "dcterms:issued": "2017-05-10"
-},
+"rdau:containedIn.en": [
+  {
+   "@type": "schema:CreativeWork",
+   "rdfs:label": "Journal of Clinical Investigation",
+   "bibo:volume": "1",
+   "bibo:issue": "10",
+   "identifiers:issn": "0021-9738",
+   "dcterms:issued": "2017-05-10"
+  }
+],
 "schema:pageStart": "4387",
 "schema:pageEnd": "4394"
 ```
@@ -628,7 +630,8 @@ TODO
 #### JSON-LD example
 
 ```json
-"rdau:adaptationOf.en": {
+"rdau:adaptationOf.en": [
+ {
   "@type": "schema:CreativeWork",
   "dce:title": [
    {
@@ -650,7 +653,8 @@ TODO
       }
     }
   ]
-}
+ }
+]
 ```
 
 ## Rights

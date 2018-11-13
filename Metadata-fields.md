@@ -112,7 +112,7 @@ Digital object metadata can contain all metadata fields where 'digital' has a  :
     ... see Subject metadata ...
   }
 ],
-"phaidra:digitizedObject": {
+"prov:wasDerivedFrom": {
   "@type":"phaidra:DigitizedObject",
   ... see Analog object metadata ...
 }

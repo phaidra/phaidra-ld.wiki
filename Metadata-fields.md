@@ -578,6 +578,35 @@ TODO
 ]
 ```
 
+### Genre
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+
+#### Description
+
+A term or terms that designate a category characterizing a particular style, form, or content, such as artistic, musical, literary composition, etc.
+
+#### Form definition examples
+
+TODO
+
+#### JSON-LD example
+
+```json
+"edm:hasType": [
+  {
+    "@type": "skos:Concept",
+    "rdfs:label": {
+      "@value": "science-fiction film",
+      "@language": "eng"
+    },
+    "skos:exactMatch": "http://vocab.getty.edu/aat/300375155"
+  }
+]
+```
+
 ## Bibliographic relations
 
 ### Contained In

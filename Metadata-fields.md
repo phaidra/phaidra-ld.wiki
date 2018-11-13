@@ -16,6 +16,7 @@
 * [Bibliographic](#bibliographic) 
   * [Roles](#roles)
   * [Publisher](#publisher)  
+  * [Genre](#genre)
 * [Bibliographic relations](#bibliographic-relations)
   * [Contained In](#contained-in)
   * [Adaptation Of](#adaptation-of)

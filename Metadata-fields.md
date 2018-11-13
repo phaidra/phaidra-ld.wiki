@@ -625,8 +625,6 @@ Relates a work to a work that has been modified for a purpose, use, or medium ot
 
 TODO
 
-:question: Should we not use dce:title->bf:Title for the title of the journal?
-
 #### JSON-LD example
 
 ```json
@@ -636,9 +634,18 @@ TODO
     "@type": "bf:Title",
     "bf:mainTitle": {
       "@value": "The Third Son",
-      !"@language": "eng"
+      "@language": "eng"
     },
-    
+    "role:aut": [
+    {
+      "@type": "schema:Person",
+      "schema:givenName": {
+        "@value": "Andrei"
+      },
+      "schema:familyName": {
+        "@value": "Platanov"
+      }
+    }
   }
 }
 ```

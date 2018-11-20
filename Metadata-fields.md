@@ -23,10 +23,11 @@
 
 * [Content](#content)  
   * [Description](#description-1)  
-  * [Genre](#genre)
   * [Classification](#classification)
   * [Ad hoc classification](#ad-hoc-classification)
+  * [Subject](#subject)
   * [Keywords](#keywords)
+  * [Genre](#genre)
   * [Temporal coverage](#temporal-coverage)
   * [Supplementary material](#supplementary-material)
 
@@ -707,7 +708,7 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 | Reproduction note | phaidra:ReproductionNote | States if the analogue object is a copy or an original |
 | Digitization note | phaidra:DigitizationNote | Describes the digitization process (eg. scanner, OCR process...) |
 
-### Genre
+### Classification
 
 | Digital | Analog | Subject |
 | :----: | :----: | :----: |
@@ -715,32 +716,11 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 
 #### Description
 
-A term or terms that designate a category characterizing a particular style, form, or content, such as artistic, musical, literary composition, etc.
+Classifies the object using a controlled vocabulary.
 
 #### Form definition examples
 
 TODO
-
-#### JSON-LD example
-
-```json
-"edm:hasType": [
-  {
-    "@type": "skos:Concept",
-    "rdfs:label": {
-      "@value": "science-fiction film",
-      "@language": "eng"
-    },
-    "skos:exactMatch": "http://vocab.getty.edu/aat/300375155"
-  }
-]
-```
-
-### Classification
-
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
 ```json
 "dcterms:subject": [
@@ -777,6 +757,16 @@ TODO
 | :----: | :----: | :----: |
 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
+#### Description
+
+Classifies the object using an ad-hoc controlled vocabulary, ie using the terms user provides, but treating them as new terms for a local vocabulary
+
+:exclamation: This isn't implemented, it's just a note on how to do such thing if it should be needed
+
+#### Form definition examples
+
+TODO
+
 ```json
 "dcterms:subject": [
   {
@@ -795,7 +785,15 @@ TODO
 | :----: | :----: | :----: |
 | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
-:exclamation: using rdfs comment to mark to what 'input field' this subject should go to. Not sure it is right, but I need something like that. 
+#### Description
+
+Content matter.
+
+#### Form definition examples
+
+TODO
+
+:exclamation: using rdfs comment to mark to what 'input field' this subject should go to. Not sure it is right, but I need something like that to support more user-friendly submit forms.
 
 ```json
 "dcterms:subject": [
@@ -856,6 +854,34 @@ Keywords
       "@language": "eng",
       "@value": "rome"
     }
+  }
+]
+```
+### Genre
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+
+#### Description
+
+A term or terms that designate a category characterizing a particular style, form, or content, such as artistic, musical, literary composition, etc.
+
+#### Form definition examples
+
+TODO
+
+#### JSON-LD example
+
+```json
+"edm:hasType": [
+  {
+    "@type": "skos:Concept",
+    "rdfs:label": {
+      "@value": "science-fiction film",
+      "@language": "eng"
+    },
+    "skos:exactMatch": "http://vocab.getty.edu/aat/300375155"
   }
 ]
 ```

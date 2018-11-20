@@ -28,7 +28,6 @@
   * [Ad hoc classification](#ad-hoc-classification)
   * [Keywords](#keywords)
   * [Temporal coverage](#temporal-coverage)
-  * [Ethnographic term](#ethnographic-term)
   * [Supplementary material](#supplementary-material)
 
 * [Rights](#rights) 
@@ -790,6 +789,31 @@ TODO
 ]
 ```
 
+### Subject
+
+| Digital | Analog | Subject |
+| :----: | :----: | :----: |
+| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+
+:exclamation: using rdfs comment to mark to what 'input field' this subject should go to. Not sure it is right, but I need something like that. 
+
+```json
+"dcterms:subject": [
+  {
+   "@type":"skos:Concept",
+   "skos:prefLabel": [
+     {
+       "@value": "romans",
+       "@language": "eng"
+     }
+   ],
+   "rdfs:comment": [
+      "ethnographic"
+    ]
+  }
+]
+```
+
 ### Keywords
 
 | Digital | Analog | Subject |
@@ -864,45 +888,6 @@ The temporalCoverage indicates the period that the content applies to, i.e. that
 "schema:temporalCoverage": [
   {
     "@value": "1880/1889"
-  }
-]
-```
-
-### Ethnographic term
-
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :x: | :heavy_check_mark: | 
-
-#### Description
-
-Descriptive terms related to ethnographic subject matter like folklore, ethnomusicology, cultural anthropology, and related fields.
-
-#### Form definition examples
-
-```js
-{
-  predicate: 'opaque:ethnographic',
-  metadataset: 'digital',
-  component: 'p-text-field-suggest',
-  suggester: 'keywordsuggester',
-  multiplicable: true,
-  multilingual: true,
-  label: 'Sociocultural category',
-  value: ''
-}
-```
-
-#### JSON-LD example
-
-```json
-"opaque:ethnographic": [ 
-  {
-    "@type": "skos:Concept",
-    "skos:prefLabel": {
-      "@value": "marcomanni",
-      "@language": "eng"
-    }
   }
 ]
 ```

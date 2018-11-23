@@ -44,7 +44,7 @@
 | Master-Thesis (ULG) | Master-Thesis (ULG) | |
 | Dissertation | Dissertation | http://d-nb.info/gnd/4012494-0 |
 | Magisterarbeit | Magisterarbeit | http://d-nb.info/gnd/4168514-3 |
-| Habilitation | Habilitation | |
+| Habilitation | Habilitation | http://d-nb.info/gnd/4158652-9 |
 
 ## Container JSON-LD example
 

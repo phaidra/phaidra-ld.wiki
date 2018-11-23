@@ -45,3 +45,114 @@
 | Dissertation | Dissertation | http://d-nb.info/gnd/4012494-0 |
 | Magisterarbeit | Magisterarbeit | http://d-nb.info/gnd/4168514-3 |
 
+## Container JSON-LD example
+
+Noch nicht angepasst
+
+```json
+{ 
+  "metadata": {
+    "json-ld": {
+      "container": {
+        "dce:title": [
+            {
+              "@type": "bf:Title",
+              "bf:mainTitle": [
+                {
+                  "@language": "eng",
+                  "@value": "example title"
+                }
+              ],
+              "bf:subtitle": [
+                {
+                  "@language": "eng",
+                  "@value": "example subtitle"
+                }
+              ]
+            }
+        ],
+        "role:aut": [
+            {
+              "@type": "schema:Person",
+              "schema:familyName": [
+                {
+                  "@value": "mustermann"
+                }
+              ],
+              "schema:givenName": [
+                {
+                  "@value": "erika"
+                }
+              ],
+              "skos:exactMatch": [
+                "studentid:a12345"
+              ]
+            }
+        ],
+        "role:adviser": [
+            {
+              "@type": "schema:Person",
+              "schema:familyName": [
+                {
+                  "@value": "mustermann"
+                }
+              ],
+              "schema:givenName": [
+                {
+                  "@value": "max"
+                }
+              ]
+            }
+        ],
+        "bf:note": [
+          {
+            "@type": "bf:Note",
+            "rdfs:label": [
+              {
+                "@language": "eng",
+                "@value": "example abstract"
+              }
+            ]
+          }
+        ],
+        "dce:subject": [
+          {
+            "@type": "skos:Concept",
+            "rdfs:label": [
+              {
+                "@language": "eng",
+                "@value": "keyword / testing / tester"
+              }
+            ]
+          }
+        ],
+        "dcterms:subject": [
+            {
+                "@type": "skos:Concept",
+                "rdfs:label": [
+                    {
+                        "@language": "deu",
+                        "@value": "Metaphysik, Ontologie"
+                    }
+                ],
+                "skos:exactMatch": [
+                    "08.31"
+                ]
+                
+            }
+        ],
+        "dcterms:language": [
+          "deu"
+        ],
+        "dcterms:type": [
+          "http://purl.org/coar/resource_type/c_bdcc"
+        ],
+        "dcterms:issued": [
+          "2018-10-29"
+        ]
+      }
+    }
+  }
+}
+
+```

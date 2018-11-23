@@ -152,7 +152,7 @@
         ],
         "edm:hasType": [
           "https://vocab.phaidra.org/vocabularies/thesis_type/3" 
-        ]
+        ],
         "dcterms:issued": [
           "2018-10-29"
         ]

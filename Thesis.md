@@ -13,7 +13,6 @@
 | creator | role:aut (Author/AutorIn) | firstname/lastname ? |
 | matnr | role:aut -> skos:exactMatch | |
 | studienid | role:aut -> skos:exactMatch | |
-| file_uploaded | | |
 | keywords | dce:subject | in language of `lang` |
 | keywords_eng | dce:subject |
 | abstract | bf:note | in language of `lang` Subtype as abstract? |

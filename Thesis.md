@@ -1,3 +1,7 @@
+## Object model
+
+![ThesisOverview](https://github.com/phaidra/phaidra-ld/blob/master/ThesisOverview.svg)
+
 ## Imported metadata
 
 | Field | Maps to predicate | Comment |

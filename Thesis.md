@@ -37,11 +37,11 @@
 
 ## Thesis type vocabulary
 
-| Value DE| Value EN | skos:closeMatch |
+| Value DE| Value EN ? | skos:closeMatch |
 | :---- | :---- | :---- |
-| Diplomarbeit | | http://d-nb.info/gnd/4012400-9 |
-| Masterarbeit | | http://d-nb.info/gnd/1105859770 |
-| Master-Thesis (ULG) | | |
-| Dissertation | | http://d-nb.info/gnd/4012494-0 |
-| Magisterarbeit | | http://d-nb.info/gnd/4168514-3 |
+| Diplomarbeit | Diplomarbeit | http://d-nb.info/gnd/4012400-9 |
+| Masterarbeit | Masterarbeit | http://d-nb.info/gnd/1105859770 |
+| Master-Thesis (ULG) | Master-Thesis (ULG) | |
+| Dissertation | Dissertation | http://d-nb.info/gnd/4012494-0 |
+| Magisterarbeit | Magisterarbeit | http://d-nb.info/gnd/4168514-3 |
 

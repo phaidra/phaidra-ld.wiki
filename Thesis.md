@@ -12,7 +12,7 @@
 | title_deckblatt | dce:title | use as mainMember title if available? |
 | creator | role:aut (Author/AutorIn) | firstname/lastname ? |
 | matnr | role:aut -> skos:exactMatch | |
-| studienid | role:aut -> skos:exactMatch | |
+| studienid |  :question: | |
 | keywords | dce:subject | in language of `lang` |
 | keywords_eng | dce:subject |
 | abstract | bf:note | in language of `lang` Subtype as abstract? |
@@ -47,13 +47,10 @@
 
 ## Container JSON-LD example
 
-Noch nicht angepasst
-
 ```json
 { 
   "metadata": {
     "json-ld": {
-      "container": {
         "dce:title": [
             {
               "@type": "bf:Title",
@@ -76,37 +73,43 @@ Noch nicht angepasst
               "@type": "schema:Person",
               "schema:familyName": [
                 {
-                  "@value": "mustermann"
+                  "@value": "Mustermann"
                 }
               ],
               "schema:givenName": [
                 {
-                  "@value": "erika"
+                  "@value": "Erika"
                 }
               ],
               "skos:exactMatch": [
-                "studentid:a12345"
+                !"studentid predicate:a12345"
               ]
             }
+        ],
+        !"studienid predicate": [
+          "117400360668619901032018"
+        ],
+        !"org predicate": [
+          !"department ID"
         ],
         "role:adviser": [
             {
               "@type": "schema:Person",
               "schema:familyName": [
                 {
-                  "@value": "mustermann"
+                  "@value": "Mustermann"
                 }
               ],
               "schema:givenName": [
                 {
-                  "@value": "max"
+                  "@value": "Max"
                 }
               ]
             }
         ],
         "bf:note": [
           {
-            "@type": "bf:Note",
+            !"@type": "bf:Note",
             "rdfs:label": [
               {
                 "@language": "eng",
@@ -136,7 +139,7 @@ Noch nicht angepasst
                     }
                 ],
                 "skos:exactMatch": [
-                    "08.31"
+                    "http://uri.gbv.de/terminology/08.31"
                 ]
                 
             }
@@ -147,12 +150,150 @@ Noch nicht angepasst
         "dcterms:type": [
           "http://purl.org/coar/resource_type/c_bdcc"
         ],
+        "edm:hasType": [
+          "https://vocab.phaidra.org/vocabularies/thesis_type/3" 
+        ]
         "dcterms:issued": [
           "2018-10-29"
         ]
       }
     }
-  }
+}
+
+```
+
+## Thesis PDF JSON-LD example
+
+In most of the cases when someone/something asks for PDS metadata this should be automatically merged with the container metadata.
+
+```json
+{ 
+  "metadata": {
+    "json-ld": {
+        "dce:title": [
+            {
+              "@type": "bf:Title",
+              "bf:mainTitle": [
+                {
+                  "@language": "eng",
+                  "@value": "same as thesis title"
+                }
+              ]
+            }
+        ],
+        "schema:numberOfPages": [
+          "22"
+        ],
+        "ebucore:filename": [
+          "my_thesis.pdf"
+        ],
+        "ebucore:hasMimeType": [
+          "application/pdf"
+        ],
+        "edm:rights": [
+          "http://rightsstatements.org/vocab/InC/1.0/"
+        ]
+      }
+    }
+}
+
+```
+
+## Member JSON-LD example
+
+```json
+{ 
+  "metadata": {
+    "json-ld": {
+        "dce:title": [
+            {
+              "@type": "bf:Title",
+              "bf:mainTitle": [
+                {
+                  "@language": "eng",
+                  "@value": "example attachment title"
+                }
+              ]
+            }
+        ],
+        "role:aut": [
+            {
+              "@type": "schema:Person",
+              "schema:familyName": [
+                {
+                  "@value": "Mustermann"
+                }
+              ],
+              "schema:givenName": [
+                {
+                  "@value": "Erika"
+                }
+              ],
+              "skos:exactMatch": [
+                !"studentid predicate:a12345"
+              ]
+            }
+        ],
+        "bf:note": [
+          {
+            "@type": "bf:Note",
+            "rdfs:label": [
+              {
+                "@language": "eng",
+                "@value": "example attachment description"
+              }
+            ]
+          }
+        ],
+        "dce:subject": [
+          {
+            "@type": "skos:Concept",
+            "rdfs:label": [
+              {
+                "@language": "eng",
+                "@value": "keyword / testing / tester"
+              }
+            ]
+          }
+        ],
+        "dcterms:subject": [
+            {
+                "@type": "skos:Concept",
+                "rdfs:label": [
+                    {
+                        "@language": "deu",
+                        "@value": "Mittelalterliche Philosophie"
+                    }
+                ],
+                "skos:exactMatch": [
+                    "http://uri.gbv.de/terminology/08.33"
+                ]
+                
+            }
+        ],
+        "dcterms:language": [
+          "deu"
+        ],
+        "dcterms:type": [
+          "http://purl.org/coar/resource_type/c_8544"
+        ],
+        "dcterms:issued": [
+          "2018-10-29"
+        ],
+        "schema:numberOfPages": [
+          "5"
+        ],
+        "ebucore:filename": [
+          "my_lecture.pdf"
+        ],
+        "ebucore:hasMimeType": [
+          "application/pdf"
+        ],
+        "edm:rights": [
+          "http://rightsstatements.org/vocab/InC/1.0/"
+        ]
+      }
+    }
 }
 
 ```

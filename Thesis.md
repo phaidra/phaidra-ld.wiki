@@ -300,7 +300,7 @@ In most of the cases when someone/something asks for PDS metadata this should be
 
 ## See also
 
-[Phaidra RDF profile](https://github.com/phaidra/phaidra-ld/wiki/Metadata-fields)
+[Phaidra RDF profile draft](https://github.com/phaidra/phaidra-ld/wiki/Metadata-fields)
 
 [Thesis model example](https://wiki.duraspace.org/display/samvera/Model+Sharing%3A+Thesis)
 

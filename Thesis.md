@@ -303,10 +303,10 @@ In most of the cases when someone/something asks for PDS metadata this should be
 
 [Phaidra RDF profile draft](https://github.com/phaidra/phaidra-ld/wiki/Metadata-fields)
 
-[Thesis model example](https://wiki.duraspace.org/display/samvera/Model+Sharing%3A+Thesis)
+[Thesis model example (University of Notre Dame)](https://wiki.duraspace.org/display/samvera/Model+Sharing%3A+Thesis)
 
 [Thesis model example](https://docs.google.com/document/d/15x6g9cm16IP0gcXDyxNjFb8egbeBeHLJ3yb2rob6Bm4/mobilebasic)
 
-[Thesis model example](https://github.com/duraspace/pcdm/wiki/Multi-File-Dissertation-or-Thesis)
+[Thesis model example (Oregon State University)](https://github.com/duraspace/pcdm/wiki/Multi-File-Dissertation-or-Thesis)
 
 [PCDM](https://github.com/duraspace/pcdm/wiki)

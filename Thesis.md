@@ -1,28 +1,44 @@
 ## Imported metadata
 
-| Field | Maps to predicate | Status | Comment |
-| :---- | :---- | :---- | :---- |
-| title | dce:title | :heavy_check_mark: | in language of `lang` |
-| title_eng | dce:title | :question: | bf:variantType: translated - or rather subtype it? |
-| title_ger | dce:title | :question: | bf:variantType: translated - or rather subtype it? |
-| title_deckblatt | dce:title | :question: | use as mainMember title if available? |
-| creator | role:aut (Author/AutorIn) | :question: | firstname/lastname ? |
-| matnr | role:aut -> skos:exactMatch | :heavy_check_mark: | |
-| studienid | role:aut -> skos:exactMatch | :heavy_check_mark: | |
-| file_uploaded | | :heavy_check_mark: | |
-| keywords | dce:subject | :heavy_check_mark: | in language of `lang` |
-| keywords_eng | dce:subject | :heavy_check_mark: | |
-| abstract | bf:note | :question: | in language of `lang` Subtype as abstract? |
-| abstract_eng | bf:note | :question: | in language of `lang` Subtype as abstract? |
-| klassifikation | dcterms:subject | :heavy_check_mark: | BKL |
-| betreuer | role:adviser (Adviser/BetreuerIn) | :heavy_check_mark: | |
-| mitbetreuer | | :exclamation: | new role Co-Adviser/MitbetreuerIn |
-| begut_1 | | :exclamation: | new role (reviewer currently translated as 'KritikerIn') |
-| begut_2 | | :exclamation: | new role (second reviewer) |
-| date_issue | | :exclamation: | "date of publication" from the cover. Find predicate. Do we need date of defensio too? |
-| pages | schema:numberOfPages | :heavy_check_mark: | |
-| lang | dcterms:language | :heavy_check_mark: | |
-| thesis_type | | :exclamation: | Find predicate. Create vocabulary. |
+| Field | Maps to predicate | Comment |
+| :---- | :---- | :---- |
+| title | dce:title | in language of `lang` |
+| title_eng | dce:title | bf:variantType: translated - or rather subtype it? |
+| title_ger | dce:title | bf:variantType: translated - or rather subtype it? |
+| title_deckblatt | dce:title | use as mainMember title if available? |
+| creator | role:aut (Author/AutorIn) | firstname/lastname ? |
+| matnr | role:aut -> skos:exactMatch | |
+| studienid | role:aut -> skos:exactMatch | |
+| file_uploaded | | |
+| keywords | dce:subject | in language of `lang` |
+| keywords_eng | dce:subject |
+| abstract | bf:note | in language of `lang` Subtype as abstract? |
+| abstract_eng | bf:note | in language of `lang` Subtype as abstract? |
+| klassifikation | dcterms:subject | BKL |
+| betreuer | role:adviser (Adviser/BetreuerIn) | |
+| mitbetreuer | new role Co-Adviser/MitbetreuerIn | |
+| begut_1 | new role (reviewer currently translated as 'KritikerIn') |  |
+| begut_2 | new role (second reviewer) |  |
+| date_issue | :question: | "date of publication" from the cover |
+| date_beurteilung | :question:  | | is added later | 
+| pages | schema:numberOfPages | |
+| lang | dcterms:language | |
+| thesis_type | edm:hasType | [Thesis type vocabulary](#thesis-type-vocabulary) |
+|| role:dgg (degree granting institution) | create vocabulary and link draft of our org ontology |
 
 ## Decisions
-bf:variantType: translated
+
+* We'll subtype the "main theses file" member, the relationship stays the same "pcdm:hasMember"
+* We will not duplicate any metadata in the member objects - except for main theses title
+* Members not in search results, only containers - but ev list them in containers's search result box
+
+## Thesis type vocabulary
+
+| Value DE| Value EN | skos:closeMatch |
+| :---- | :---- | :---- |
+| Diplomarbeit | | http://d-nb.info/gnd/4012400-9 |
+| Masterarbeit | | http://d-nb.info/gnd/1105859770 |
+| Master-Thesis (ULG) | | |
+| Dissertation | | http://d-nb.info/gnd/4012494-0 |
+| Magisterarbeit | | http://d-nb.info/gnd/4168514-3 |
+

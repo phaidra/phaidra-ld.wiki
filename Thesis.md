@@ -20,8 +20,7 @@
 | klassifikation | dcterms:subject | BKL |
 | betreuer | role:adviser (Adviser/BetreuerIn) | |
 | mitbetreuer | new role Co-Adviser/MitbetreuerIn | |
-| begut_1 | new role (reviewer currently translated as 'KritikerIn') |  |
-| begut_2 | new role (second reviewer) |  |
+| begut | new role (reviewer currently translated as 'KritikerIn') |  |
 | date_issue | :question: | "date of publication" from the cover |
 | date_beurteilung | :question:  | | is added later | 
 | pages | schema:numberOfPages | |
@@ -34,6 +33,10 @@
 * We'll subtype the "main theses file" member, the relationship stays the same "pcdm:hasMember"
 * We will not duplicate any metadata in the member objects - except for main theses title
 * Members not in search results, only containers - but ev list them in containers's search result box
+
+Hopla2 meeting 26.11.2018
+* begutachter - 1 or 2, but no order (we don't need co-reviewer)
+* adviser - there can be more advisers and more co-advisers
 
 ## Thesis type vocabulary
 

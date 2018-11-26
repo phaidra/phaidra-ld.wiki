@@ -7,12 +7,12 @@
 | Field | Maps to predicate | Comment |
 | :---- | :---- | :---- |
 | title | dce:title | in language of `lang` |
-| title_eng | dce:title | bf:variantType: translated - or rather subtype it? |
-| title_ger | dce:title | bf:variantType: translated - or rather subtype it? |
-| title_deckblatt | dce:title | use as mainMember title if available? |
+| title_eng | dce:title | `"@type": "bf:ParallelTitle"` |
+| title_ger | dce:title | `"@type": "bf:ParallelTitle"` |
+| title_deckblatt | dce:title | use as mainMember title if available |
 | creator | role:aut (Author/AutorIn) | firstname/lastname ? |
-| matnr | role:aut -> skos:exactMatch | |
-| studienid |  :question: | |
+| matnr | role:aut -> skos:exactMatch | Not public! |
+| studienid | :question: | |
 | keywords | dce:subject | in language of `lang` |
 | keywords_eng | dce:subject |
 | abstract | bf:note | in language of `lang` Subtype as abstract? |
@@ -20,8 +20,9 @@
 | klassifikation | dcterms:subject | BKL |
 | betreuer | role:adviser (Adviser/BetreuerIn) | |
 | mitbetreuer | new role Co-Adviser/MitbetreuerIn | |
-| begut | new role (reviewer currently translated as 'KritikerIn') |  |
-| date_issue | :question: | "date of publication" from the cover |
+| begut_1 | new role Assessor | we have reviewer already, currently translated as 'KritikerIn', also it's called Assessor in othes |
+| begut_2 | new role Assessor | we have reviewer already, currently translated as 'KritikerIn', also it's called Assessor in othes |
+| date_issue | dc:issued | "date of publication" from the cover |
 | date_beurteilung | :question:  | | is added later | 
 | pages | schema:numberOfPages | |
 | lang | dcterms:language | |
@@ -35,8 +36,8 @@
 * Members not in search results, only containers - but ev list them in containers's search result box
 
 Hopla2 meeting 26.11.2018
-* begutachter - 1 or 2, but no order (we don't need co-reviewer)
-* adviser - there can be more advisers and more co-advisers
+* assessor - they say the the order is not important, but I think we should keep it (in othes it's explicitly "Assessor" and "2. Assessor"). But it seems we don't need a new role ("co-assessor")
+* adviser - there can be more advisers and more co-advisers. In principle, a specific co-adviser is related to a specific adviser, but we don't have to reflect that
 
 ## Thesis type vocabulary
 

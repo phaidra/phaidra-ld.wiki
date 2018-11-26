@@ -23,7 +23,7 @@
 | begut_1 | new role Assessor | we have reviewer already, currently translated as 'KritikerIn', also it's called Assessor in othes |
 | begut_2 | new role Assessor | we have reviewer already, currently translated as 'KritikerIn', also it's called Assessor in othes |
 | date_issue | dc:issued | "date of publication" from the cover |
-| date_beurteilung | :question:  | | is added later | 
+| date_beurteilung | :question:  | | is added later. Is not shown in othes, so we probably don't need it here. | 
 | pages | schema:numberOfPages | |
 | lang | dcterms:language | |
 | thesis_type | edm:hasType | [Thesis type vocabulary](#thesis-type-vocabulary) |
@@ -36,7 +36,7 @@
 * Members not in search results, only containers - but ev list them in containers's search result box
 
 Hopla2 meeting 26.11.2018
-* assessor - they say the the order is not important, but I think we should keep it (in othes it's explicitly "Assessor" and "2. Assessor"). But it seems we don't need a new role ("co-assessor")
+* assessor - in othes it's explicitly "Assessor" and "2. Assessor". But it seems we don't need a new role ("co-assessor"), just the order.
 * adviser - there can be more advisers and more co-advisers. In principle, a specific co-adviser is related to a specific adviser, but we don't have to reflect that
 
 ## Thesis type vocabulary

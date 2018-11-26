@@ -14,8 +14,8 @@
 | studienid | :question: | |
 | keywords | dce:subject | in language of `lang` |
 | keywords_eng | dce:subject |
-| abstract | bf:note | in language of `lang` Subtype as abstract? |
-| abstract_eng | bf:note | in language of `lang` Subtype as abstract? |
+| abstract | bf:note | in language of `lang` `"@type": "bf:Summary"` |
+| abstract_eng | bf:note | in language of `lang` `"@type": "bf:Summary"` |
 | klassifikation | dcterms:subject | BKL |
 | betreuer | role:adviser (Adviser/BetreuerIn) | |
 | mitbetreuer | new role Co-Adviser/MitbetreuerIn | |

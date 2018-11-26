@@ -23,7 +23,7 @@
 | begut_1 | new role Assessor | we have reviewer already, currently translated as 'KritikerIn', also it's called Assessor in othes |
 | begut_2 | new role Assessor | we have reviewer already, currently translated as 'KritikerIn', also it's called Assessor in othes |
 | date_issue | dc:issued | "date of publication" from the cover |
-| date_beurteilung | :question:  | | is added later. Is not shown in othes, so we probably don't need it here. | 
+| date_beurteilung | :question:  | is added later. Is not shown in othes, so we probably don't need it here. | 
 | pages | schema:numberOfPages | |
 | lang | dcterms:language | |
 | thesis_type | edm:hasType | [Thesis type vocabulary](#thesis-type-vocabulary) |

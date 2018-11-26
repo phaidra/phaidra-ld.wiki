@@ -11,7 +11,6 @@
 | title_ger | dce:title | `"@type": "bf:ParallelTitle"` |
 | title_deckblatt | dce:title | use as mainMember title if available |
 | creator | role:aut (Author/AutorIn) | firstname/lastname ? |
-| matnr | role:aut -> skos:exactMatch | Not public! |
 | studienid | :question: | |
 | keywords | dce:subject | in language of `lang` |
 | keywords_eng | dce:subject |
@@ -85,9 +84,6 @@ Hopla2 meeting 26.11.2018
                 {
                   "@value": "Erika"
                 }
-              ],
-              "skos:exactMatch": [
-                !"studentid predicate:a12345"
               ]
             }
         ],
@@ -233,9 +229,6 @@ In most of the cases when someone/something asks for PDS metadata this should be
                 {
                   "@value": "Erika"
                 }
-              ],
-              "skos:exactMatch": [
-                !"studentid predicate:a12345"
               ]
             }
         ],

@@ -1,8 +1,9 @@
-[ 1. Contextual framework: _Web of Data_](https://github.com/phaidra/phaidra-ld.wiki.git)
-2.  Data representation: RDF and ontologies 
+[1. Contextual framework: _Web of Data_](#1.-contextual-framework:-_Web-of-Data_)   
 
-# 1. Contextual framework: _Web of Data_
-## 1.1 Key concepts of the _Web of Data_:
+[2. Data representation: RDF and ontologies](#2.-Data-representation:-RDF-and-ontologies)
+
+## 1. Contextual framework: _Web of Data_
+### 1.1 Key concepts of the _Web of Data_:
 
 
 **1)** **Associations** among every bit of information (and not among documents):
@@ -23,7 +24,7 @@ At some extent, this means to render explicit the process through which people a
 At the basis of Semantic Web there is the assumption that computers can access to both a structured set of information and a set of inference rules which they can automatically reason on.
 ***
 
-## 1.2  How to create a _Web of Data_: the _Linked Data_ principles
+### 1.2  How to create a _Web of Data_: the _Linked Data_ principles
 (Source: (https://www.w3.org/DesignIssues/LinkedData.html))
 
 1) Use URIs as names for things
@@ -33,10 +34,14 @@ At the basis of Semantic Web there is the assumption that computers can access t
 3) When someone looks up a URI, provide useful information, using the standards (RDF, SPARQL) → provide data with meaning and context 
 
 4) Include links to other URIs. so that they can discover more things   
+    
+     
+     
+     
+     
 
-
-# 2.  Data representation: RDF and ontologies   
-## 2.1. RDF Components
+## 2.  Data representation: RDF and ontologies   
+### 2.1. RDF Components
 
 The means by which the Semantic Web associate data is **RDF (Resource Description Framework)**, an abstract model and format to describe the **relationships** among information. 
 

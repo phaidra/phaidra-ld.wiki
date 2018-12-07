@@ -41,7 +41,7 @@ At the basis of Semantic Web there is the assumption that computers can access t
 
 The means by which the Semantic Web associate data is **RDF (Resource Description Framework)**, an abstract model and format to describe the **relationships** among information. 
 
-► RDF can be used to create a machine-interpretable description about any data, including documents, people, physical objects, and abstract concepts: it is the means to simply express some assertions on the world
+► RDF can be used to create a machine-interpretable description about any data, including documents, people, physical objects, and abstract concepts: it is the means to simply express some assertions on the world     
 ► RDF  is a language for representing information about resources in the Web    
      
      

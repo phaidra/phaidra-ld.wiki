@@ -1,6 +1,6 @@
-[1. Contextual framework: _Web of Data_](#1.-contextual-framework:-_Web-of-Data_)   
+[1. Contextual framework: _Web of Data_](#-1.-contextual-framework:-_web-of-data_)   
 
-[2. Data representation: RDF and ontologies](#2.-Data-representation:-RDF-and-ontologies)
+[2. Data representation: RDF and ontologies](#-2.-data-representation:-RDF-and-ontologies)
 
 ## 1. Contextual framework: _Web of Data_
 ### 1.1 Key concepts of the _Web of Data_:
@@ -24,6 +24,7 @@ At some extent, this means to render explicit the process through which people a
 At the basis of Semantic Web there is the assumption that computers can access to both a structured set of information and a set of inference rules which they can automatically reason on.
 ***
 
+
 ### 1.2  How to create a _Web of Data_: the _Linked Data_ principles
 (Source: (https://www.w3.org/DesignIssues/LinkedData.html))
 
@@ -36,10 +37,6 @@ At the basis of Semantic Web there is the assumption that computers can access t
 4) Include links to other URIs. so that they can discover more things   
     
      
-     
-     
-     
-
 ## 2.  Data representation: RDF and ontologies   
 ### 2.1. RDF Components
 
@@ -49,6 +46,23 @@ The means by which the Semantic Web associate data is **RDF (Resource Descriptio
 ► RDF  is a language for representing information about resources in the Web    
      
      
+RDF is based on the _predicate logic_ (also called _first-order logic_): according to this logic, information is expressible with assertions called **_statements_**, where each statement expresses something about a resource. 
 
-RDF is based on the _predicate logic_ (also called _first-order logic_): according to this logic, information is expressible with **assertions called _statements_**, where each statement expresses something about a resource. 
-Each statement takes the form of a _triple_ made of three elements: _subject_, _predicate_, _object_ (see Fig. 1). The _subject_ is the thing you are describing, the _predicate_ is a property, attribute or relationship you are attributing to that thing in order to describe it, and the _object_ is the value of that property.     
+Each statement takes the form of a _triple_ made of three elements: _subject_, _predicate_, _object_ (see Fig. 1). The _subject_ is the thing you are describing, the _predicate_ is a property, attribute or relationship you are attributing to that thing in order to describe it, and the _object_ is the value of that property.  
+
+
+↓
+
+An RDF statement can be **modelled in two ways**, without changing its meaning or its truth value. You can represent an RDF statement:
+
+* as a **triple**, which looks like a sentence. For ex:
+
+Subject: 
+
+Predicate: 
+
+Object: 
+
+
+* as a **graph segment** (see Fig. 2) consisting of two nodes with a directed edge between them. In the graph version, the start node is the subject, the target node is the object, and the edge is the predicate pointing from the subject to the object. Thus every RDF statement is a statement regarding some relationship a subject has to an object.
+   

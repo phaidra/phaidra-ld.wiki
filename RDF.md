@@ -14,8 +14,7 @@
 Tim Berners Lee developed the idea of the Semantic Web as a machine-readable network of information, a truly navigable web of knowledge crafted for computers: a comprehensive, open infrastructure for publishing information and building connections between real things in the world (actually, this was his idea for the World Wide Web from the very beginning: see this talk by James Hendler at SWIB18 Conference https://www.youtube.com/watch?v=FchE3ktj7U0&feature=youtu.be).
 Here the term 'association' refers to both relationships manually encoded in RDF and relationships automatically inferred by software agents.             
               
-     
-     ►    Outcomes: powerful data sharing and integration.            
+►    Outcomes: powerful data sharing and integration.            
                               
                  
        
@@ -25,14 +24,14 @@ I.e. **add semantics, meaning,** thus knowledge to data: express explicitly the 
 With provided context, for example, a search engine would be able to recognise whether web pages are talking about the jaguar as the animal or the jaguar as the car.    
 This means render explicit the process through which people acquire knowledge and tend to think: what is the object I am talking about and how it relates with other resources.      
              
-      ►   Outcomes: efficient communication and much more meaningful information discovery. 
-
-
+►   Outcomes: efficient communication and much more meaningful information discovery.              
+                                                  
+                                             
 **3)** Make computers gain associative memory like humans and be able to **automatically reason over linked knowledge**: what is called _logical deduction_.   
     
 At the basis of Semantic Web there is the assumption that computers can access both a structured set of information and a set of inference rules (which are made possible by ontologies) through which automatically reason.        
            
-      ►   Outcome: alternate, even serendipitous, forms of resource and information discovery.
+►   Outcome: alternate, even serendipitous, forms of resource and information discovery.
 
 
 

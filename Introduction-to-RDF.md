@@ -110,18 +110,18 @@ So, the previous example could be extended with other RDF objects as in the foll
      
 In its turn RDF can be serialized in different formats, i.e. it can be expressed using different syntaxes.     
 The main serializations are:    
-* RDF/XML: it is the standard interchange format for Semantic Web data. It is very difficult to read.    
-* Turtle (Terse RDF Triple Language): it is well suited for human comprehension (easy to read). It can almost seem at times like English language sentences.     
-* Notation 3, or N3: similar to Turtle.     
-* JSON-LD: JSON syntax for RDF data. → It is the one which will be used in Phaidra platform    
-* RDFa: format for embedding triples into HTML. It defines a handful of HTML attributes that can be used with existing HTML markup elements to encode RDF into various contexts such as Web or XML pages.    
+* **RDF/XML**: it is the standard interchange format for Semantic Web data. It is very difficult to read.    
+* **Turtle** (Terse RDF Triple Language): it is well suited for human comprehension (easy to read). It can almost seem at times like English language sentences.     
+* **Notation 3**, or N3: similar to Turtle.     
+* **JSON-LD**: JSON syntax for RDF data. → It is the one which will be used in Phaidra platform    
+* **RDFa**: format for embedding triples into HTML. It defines a handful of HTML attributes that can be used with existing HTML markup elements to encode RDF into various contexts such as Web or XML pages.    
      
    
         
 ## 3. Data representation: Ontologies and vocabularies  
       
 RDF (and RDF serializations) cannot be understood without taking in consideration the nature and the role of ontologies.
-In the contextual introduction of this page we have mentioned that, as one of the key points of the Semantic Web, each term and relationship need a formal definition in order to be understood by computers. Indeed, RDF would require that you be able to **relate any subject, predicate or object URI to a vocabulary**, such as a taxonomy or ontology: a vocabulary identifies what the URI is, making explicit the basic concept the term references to. 
+As mentioned in the contextual introduction of this page, each term and relationship need a formal definition in order to be understood by computers. Indeed, RDF would require that you be able to **relate any subject, predicate or object URI to a vocabulary**, such as a taxonomy or ontology: a vocabulary identifies what the URI is, making explicit the basic concept the term references to. 
 RDF has its own vocabulary (ex. rdf:property, rdf:type, etc), which is usually extended using other vocabularies in order to describe objects and their properties. We will list in a moment what are the main Linked Open Vocabularies; first, we will need an explanation of what an ontology is, and why this term is quite always used in conjunction with the term _vocabulary_.     
       
 

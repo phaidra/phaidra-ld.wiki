@@ -187,21 +187,21 @@ It is the specific language for modelling ontologies and their formal semantics 
 
 Some of the main Linked Open Vocabularies (LOV) (https://lov.linkeddata.es/dataset/lov/) used to describe data in RDF are:               
                                
-* Dublin Core Metadata Initiative (DCMI) Terms:                     
+* **Dublin Core Metadata Initiative** (**DCMI**) Terms:                     
 a vocabulary for describing general metadata used in the Web                      
-* Friend of a Friend (FOAF):                         
+* **Friend of a Friend** (**FOAF**):                         
 an ontology on people and related information                              
-* Simple Knowledge Organization System (SKOS):                    
+* **Simple Knowledge Organization System** (**SKOS**):                    
 a vocabulary for representing concepts, words and their relationships                         
-* Schema.org:                           
+* **Schema.org**:                           
 a vocabulary that contains the machine-readable definitions of the most commonly used concepts, with many classes related to bibliographic metadata                            
-* BIBFRAME – Bibliographic Framework Initiative:                         
+* **BIBFRAME** – **Bibliographic Framework Initiative**:                         
 an ontology for describing library resources                               
-* The Bibliographic Ontology (BIBO):                        
+* **The Bibliographic Ontology** (**BIBO**):                        
 an ontology which describes bibliographic things                          
-* Europeana Data Model (EDM):                   
+* **Europeana Data Model** (**EDM**):                   
 a Semantic Web data model for cultural heritage information                                   
-* CIDOC Conceptual Reference Model (CIDOC CRM):                       
+* **CIDOC Conceptual Reference Model** (**CIDOC CRM**):                       
 a conceptual model which provides a formal structure for describing the implicit and explicit concepts and relationships used in cultural heritage documentation.
 
                               

@@ -131,7 +131,7 @@ Ontologies / vocabularies can be considered the key enablers for the Semantic We
 * they provide **context**, i.e. a machine readable description of concepts, terms, and relationships within a knowledge domain.    
 * they are the sources for providing resources of a shared **meaning** in a given domain of knowledge: meaning, in terms of human knowledge, consists on * what a thing is and what are its relationships with the other things in that portion of world.    
         
-Per se, the term _ontology_ refers to both an ontology in its simple form (taxonomy, controlled vocabulary, thesaurus) and its formal and much more complex one. However, there are some differences:    
+Per se, the term _ontology_ refers to an ontology in its simple form, such as a taxonomy, controlled vocabulary, thesaurus, as well as to an ontology in its formal and much more complex structure. However, there are some differences:    
                                
                                    
                                  

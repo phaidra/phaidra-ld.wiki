@@ -1,0 +1,216 @@
+[1. Contextual framework: what we mean by _Web of Data_?](#-1.-contextual-framework:-what-we-mean-by-web-of-data)           
+* Core of the _Web of Data_        
+* How to create a _Web of Data_: the _Linked Data_ principles    
+
+[2. Data representation: RDF](#-2.-data-representation:-RDF)               
+* RDF components
+* Modelling RDF
+* Types of RDF data
+* RDF serializations
+    
+[3. Data representation: Ontologies and vocabularies](#-3.-data-representation:-Ontologies-and-vocabularies)        
+* _Semi-formal_ and _formal_ ontologies
+* Standard for representing a vocabulary: SKOS
+* Standards for representing an ontology: RDF-S and OWL
+* Linked Open Vocabularies                  
+                       
+
+[4. JSON-LD syntax: an example](#-4.-json-ld-syntax:-an-example) 
+
+
+## 1. Contextual framework: what we mean by _Web of Data_?        
+      
+* ### Core of the _Web of Data_:      
+          
+**1)** **Associations** between every bit of information, and not between documents:
+
+Tim Berners Lee developed the idea of the Semantic Web as a machine-readable network of information, a truly navigable web of knowledge crafted for computers: a comprehensive, open infrastructure for publishing information and building connections between real things in the world (actually, this was his idea for the World Wide Web from the very beginning: see this talk by James Hendler at SWIB18 Conference https://www.youtube.com/watch?v=FchE3ktj7U0&feature=youtu.be).
+Here the term 'association' refers to both relationships manually encoded in RDF and relationships automatically inferred by software agents.             
+              
+►    Outcomes: powerful data sharing and integration.            
+                              
+                 
+       
+**2)**  Render data **understandable** by computers (and not only by humans) so that automatic agents can access, interpret and aggregate data:
+
+I.e. **add semantics, meaning,** thus knowledge to data: express explicitly the meaning and context of data by giving their formal definition.    
+With provided context, for example, a search engine would be able to recognise whether web pages are talking about the jaguar as the animal or the jaguar as the car.    
+This means render explicit the process through which people acquire knowledge and tend to think: what is the object I am talking about and how it relates with other resources.      
+             
+►   Outcomes: efficient communication and much more meaningful information discovery.              
+                                                  
+                                             
+**3)** Make computers gain associative memory like humans and be able to **automatically reason over linked knowledge**: what is called _logical deduction_.   
+    
+At the basis of Semantic Web there is the assumption that computers can access both a structured set of information and a set of inference rules (which are made possible by ontologies) through which automatically reason.        
+           
+►   Outcome: alternate, even serendipitous, forms of resource and information discovery.
+
+
+
+* ### How to create a _Web of Data_: the _Linked Data_ principles
+(Source: (https://www.w3.org/DesignIssues/LinkedData.html))
+
+1) Use URIs as names for things
+
+2) Use HTTP URIs so that people can look up those names → if someone clicks on an URI in a Web browser, the browser would retrieve some information about the thing represented by the identifier 
+
+3) When someone looks up a URI, provide useful information, using the standards (RDF, SPARQL) → provide data with meaning and context
+
+4) Include links to other URIs. so that they can discover more things      
+                         
+                                              
+This is what is referred to as **Linked Data (LD)**: the use of a set of technologies and standards to create machine-readable interconnected collections of data from diverse domains   
+                                                            
+                                        
+                                                 
+                                                                  
+## 2.  Data representation: RDF   
+      
+* ### RDF components    
+     
+The means by which the Semantic Web associate data is **RDF (Resource Description Framework)**, an abstract model and format to describe the **relationships** among information.    
+Being a language for representing information about resources in the Web, it can be used to create a machine-interpretable description about any data, including documents, people, physical objects, and abstract concepts.      
+     
+RDF is based on the _predicate logic_ (also called _first-order logic_): according to this logic, **information is expressible** with assertions called _statements_, where each statement expresses something about a resource.   
+    
+Each statement takes the form of a triple made of three elements:   
+* _subject_ =  the thing you are describing   
+* _predicate_ =  the property, attribute or relationship you are attributing to that thing in order to describe it   
+* _object_ = the value of that property.   
+   
+RDF's ability of associating data lies on the fact that the subject of a triple could be at the same time in the object position of another triple: RDF is then able to interlink the two triples.   
+    
+RDF thus simply expresses some assertions on the world, i.e. unambiguous information stating relationships among objects, resources, persons, real world facts, which are processable by computers, too.      
+    
+     
+
+* ### Modelling RDF   
+      
+Each RDF statement (subject-predicate-object) can be **modelled** in two ways, without changing its meaning or its truth value.   
+    
+Suppose we have a digital representation of an Ancient Greek pot and we want to state this this object is an image.
+We can model this statement as:   
+1. a **triple**, which looks like a sentence:   
+    
+2. a **graph segment** consisting of two _nodes_ with a directed _edge_ between them.   
+In the graph version, the start node is the subject, the target node is the object, and the edge is the predicate pointing from the subject to the object. Thus every RDF statement is a statement regarding some relationship a subject has to an object.   
+       
+
+* ### Types of RDF data   
+    
+An RDF statement is intended to be consumed by software. In other words, it is written in such a way that a computer can **unambiguously identify** each of its components so that it can relate them to other statements. According to this, each component should consist of **unique identifiers (IRIs)**, which both uniquely identify a thing and provide a pointer to it (as in the above example).   
+     
+However, **an object does not have to be an IRI**, and this is the only exception to RDF’s IRI requirement. An object can be also a data value (_literal value_) such as a number, a date, a string, or some other data type.    
+So, the previous example could be extended with other RDF objects as in the following picture:    
+     
+     
+
+* ### RDF serializations    
+     
+In its turn RDF can be serialized in different formats, i.e. it can be expressed using different syntaxes.     
+The main serializations are:    
+* RDF/XML: it is the standard interchange format for Semantic Web data. It is very difficult to read.    
+* Turtle (Terse RDF Triple Language): it is well suited for human comprehension (easy to read). It can almost seem at times like English language sentences.     
+* Notation 3, or N3: similar to Turtle.     
+* JSON-LD: JSON syntax for RDF data. → It is the one which will be used in Phaidra platform    
+* RDFa: format for embedding triples into HTML. It defines a handful of HTML attributes that can be used with existing HTML markup elements to encode RDF into various contexts such as Web or XML pages.    
+     
+   
+        
+## 3. Data representation: Ontologies and vocabularies  
+      
+RDF (and RDF serializations) cannot be understood without taking in consideration the nature and the role of ontologies.
+In the contextual introduction of this page we have mentioned that, as one of the key points of the Semantic Web, each term and relationship need a formal definition in order to be understood by computers. Indeed, RDF would require that you be able to **relate any subject, predicate or object URI to a vocabulary**, such as a taxonomy or ontology: a vocabulary identifies what the URI is, making explicit the basic concept the term references to. 
+RDF has its own vocabulary (ex. rdf:property, rdf:type, etc), which is usually extended using other vocabularies in order to describe objects and their properties. We will list in a moment what are the main Linked Open Vocabularies; first, we will need an explanation of what an ontology is, and why this term is quite always used in conjunction with the term _vocabulary_.     
+      
+
+* ### _Semi-formal and formal_ ontologies     
+     
+Ontologies / vocabularies can be considered the key enablers for the Semantic Web since:     
+* they provide **context**, i.e. a machine readable description of concepts, terms, and relationships within a knowledge domain.    
+* they are the sources for providing resources of a shared **meaning** in a given domain of knowledge: meaning, in terms of human knowledge, consists on * what a thing is and what are its relationships with the other things in that portion of world.    
+        
+Per se, the term _ontology_ refers to both an ontology in its simple form (taxonomy, controlled vocabulary, thesaurus) and its formal and much more complex one. However, there are some differences:    
+                               
+                                   
+                                 
+* Taxonomies, thesauri or controlled vocabularies (ex. COAR Resource Type Vocabulary) are structured collections of terms used to describe a field of interest or area of concern. Each term has its definition and terms are in **hierarchical** (parent-child) or **associative** relationship to other terms.                                     
+                                                  
+  ↓      
+These can be classified as **_semi-formal_ ontologies**. A thesaurus or classification scheme does not have a formal semantics and it does not assert any fact or axiom on how a piece of world is structured. It only identifies and describes, in natural and informal language, a set of ideas or meanings called concepts which can be organised in structures, i.e. hierarchies and associations.                    
+                                                                                                         
+                        
+* Controlled vocabularies in their turn may be part of an ontology. Ontologies (in the strict sense) are more complex and more formal knowledge representations.                                                
+                                                        
+Imagine you are doing a research on the history of the Roman Empire and in order to focus on a specific aspect, you need first to explain how Roman society was organised. You will describe the empire's territorial organisation and explain what a "province" was in Ancient Rome, you will detail the history of the Roman political structure and then focus on a specific temporal instance of the government, and so on. You could come up with a sort of conceptual map like this:     
+                              
+In a philosophical sense (Aristotle firstly introduced the concept), the term _ontology_ exactly refers to an abstract model of the state of affairs of an certain area of interest, 'a particular system of categories accounting for a certain vision of the world' (Guarino, 1998). An ontology takes the objects, concepts and other relevant entities and it explicitly defines them and the relationships among them.                  
+                                                        
+Computer science community has adapted the word _ontology_ to the digital environment to describe an engineering artifact which can be defined as a '**formal, explicit specification of a shared conceptualisation**' of a domain of interest (Studer et al., 1998): a formal specification of a conceptualization of a piece of our world that define in a machine-readable manner, through axioms and facts (thus in an ontology representation language):                  
+                     - the concepts in a domain (_classes_)                                      
+                     - concrete examples of these concepts (_instances_)                                
+                      - the relationships between concepts (_properties_)                                  
+                                              
+Explaining the definition, _conceptualization_ refers to an abstract model of some phenomenon in the world by identifying the relevant concepts of that phenomenon. _Explicit_ means that the types of concepts used and the constraints on their use are explicitly defined. _Formal_ refers to the fact that an ontology is based on the Description Logic, i.e. a series of facts and axioms about the world. This enables computer to reason (and deduce) over information. _Shared_ reflects the notion that an ontology captures consensual knowledge, that is, it is not private to some individual, but accepted as a group.                                      
+                                                   
+ ↓      
+These types of ontologies are classified as **_formal_ ontologies**, which are the ones which enable Semantic Web services to reason over data: they specify the logic characteristics and constraints of properties, the equivalence of terms, the cardinalities of associations, and on these features inference techniques can be applied.
+
+
+
+* ### Standard for representing a vocabulary: SKOS
+                              
+The most common format for representing semi-formal **Knowledge Organization Systems (_KOS_)** (controlled vocabularies, thesauri, taxonomies, etc) is **Simple Knowledge Organization System (SKOS)** data model. This is defined as a data-sharing standard recommended by the W3C community for representing in Semantic Web and Linked Data technologies context the existing systems used to organise information.                               
+Based on the assumption that the Knowledge Organization Systems share a similar structure and content, SKOS allows them to be transformed from isolated entities of organized information into a global machine-readable network of highly integrated conceptual schemes, which are thus publishable in the Web, shareable, readable, wider re-usable and therefore automatically (and much more meaningfully) discoverable by software applications.                             
+SKOS per se is not a formal language, although it may be used with one of them: it is an RDF vocabulary which enables concepts of a specific KOS to be explicitly defined and linked internally or externally (among multiple KOSs) through hierarchical or associative semantic relations.                                       
+                                               
+
+* ### Standards for representing an ontology: RDF-S and OWL                      
+                                
+Ontologies require a specific language for their representation. Two standards exist:  
+                                            
+* **RDF-S (RDF Schema)**:
+RDF-S is an extension of the RDF vocabulary with basic ontology elements: it is a language for describing basic types and relationships for Semantic Web vocabularies.                                   
+The RDF Schema uses some primitives for specifying hierarchical relationship:                                 
+    • a **class** is the means to specify what the concept in your domain is, e.g. an animal, a person, etc. It can be seen as a conceptual category. As an example, in FOAF, an ontology for describing people and people-related information, foaf:Person and foaf:Organization are two classes.                             
+    • a **subClass** allows a refinement of the class in a hierarchical way, and each subClass inherits all the characteristics from its super Class. In FOAF ontology, both foaf:Person and foaf:Organization are sub-classes of foaf:Agent.                                   
+    • a **property** is the means to define the relationships between concepts. The Property class is defined in RDF, so RDFS simply extends this notion with the **subPropertyOf** property, to enable properties to inherit characteristics from one another as classes can do.                       
+                
+                             
+* **OWL (Web Ontology Language)**:                         
+It is the specific language for modelling ontologies and their formal semantics in the Semantic Web. It extends the basic concepts of RDFS with more vocabulary: among others, cardinality (e.g. "exactly one"), equality, richer typing of properties, characteristics of properties (e.g. symmetry), and enumerated classes.                                   
+                                              
+                                  
+
+* ### Linked Open Vocabularies 
+
+Some of the main Linked Open Vocabularies (LOV) (https://lov.linkeddata.es/dataset/lov/) used to describe data in RDF are:               
+                               
+* Dublin Core Metadata Initiative (DCMI) Terms:                     
+a vocabulary for describing general metadata used in the Web                      
+* Friend of a Friend (FOAF):                         
+an ontology on people and related information                              
+* Simple Knowledge Organization System (SKOS):                    
+a vocabulary for representing concepts, words and their relationships                         
+* Schema.org:                           
+a vocabulary that contains the machine-readable definitions of the most commonly used concepts, with many classes related to bibliographic metadata                            
+* BIBFRAME – Bibliographic Framework Initiative:                         
+an ontology for describing library resources                               
+* The Bibliographic Ontology (BIBO):                        
+an ontology which describes bibliographic things                          
+* Europeana Data Model (EDM):                   
+a Semantic Web data model for cultural heritage information                                   
+* CIDOC Conceptual Reference Model (CIDOC CRM):                       
+a conceptual model which provides a formal structure for describing the implicit and explicit concepts and relationships used in cultural heritage documentation.
+
+                              
+     
+     
+
+
+
+   
+    
+
+   

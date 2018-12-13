@@ -1,18 +1,18 @@
 [1. Contextual framework: what we mean by _Web of Data_?](#-1.-contextual-framework:-what-we-mean-by-web-of-data)           
-* Core of the _Web of Data_        
-* How to create a _Web of Data_: the _Linked Data_ principles    
+1.1 Core of the _Web of Data_        
+1.2 How to create a _Web of Data_: the _Linked Data_ principles    
 
 [2. Data representation: RDF](#-2.-data-representation:-RDF)               
-* RDF components
-* Modelling RDF
-* Types of RDF data
-* RDF serializations
+  2.1 RDF components                   
+  2.2 Modelling RDF                 
+  2.3 Types of RDF data            
+  2.4 RDF serializations
     
 [3. Data representation: Ontologies and vocabularies](#-3.-data-representation:-Ontologies-and-vocabularies)        
-* _Semi-formal_ and _formal_ ontologies
-* Standard for representing a vocabulary: SKOS
-* Standards for representing an ontology: RDF-S and OWL
-* Linked Open Vocabularies                  
+  3.1 _Semi-formal_ and _formal_ ontologies                  
+  3.2 Standard for representing a vocabulary: SKOS             
+  3.3 Standards for representing an ontology: RDF-S and OWL               
+  3.4 Linked Open Vocabularies                  
                        
 
 [4. JSON-LD syntax: examples from Phaidra data model](#-4.-json-ld-syntax:-examples-from-Phaidra-data-model) 
@@ -80,7 +80,7 @@ Each statement takes the form of a triple made of three elements:
 * _object_ = the value of that property.   
    
 RDF's ability of associating data lies on the fact that the subject of a triple could be at the same time in the object position of another triple: RDF is then able to interlink the two triples.   
-    
+                       
 RDF thus simply expresses some assertions on the world, i.e. unambiguous information stating relationships among objects, resources, persons, real world facts, which are processable by computers, too.      
     
      
@@ -148,9 +148,9 @@ Imagine you are doing a research on the history of the Roman Empire and in order
 In a philosophical sense (Aristotle firstly introduced the concept), the term _ontology_ exactly refers to an abstract model of the state of affairs of an certain area of interest, 'a particular system of categories accounting for a certain vision of the world' (Guarino, 1998). An ontology takes the objects, concepts and other relevant entities and it explicitly defines them and the relationships among them.                  
                                                         
 Computer science community has adapted the word _ontology_ to the digital environment to describe an engineering artifact which can be defined as a '**formal, explicit specification of a shared conceptualisation**' of a domain of interest (Studer et al., 1998): a formal specification of a conceptualization of a piece of our world that define in a machine-readable manner, through axioms and facts (thus in an ontology representation language):                  
-                     - the concepts in a domain (_classes_)                                      
-                     - concrete examples of these concepts (_instances_)                                
-                      - the relationships between concepts (_properties_)                                  
+                     • the concepts in a domain (_classes_)                                      
+                     • concrete examples of these concepts (_instances_)                                
+                     • the relationships between concepts (_properties_)                                  
                                               
 Explaining the definition, _conceptualization_ refers to an abstract model of some phenomenon in the world by identifying the relevant concepts of that phenomenon. _Explicit_ means that the types of concepts used and the constraints on their use are explicitly defined. _Formal_ refers to the fact that an ontology is based on the Description Logic, i.e. a series of facts and axioms about the world. This enables computer to reason (and deduce) over information. _Shared_ reflects the notion that an ontology captures consensual knowledge, that is, it is not private to some individual, but accepted as a group.                                      
                                                    
@@ -161,8 +161,10 @@ These types of ontologies are classified as **_formal_ ontologies**, which are t
 
 * ### Standard for representing a vocabulary: SKOS
                               
-The most common format for representing semi-formal **Knowledge Organization Systems (_KOS_)** (controlled vocabularies, thesauri, taxonomies, etc) is **Simple Knowledge Organization System (SKOS)** data model. This is defined as a data-sharing standard recommended by the W3C community for representing in Semantic Web and Linked Data technologies context the existing systems used to organise information.                               
-Based on the assumption that the Knowledge Organization Systems share a similar structure and content, SKOS allows them to be transformed from isolated entities of organized information into a global machine-readable network of highly integrated conceptual schemes, which are thus publishable in the Web, shareable, readable, wider re-usable and therefore automatically (and much more meaningfully) discoverable by software applications.                             
+The most common format for representing semi-formal **Knowledge Organization Systems (_KOS_)** (controlled vocabularies, thesauri, taxonomies, etc) is **Simple Knowledge Organization System (SKOS)** data model. This is defined as a data-sharing standard recommended by the W3C community for representing in Semantic Web and Linked Data technologies context the existing systems used to organise information.         
+                                
+Based on the assumption that the Knowledge Organization Systems share a similar structure and content, SKOS allows them to be transformed from isolated entities of organized information into a global machine-readable network of highly integrated conceptual schemes, which are thus publishable in the Web, shareable, readable, wider re-usable and therefore automatically (and much more meaningfully) discoverable by software applications.                 
+                                  
 SKOS per se is not a formal language, although it may be used with one of them: it is an RDF vocabulary which enables concepts of a specific KOS to be explicitly defined and linked internally or externally (among multiple KOSs) through hierarchical or associative semantic relations.                                       
                                                
 
@@ -241,7 +243,7 @@ The keyword @language allows what JSON-LD names _string internationalization_, i
                                  
 For example, we want to specify an additional rights statement referring to the digital object: we will write this string in German but we also want to duplicate this statement for giving its translation into English.             
                                         
- **4.** an **object** with is own properties (called _node object_ in JSON-LD grammar):           
+ 4. an **object** with is own properties (called _node object_ in JSON-LD grammar):           
                             
 It may happen that the object of your statement needs more than a single predicate to be described. This is the case of complex objects that have multiple properties, e.g. a title, which could have sub-fields as a translated title and a subtitle, or a name, with its associated firstname, lastname, VIAF id, role of the contribution to the resource, etc.                            
                                  

@@ -29,7 +29,10 @@ Here the term 'association' refers to both relationships manually encoded in RDF
               
 ►    Outcomes: powerful data sharing and integration.            
                               
-                 
+{{sp}}
+{{sp}}
+{{sp}}
+{{sp}}                
        
 **2)**  Render data **understandable** by computers (and not only by humans) so that automatic agents can access, interpret and aggregate data:
 
@@ -217,14 +220,14 @@ We will go through Phaidra's RDF data model in order to explain JSON-LD syntax, 
                              
 * The JSON-LD document should be read as a **hierarchical structure**. The root node, i.e. the subject of all the RDF statements, is our digital object: this is what we are describing. Predicates follow, with their correspondent objects: in JSON-LD the object of each statement is what is included between two **square brackets**, after the predicate.      
 Also, JSON-LD is an extension of JSON, which is a property-value format: it is structured as a set of key-value pairs, as for example:     
-   "type" : "Person"               
-   "name" : "John"                          
+   ```"type" : "Person"```               
+   ```"name" : "John"```                          
                                   
                             
 * As we have seen, vocabularies/ontologies should be referenced in order to explain the meaning of data. When modelling our metadata elements in RDF data model, the **predicate** portion of a triple should thus come from a vocabulary/ontology, which lets computers "understand" the meaning of any of these terms. The namespace is the mechanism through which it is stated which vocabularies or ontologies define the properties (or classes, see following point) of the described resources: e.g. _dce:title_ refers to the property _title_ of the Dublin Core Metadata Elements Set vocabulary, whereas _bf:shelfMark_ refers to the property _shelfMark_ of the BIBFRAME vocabulary.                  
                                       
                                     
-* But predicates are not the only position where we can point to ontologies/vocabularies. In order to make our data really machine-readable and machine-processable we should refer to a specific class of an ontology to specify what the thing we are describing is. In the subject or object positions this can be done associating a type keyword (in JSON-LD syntax @type), which tells the application that you are talking about an instance of a specific class explicitly defined in an external ontology.                                            
+* But predicates are not the only position where we can point to ontologies/vocabularies. In order to make our data really machine-readable and machine-processable we should refer to a specific class of an ontology to specify what the thing we are describing is. In the subject or object positions this can be done associating a type keyword (in JSON-LD syntax ```@type```), which tells the application that you are talking about an instance of a specific class explicitly defined in an external ontology.                                            
                                       
                                               
 Now, assume we have digitised an old book about botany published in the 18th century and we are going to describe this digital object in our repository. The object of our RDF statements can be:                      
@@ -249,7 +252,7 @@ It may happen that the object of your statement needs more than a single predica
                                  
 The _embedding_ is a JSON-LD feature that allows to use an object as value of another object, i.e. to create an object with is own predicates and link it to the subject of your statement. It can be seen as a **nesting**, since it creates a parent-child relationship between the two nodes.                                
                               
-In creating your object within another object you are modelling an object in its own right. Hence (as mentioned many times so far) you have to make clear the computer what the thing in your domain is: you will type it (@type) as an instance of a class of the vocabulary/ontology that appropriately describes it.                           
+In creating your object within another object you are modelling an object in its own right. Hence (as mentioned many times so far) you have to make clear the computer what the thing in your domain is: you will type it (```@type```) as an instance of a class of the vocabulary/ontology that appropriately describes it.                           
                                               
 We will go through a visual example in order to understand how this nesting works.
 First, this would be the hierarchy if represented in a graph:                        

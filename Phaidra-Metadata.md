@@ -73,7 +73,7 @@ What metadata an object contain might depend on it's type and content.
 - analogue object metadata
 - subject metadata
 
-![PhaidraMetadataSchemaPicture](https://github.com/phaidra/phaidra-ld/blob/master/PhaidraMetadataSchemaPicture.svg)
+![PhaidraMetadataSchemaPicture](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/PhaidraMetadataSchemaPicture.svg)
 
 As the example demonstrates, we might need subject metadata, otherwise it's not clear whether eg. dimensions describe the dimensions of the photography or of the photographed object.
 
@@ -102,4 +102,4 @@ If these are eg. GML (Geography Markup Language) files taken at an archaeologica
 In cases, where multiple digital objects are components of a larger, closely related set (eg. audio files and cover pictures taken while digitizing a tape or multiple audio channels taken when recording a single music piece), container object might be practical, since the constituents will be presented in the context of container's metadata.
 Unlike in a collection, user can only create a container from his/her own digital objects.
 
-![PhaidraMetadataSchemaContainer](https://github.com/phaidra/phaidra-ld/blob/master/PhaidraMetadataSchemaContainer.svg)
+![PhaidraMetadataSchemaContainer](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/PhaidraMetadataSchemaContainer.svg)

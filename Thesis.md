@@ -1,6 +1,6 @@
 ## Object model
 
-![ThesisOverview](https://github.com/phaidra/phaidra-ld/blob/master/ThesisOverview.svg)
+![ThesisOverview](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/ThesisOverview.svg)
 
 ## Imported metadata
 

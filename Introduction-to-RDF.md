@@ -28,12 +28,10 @@ Tim Berners Lee developed the idea of the Semantic Web as a machine-readable net
 Here the term 'association' refers to both relationships manually encoded in RDF and relationships automatically inferred by software agents.             
               
 ►    Outcomes: powerful data sharing and integration.            
-                              
-{{sp}}
-{{sp}}
-{{sp}}
-{{sp}}                
-       
+                         
+<pre>
+<pre>
+<pre>
 **2)**  Render data **understandable** by computers (and not only by humans) so that automatic agents can access, interpret and aggregate data:
 
 I.e. **add semantics, meaning,** thus knowledge to data: express explicitly the meaning and context of data by giving their formal definition.    

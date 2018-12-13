@@ -15,7 +15,7 @@
 * Linked Open Vocabularies                  
                        
 
-[4. JSON-LD syntax: an example](#-4.-json-ld-syntax:-an-example) 
+[4. JSON-LD syntax: examples from Phaidra data model](#-4.-json-ld-syntax:-examples-from-Phaidra-data-model) 
 
 
 ## 1. Contextual framework: what we mean by _Web of Data_?        
@@ -129,7 +129,7 @@ RDF has its own vocabulary (ex. rdf:property, rdf:type, etc), which is usually e
      
 Ontologies / vocabularies can be considered the key enablers for the Semantic Web since:     
 * they provide **context**, i.e. a machine readable description of concepts, terms, and relationships within a knowledge domain.    
-* they are the sources for providing resources of a shared **meaning** in a given domain of knowledge: meaning, in terms of human knowledge, consists on * what a thing is and what are its relationships with the other things in that portion of world.    
+* they are the sources for providing resources of a shared **meaning** in a given domain of knowledge: meaning, in terms of human knowledge, consists on what a thing is and what are its relationships with the other things in that portion of world.    
         
 Per se, the term _ontology_ refers to an ontology in its simple form, such as a taxonomy, controlled vocabulary, thesaurus, as well as to an ontology in its formal and much more complex structure. However, there are some differences:    
                                
@@ -143,7 +143,7 @@ These can be classified as **_semi-formal_ ontologies**. A thesaurus or classifi
                         
 * Controlled vocabularies in their turn may be part of an ontology. Ontologies (in the strict sense) are more complex and more formal knowledge representations.                                                
                                                         
-Imagine you are doing a research on the history of the Roman Empire and in order to focus on a specific aspect, you need first to explain how Roman society was organised. You will describe the empire's territorial organisation and explain what a "province" was in Ancient Rome, you will detail the history of the Roman political structure and then focus on a specific temporal instance of the government, and so on. You could come up with a sort of conceptual map like this:     
+Imagine you are doing a research on the history of the Roman Empire and in order to focus on a specific aspect, you need first to explain how Roman society was organised. You will describe the empire's territorial organisation and explain what a "province" was in Ancient Rome, you will detail the history of the Roman political structure and then focus on a specific temporal instance of the government, and so on. Partly, you could come up with a sort of conceptual map like this:     
                               
 In a philosophical sense (Aristotle firstly introduced the concept), the term _ontology_ exactly refers to an abstract model of the state of affairs of an certain area of interest, 'a particular system of categories accounting for a certain vision of the world' (Guarino, 1998). An ontology takes the objects, concepts and other relevant entities and it explicitly defines them and the relationships among them.                  
                                                         
@@ -202,25 +202,14 @@ an ontology which describes bibliographic things
 * **Europeana Data Model** (**EDM**):                   
 a Semantic Web data model for cultural heritage information                                   
 * **CIDOC Conceptual Reference Model** (**CIDOC CRM**):                       
-a conceptual model which provides a formal structure for describing the implicit and explicit concepts and relationships used in cultural heritage documentation.
+a conceptual model which provides a formal structure for describing the implicit and explicit concepts and relationships used in cultural heritage documentation.                      
+                      
+                                
+
+## 4. JSON-LD syntax: examples from Phaidra data model  
 
                               
-     
- ```json
-"dce:rights": [
-  {
-    "@value": "Sie finden möglicherweise weitere Informationen zum Copyright-Status
-des Artikels auf der Website der Organisation, die den Artikel zur Verfügung 
-gestellt hat.",
-    "@language": "deu"
-  }
-  {
-    "@value": "You may find additional information about the copyright status 
-of the Item on the website of the organization that has made the Item available.",
-    "@language": "eng"
-  }
-]
-```    
+  
 
 
 

@@ -241,7 +241,19 @@ The keyword @language allows what JSON-LD names _string internationalization_, i
                                  
 For example, we want to specify an additional rights statement referring to the digital object: we will write this string in German but we also want to duplicate this statement for giving its translation into English.             
                                         
- 4. an **object** with is own properties (called _node object_ in JSON-LD grammar):
+ **4.** an **object** with is own properties (called _node object_ in JSON-LD grammar):           
+                            
+It may happen that the object of your statement needs more than a single predicate to be described. This is the case of complex objects that have multiple properties, e.g. a title, which could have sub-fields as a translated title and a subtitle, or a name, with its associated firstname, lastname, VIAF id, role of the contribution to the resource, etc.                            
+                                 
+The _embedding_ is a JSON-LD feature that allows to use an object as value of another object, i.e. to create an object with is own predicates and link it to the subject of your statement. It can be seen as a **nesting**, since it creates a parent-child relationship between the two nodes.                                
+                              
+In creating your object within another object you are modelling an object in its own right. Hence (as mentioned many times so far) you have to make clear the computer what the thing in your domain is: you will type it (@type) as an instance of a class of the vocabulary/ontology that appropriately describes it.                           
+                                              
+We will go through a visual example in order to understand how this nesting works.
+First, this would be the hierarchy if represented in a graph:                        
+                                            
+                                       
+Now, in JSON-LD syntax:   
                               
   
 

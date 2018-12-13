@@ -18,7 +18,7 @@
 [4. JSON-LD syntax: examples from Phaidra data model](#-4.-json-ld-syntax:-examples-from-Phaidra-data-model) 
 
 
-## 1. Contextual framework: what we mean by _Web of Data_?        
+# ## 1. Contextual framework: what we mean by _Web of Data_?        
       
 * ### Core of the _Web of Data_:      
           

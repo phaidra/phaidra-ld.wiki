@@ -209,13 +209,13 @@ a conceptual model which provides a formal structure for describing the implicit
  ```json
 "dce:rights": [
   {
-    "@value": "Sie finden möglicherweise weitere Informationen zum Copyright-Status des Artikels
-auf der Website der Organisation, die den Artikel zur Verfügung gestellt hat.",
+    "@value": "Sie finden möglicherweise weitere Informationen zum Copyright-Status
+des Artikels auf der Website der Organisation, die den Artikel zur Verfügung gestellt hat.",
     "@language": "deu"
   }
   {
-    "@value": "You may find additional information about the copyright status of the Item 
-on the website of the organization that has made the Item available.",
+    "@value": "You may find additional information about the copyright status 
+of the Item on the website of the organization that has made the Item available.",
     "@language": "end"
   }
 ]

@@ -8,7 +8,7 @@
 
 Assume we digitized this photography:
 
-![nicholas](https://github.com/phaidra/phaidra-ld//blob/master/doc/img/nicholas.png)
+![nicholas](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/nicholas.png)
 
 In natural language, a short description could look like this:
 

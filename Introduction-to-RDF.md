@@ -206,8 +206,42 @@ a conceptual model which provides a formal structure for describing the implicit
                       
                                 
 
-## 4. JSON-LD syntax: examples from Phaidra data model  
+## 4. JSON-LD syntax: examples from Phaidra data model             
+                     
+Learning what it means to define the nature of an object, i.e. categorising it as being of a specific class of an ontology, was a pivotal step for understanding the modelling in JSON-LD syntax which will be here discussed.
 
+As we mentioned above, **JSON-LD** (which stands for _JavaScript Object Notation for Linked Data_) is one of the possible format to encode Linked Data and it is particularly intended to be used in Web-based programming environments.
+We will go through Phaidra's RDF data model in order to explain JSON-LD syntax, but first some preliminary notions are needed.            
+                             
+* The JSON-LD document should be read as a **hierarchical structure**. The root node, i.e. the subject of all the RDF statements, is our digital object: this is what we are describing. Predicates follow, with their correspondent objects: in JSON-LD the object of each statement is what is included between two **square brackets**, after the predicate.      
+Also, JSON-LD is an extension of JSON, which is a property-value format: it is structured as a set of key-value pairs, as for example:     
+   "type" : "Person"               
+   "name" : "John"                          
+                                  
+                            
+* As we have seen, vocabularies/ontologies should be referenced in order to explain the meaning of data. When modelling our metadata elements in RDF data model, the **predicate** portion of a triple should thus come from a vocabulary/ontology, which lets computers "understand" the meaning of any of these terms. The namespace is the mechanism through which it is stated which vocabularies or ontologies define the properties (or classes, see following point) of the described resources: e.g. _dce:title_ refers to the property _title_ of the Dublin Core Metadata Elements Set vocabulary, whereas _bf:shelfMark_ refers to the property _shelfMark_ of the BIBFRAME vocabulary.                  
+                                      
+                                    
+* But predicates are not the only position where we can point to ontologies/vocabularies. In order to make our data really machine-readable and machine-processable we should refer to a specific class of an ontology to specify what the thing we are describing is. In the subject or object positions this can be done associating a type keyword (in JSON-LD syntax @type), which tells the application that you are talking about an instance of a specific class explicitly defined in an external ontology.                                            
+                                      
+                                              
+Now, assume we have digitised an old book about botany published in the 18th century and we are going to describe this digital object in our repository. The object of our RDF statements can be:                      
+                                   
+ 1. a **string** (called _term_ in JSON-LD grammar):                  
+                                        
+We want to say that this book is written in latin. After selected the property _language_ from DCMI Metadata Terms as our predicate, we simply need the value of the language ("la") as the object of this statement.                     
+                                         
+ 2. an **URI** (also called _term_ in JSON-LD grammar):                   
+                              
+We want to define which license is applied to our digital object: in doing so, as the object of the property _rights_ coming from Europeana Data Model vocabulary, we want to use the unique URI of the Creative Commons license which we refer to.                                          
+                                    
+ 3. a **value with its language** (called _value object_ in JSON-LD grammar):          
+                             
+The keyword @language allows what JSON-LD names _string internationalization_, i.e. to annotate a string with its language. This is particularly useful when you need to express the value of a property in multiple languages.                
+                                 
+For example, we want to specify an additional rights statement referring to the digital object: we will write this string in German but we also want to duplicate this statement for giving its translation into English.             
+                                        
+ 4. an **object** with is own properties (called _node object_ in JSON-LD grammar):
                               
   
 

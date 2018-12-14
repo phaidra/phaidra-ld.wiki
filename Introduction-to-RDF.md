@@ -48,7 +48,7 @@ This means render explicit the process through which people acquire knowledge an
                                              
 **3)** Make computers gain associative memory like humans and be able to **automatically reason over linked knowledge**: what is called _logical deduction_.   
     
-At the basis of Semantic Web there is the assumption that computers can access both a structured set of information and a set of inference rules (which are made possible by ontologies) through which automatically reason.        
+At the basis of Semantic Web there is the assumption that computers can access both a structured set of information and a set of inference rules (which are made possible by ontologies) through which they can automatically reason.        
            
 ►   Outcome: alternate, even serendipitous, forms of resource and information discovery.
 

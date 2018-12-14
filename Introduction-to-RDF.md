@@ -140,7 +140,7 @@ The main serializations are:
       
 RDF (and RDF serializations) cannot be understood without taking in consideration the nature and the role of ontologies.
 As mentioned in the contextual introduction of this page, each term and relationship needs a formal definition in order to be understood by computers. Indeed, RDF would require that you are able to **relate any subject, predicate or object URI to a vocabulary**, such as a taxonomy or ontology: a vocabulary identifies what the URI is, describing the basic concept the term refers to. 
-RDF has its own vocabulary (ex. rdf:property, rdf:type, etc), which is usually extended using other vocabularies in order to describe objects and their properties. We will list the main Linked Open Vocabularies in a moment. But first, we will explain what an ontology is, and why this term is usually used in conjunction with the term _vocabulary_.     
+RDF has its own vocabulary (ex. rdf:property, rdf:type, etc), which is usually extended using other vocabularies in order to describe objects and their properties. We will list the main Linked Open Vocabularies in a moment, but first we will explain what an ontology is and how it relates to a _vocabulary_.     
       
  <br /> 
 

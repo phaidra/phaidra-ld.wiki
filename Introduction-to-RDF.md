@@ -1,23 +1,23 @@
-[Contextual framework: what we mean by _Web of Data_?](#contextual-framework:-what-we-mean-by-web-of-data)           
-* [Core of the _Web of Data_](#core-of-the-web-of-data)      
-1.2 How to create a _Web of Data_: the _Linked Data_ principles    
+[1. Contextual framework: what we mean by _Web of Data_?](#contextual-framework:-what-we-mean-by-web-of-data)           
+  [1.1 Core of the _Web of Data_](#core-of-the-web-of-data)       
+  [1.2 How to create a _Web of Data_: the _Linked Data_ principles](#how-to-create-a-web-of-data-the-linked-data-principles)        
 
-[Data representation: RDF](#data-representation:-RDF)               
-  2.1 RDF components                   
-  2.2 Modelling RDF                 
-  2.3 Types of RDF data            
-  2.4 RDF serializations
+[2. Data representation: RDF](#data-representation-rdf)               
+  [2.1 RDF components](#rdf-components)                   
+  [2.2 Modelling RDF](#modelling-rdf)                 
+  [2.3 Types of RDF data](#types-of-rdf-data)            
+  [2.4 RDF serializations](#rdf-serializations)
     
-[3. Data representation: Ontologies and vocabularies](#3.-data-representation:-Ontologies-and-vocabularies)        
-  3.1 _Semi-formal_ and _formal_ ontologies                  
-  3.2 Standard for representing a vocabulary: SKOS             
-  3.3 Standards for representing an ontology: RDF-S and OWL               
-  3.4 Linked Open Vocabularies                  
+[3. Data representation: Ontologies and vocabularies](#data-representation-ontologies-and-vocabularies)        
+  [3.1 _Semi-formal_ and _formal_ ontologies](#semi-formal-and-formal-ontologies)                  
+  [3.2 Standard for representing a vocabulary: SKOS](#standard-for-representing-a-vocabulary)             
+  [3.3 Standards for representing an ontology: RDF-S and OWL](#standards-for-representing-an-ontology-rdf-s-and-owl)               
+  [3.4 Linked Open Vocabularies](#linked-open-vocabularies)                  
                        
 
-[4. JSON-LD syntax: examples from Phaidra data model](#4.-json-ld-syntax:-examples-from-Phaidra-data-model)     
+[4. JSON-LD syntax: examples from Phaidra data model](#json-ld-syntax-examples-from-phaidra-data-model)     
       
-[5. References](#5.-References) 
+[5. References](#references) 
 
 
 ## Contextual framework: what we mean by _Web of Data_?        
@@ -138,7 +138,7 @@ The main serializations are:
      
    <br /> 
         
-## 3. Data representation: Ontologies and vocabularies  
+## Data representation: Ontologies and vocabularies  
       
 RDF (and RDF serializations) cannot be understood without taking in consideration the nature and the role of ontologies.
 As mentioned in the contextual introduction of this page, each term and relationship needs a formal definition in order to be understood by computers. Indeed, RDF would require that you are able to **relate any subject, predicate or object URI to a vocabulary**, such as a taxonomy or ontology: a vocabulary identifies what the URI is, describing the basic concept the term refers to. 
@@ -146,7 +146,7 @@ RDF has its own vocabulary (ex. rdf:property, rdf:type, etc), which is usually e
       
  <br /> 
 
-* ### _Semi-formal and formal_ ontologies     
+* ### _Semi-formal_ and _formal_ ontologies     
      
 Ontologies / vocabularies can be considered the key enablers for the Semantic Web since:     
 * they provide **context**, i.e. a machine readable description of concepts, terms, and relationships within a knowledge domain.    
@@ -238,7 +238,7 @@ a conceptual model which provides a formal structure for describing the implicit
                       
   <br />                               
 
-## 4. JSON-LD syntax: examples from Phaidra data model             
+## JSON-LD syntax: examples from Phaidra data model             
                      
 Learning what it means to define the nature of an object, i.e. categorizing it as being of a specific class of an ontology, was a pivotal step for understanding the modelling in JSON-LD syntax which will be discussed here.
 
@@ -310,7 +310,7 @@ Now, in JSON-LD syntax:
                       
   <br />                               
 
-## 5. References       
+## References       
                  
 1. Fidjeland, M. K., Reitan, B. K., Hansen, B. J., Halvorsen, J., Langsæter, T. and Hafnor, H., 2010. From a Web of Documents to a Web of Data. [image online] Available at: <https://www.researchgate.net/profile/Bjorn_Hansen6/publication/267989033/figure/fig4/AS:295466601336848@1447456135906/From-a-Web-of-Documents-to-a-Web-of-Data.png> [Accessed 14 December 2018]. License: https://creativecommons.org/licenses/by/4.0/.      
                            

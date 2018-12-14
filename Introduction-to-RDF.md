@@ -185,7 +185,7 @@ These types of ontologies are classified as **_formal_ ontologies**, which are t
 
 * ### Standard for representing a vocabulary: SKOS
                               
-The most common format for representing semi-formal **Knowledge Organization Systems (_KOS_)** (controlled vocabularies, thesauri, taxonomies, etc) is **Simple Knowledge Organization System (SKOS)** data model. This is defined as a data-sharing standard recommended by the W3C community for representing in Semantic Web and Linked Data technologies context the existing systems used to organise information.         
+The most common format for representing semi-formal **Knowledge Organization Systems (_KOS_)** (controlled vocabularies, thesauri, taxonomies, etc) is **Simple Knowledge Organization System (SKOS)** data model. This is defined as a data-sharing standard (in context of Semantic Web and Linked Data) recommended by the W3C community for representing existing systems used to organize information.         
                                 
 Based on the assumption that the Knowledge Organization Systems share a similar structure and content, SKOS allows them to be transformed from isolated entities of organized information into a global machine-readable network of highly integrated conceptual schemes, which are thus publishable in the Web, shareable, readable, wider re-usable and therefore automatically (and much more meaningfully) discoverable by software applications.                 
                                   

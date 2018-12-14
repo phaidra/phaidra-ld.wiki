@@ -251,7 +251,7 @@ a conceptual model which provides a formal structure for describing the implicit
 Learning what it means to define the nature of an object, i.e. categorizing it as being of a specific class of an ontology, was a pivotal step for understanding the modelling in JSON-LD syntax which will be discussed here.
 
 As we mentioned above, **JSON-LD** (which stands for _JavaScript Object Notation for Linked Data_) is one of the possible format to encode Linked Data and it is particularly intended to be used in Web-based programming environments.
-We will go through Phaidra's RDF data model in order to explain JSON-LD syntax, but first some preliminary notions (summarising what can be found here: [18][19][20][21]) are needed.            
+We will go through Phaidra's RDF data model in order to explain JSON-LD syntax, but first some preliminary notions (which summarise what can be found here: [18][19][20][21]) are needed.            
                              
 * The JSON-LD document should be read as a **hierarchical structure**. The root node, i.e. the subject of all the RDF statements, is our digital object: this is what we are describing. Predicates follow, with their correspondent objects: in JSON-LD the object of each statement is what is included between two **curly brackets**, after the predicate.      
 Also, JSON-LD is an extension of JSON, which is a property-value format: it is structured as a set of key-value pairs, as for example:     

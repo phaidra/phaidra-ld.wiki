@@ -264,7 +264,7 @@ Also, JSON-LD is an extension of JSON, which is a property-value format: it is s
     
   ![predicate_dcetitle](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/predicate_dcetitle.jpg)                                     
                                     
-* But predicates are not the only position where we can point to ontologies/vocabularies. In order to make our data really machine-readable and machine-processable we should refer to a specific class of an ontology to specify what the thing we are describing is. In the subject or object positions this can be done associating a type keyword (in JSON-LD syntax ```@type```), which tells the application that you are talking about an instance of a specific class explicitly defined in an external ontology. In the figure below, we are typing our object as in instance of the class _Concept_ in SKOS vocabulary. 
+* But predicates are not the only position where we can point to ontologies/vocabularies. In order to make our data really machine-readable and machine-processable we should refer to a specific class of an ontology to specify what the thing we are describing is. In the subject or object positions this can be done associating a type keyword (in JSON-LD syntax ```@type```), which tells the application that you are talking about an instance of a specific class explicitly defined in an external ontology. In the figure below, we are typing our object as an instance of the class _Concept_ in SKOS vocabulary. 
 
    ![object_@type](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/object_%40type.jpg)                                      
 
@@ -286,7 +286,7 @@ We want to define which license is applied to our digital object: in doing so, a
                                     
  3. a **value with its language** (called _value object_ in JSON-LD grammar):          
                              
-The keyword _@language_ allows what JSON-LD names _string internationalization_, i.e. to annotate a string with its language. This is particularly useful when you need to express the value of a property in multiple languages.                
+The keyword ```@language``` allows what JSON-LD names _string internationalization_, i.e. to annotate a string with its language. This is particularly useful when you need to express the value of a property in multiple languages.                
                                  
 For example, we want to specify an additional rights statement referred to the digital object: we will write this string in German but we also want to duplicate this statement to give its translation into English.
 

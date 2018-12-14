@@ -1,5 +1,5 @@
 [Contextual framework: what we mean by _Web of Data_?](#contextual-framework:-what-we-mean-by-web-of-data)           
-1.1 Core of the _Web of Data_        
+Core of the _Web of Data      
 1.2 How to create a _Web of Data_: the _Linked Data_ principles    
 
 [Data representation: RDF](#data-representation:-RDF)               
@@ -20,9 +20,9 @@
 [5. References](#5.-References) 
 
 
-# Contextual framework: what we mean by _Web of Data_?        
+## Contextual framework: what we mean by _Web of Data_?        
       
-* ### Core of the _Web of Data_:  
+### Core of the _Web of Data_:  
    
           
 **1)** **Associations** between every bit of information, and not between documents:

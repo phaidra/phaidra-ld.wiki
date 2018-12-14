@@ -100,7 +100,7 @@ RDF thus simply expresses some assertions on the world, i.e. unambiguous informa
       
 Each RDF statement (subject-predicate-object) can be **modelled** in two ways, without changing its meaning or its truth value.   
     
-Suppose we have a digital representation of an Ancient Greek pot and we want to state this this object is an image.
+Suppose we have a digital representation of an Ancient Greek pot and we want to state that this object is an image.
 We can model this statement as:   
 1. a **triple**, which looks like a sentence:   
 

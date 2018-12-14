@@ -140,7 +140,7 @@ The main serializations are:
       
 RDF (and RDF serializations) cannot be understood without taking in consideration the nature and the role of ontologies.
 As mentioned in the contextual introduction of this page, each term and relationship need a formal definition in order to be understood by computers. Indeed, RDF would require that you be able to **relate any subject, predicate or object URI to a vocabulary**, such as a taxonomy or ontology: a vocabulary identifies what the URI is, making explicit the basic concept the term references to. 
-RDF has its own vocabulary (ex. rdf:property, rdf:type, etc), which is usually extended using other vocabularies in order to describe objects and their properties. We will list in a moment what are the main Linked Open Vocabularies; first, we will need an explanation of what an ontology is, and why this term is quite always used in conjunction with the term _vocabulary_.     
+RDF has its own vocabulary (ex. rdf:property, rdf:type, etc), which is usually extended using other vocabularies in order to describe objects and their properties. We will list in a moment which are the main Linked Open Vocabularies. But first, we will need an explanation of what an ontology is, and why this term is quite always used in conjunction with the term _vocabulary_.     
       
  <br /> 
 
@@ -157,19 +157,19 @@ Per se, the term _ontology_ refers to an ontology in its simple form, such as a 
 * Taxonomies, thesauri or controlled vocabularies (ex. COAR Resource Type Vocabulary) are structured collections of terms used to describe a field of interest or area of concern. Each term has its definition and terms are in **hierarchical** (parent-child) or **associative** relationship to other terms.                                     
                                                   
   ↓      
-These can be classified as **_semi-formal_ ontologies**. A thesaurus or classification scheme does not have a formal semantics and it does not assert any fact or axiom on how a piece of world is structured. It only identifies and describes, in natural and informal language, a set of ideas or meanings called concepts which can be organised in structures, i.e. hierarchies and associations.                    
+These can be classified as **_semi-formal_ ontologies**. A thesaurus or classification scheme does not have a formal semantics and it does not assert any fact or axiom on how a piece of world is structured. It only identifies and describes, in natural and informal language, a set of ideas or meanings called _concepts_ which can be organised in structures, i.e. hierarchies and associations.                    
  
  <br />                                                                                                        
                         
 * Controlled vocabularies in their turn may be part of an ontology. Ontologies (in the strict sense) are more complex and more formal knowledge representations.                                                
                                                         
-Imagine you are doing a research on the history of the Roman Empire and in order to focus on a specific aspect, you need first to explain how Roman society was organised. You will describe the empire's territorial organisation and explain what a "province" was in Ancient Rome, you will detail the history of the Roman political structure and then focus on a specific temporal instance of the government, and so on. Partly, you could come up with a sort of conceptual map like this:     
+Suppose you are doing a research on the history of the Roman Empire and in order to focus on a specific aspect, you first need to explain how the Roman society was organised. You will describe the empire's territorial organisation and explain what a "province" was in Ancient Rome, you will detail the history of the Roman political structure and then focus on a specific temporal instance of the government, and so on. Partly, you could come up with a sort of conceptual map like this:     
     
   ![ancientRome_government](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/AncientRome_government.jpg)
                               
 In a philosophical sense (Aristotle firstly introduced the concept), the term _ontology_ exactly refers to an abstract model of the state of affairs of an certain area of interest, 'a particular system of categories accounting for a certain vision of the world' (Guarino, 1998). An ontology takes the objects, concepts and other relevant entities and it explicitly defines them and the relationships among them.                  
                                                         
-Computer science community has adapted the word _ontology_ to the digital environment to describe an engineering artifact which can be defined as a '**formal, explicit specification of a shared conceptualisation**' of a domain of interest (Studer et al., 1998): a formal specification of a conceptualization of a piece of our world that define in a machine-readable manner, through axioms and facts (thus in an ontology representation language):                  
+Computer science community has adapted the word _ontology_ to the digital environment to describe an engineering artifact which can be defined as a '**formal, explicit specification of a shared conceptualisation**' of a domain of interest (Studer et al., 1998). I.e. a formal specification of a conceptualization of a piece of our world that define in a machine-readable manner, through axioms and facts (thus in an ontology representation language):                  
                      • the concepts in a domain (_classes_)                                      
                      • concrete examples of these concepts (_instances_)                                
                      • the relationships between concepts (_properties_)                                  
@@ -251,7 +251,7 @@ Also, JSON-LD is an extension of JSON, which is a property-value format: it is s
     
   ![predicate_dcetitle](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/predicate_dcetitle.jpg)                                     
                                     
-* But predicates are not the only position where we can point to ontologies/vocabularies. In order to make our data really machine-readable and machine-processable we should refer to a specific class of an ontology to specify what the thing we are describing is. In the subject or object positions this can be done associating a type keyword (in JSON-LD syntax ```@type```), which tells the application that you are talking about an instance of a specific class explicitly defined in an external ontology. 
+* But predicates are not the only position where we can point to ontologies/vocabularies. In order to make our data really machine-readable and machine-processable we should refer to a specific class of an ontology to specify what the thing we are describing is. In the subject or object positions this can be done associating a type keyword (in JSON-LD syntax ```@type```), which tells the application that you are talking about an instance of a specific class explicitly defined in an external ontology. In the figure below, we are typing our object as in instance of the class _Concept_ in SKOS vocabulary. 
 
    ![object_@type](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/object_%40type.jpg)                                      
                                                                      
@@ -259,7 +259,7 @@ Now, assume we have digitised an old book about botany published in the 18th cen
                                    
  1. a **string** (called _term_ in JSON-LD grammar):                  
                                         
-We want to say that this book is written in latin. After selected the property _language_ from DCMI Metadata Terms as our predicate, we simply need the value of the language ("la") as the object of this statement. 
+We want to say that this book is written in latin. After selected the property _language_ from DCMI Metadata Terms vocabulary as our predicate, we simply need the value of the language ("la") as the object of this statement. 
 
   ![string_language](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/string_language.jpg)                   
                                          
@@ -271,9 +271,9 @@ We want to define which license is applied to our digital object: in doing so, a
                                     
  3. a **value with its language** (called _value object_ in JSON-LD grammar):          
                              
-The keyword @language allows what JSON-LD names _string internationalization_, i.e. to annotate a string with its language. This is particularly useful when you need to express the value of a property in multiple languages.                
+The keyword _@language_ allows what JSON-LD names _string internationalization_, i.e. to annotate a string with its language. This is particularly useful when you need to express the value of a property in multiple languages.                
                                  
-For example, we want to specify an additional rights statement referring to the digital object: we will write this string in German but we also want to duplicate this statement for giving its translation into English.
+For example, we want to specify an additional rights statement referred to the digital object: we will write this string in German but we also want to duplicate this statement to give its translation into English.
 
   ![value+language_rights](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/value%2Blanguage_rights.jpg)               
                                         

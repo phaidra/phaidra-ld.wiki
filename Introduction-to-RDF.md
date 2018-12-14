@@ -24,6 +24,8 @@
           
 **1)** **Associations** between every bit of information, and not between documents:
 
+![WebOfData](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/From-a-Web-of-Documents-to-a-Web-of-Data.png)
+
 Tim Berners Lee developed the idea of the Semantic Web as a machine-readable network of information, a truly navigable web of knowledge crafted for computers: a comprehensive, open infrastructure for publishing information and building connections between real things in the world (actually, this was his idea for the World Wide Web from the very beginning: see this talk by James Hendler at SWIB18 Conference https://www.youtube.com/watch?v=FchE3ktj7U0&feature=youtu.be).
 Here the term 'association' refers to both relationships manually encoded in RDF and relationships automatically inferred by software agents.             
               
@@ -34,7 +36,10 @@ Here the term 'association' refers to both relationships manually encoded in RDF
 **2)**  Render data **understandable** by computers (and not only by humans) so that automatic agents can access, interpret and aggregate data:
 
 I.e. **add semantics, meaning,** thus knowledge to data: express explicitly the meaning and context of data by giving their formal definition.    
-With provided context, for example, a search engine would be able to recognise whether web pages are talking about the jaguar as the animal or the jaguar as the car.    
+With provided context, for example, a search engine would be able to recognise whether web pages are talking about the jaguar as the animal or the jaguar as the car.
+
+![wordJaguar](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/wordJaguar.png)
+    
 This means render explicit the process through which people acquire knowledge and tend to think: what is the object I am talking about and how it relates with other resources.      
              
 ►   Outcomes: efficient communication and much more meaningful information discovery.              
@@ -77,9 +82,14 @@ RDF is based on the _predicate logic_ (also called _first-order logic_): accordi
 Each statement takes the form of a triple made of three elements:   
 * _subject_ =  the thing you are describing   
 * _predicate_ =  the property, attribute or relationship you are attributing to that thing in order to describe it   
-* _object_ = the value of that property.   
+* _object_ = the value of that property.  
+
+  ![RDFstatement](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/RDFstatement.jpg)
+ 
    
-RDF's ability of associating data lies on the fact that the subject of a triple could be at the same time in the object position of another triple: RDF is then able to interlink the two triples.   
+RDF's ability of associating data lies on the fact that the subject of a triple could be at the same time in the object position of another triple: RDF is then able to interlink the two triples.
+
+  ![VermeerExample_RDF](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/VermeerExample_RDF.jpg)
                        
 RDF thus simply expresses some assertions on the world, i.e. unambiguous information stating relationships among objects, resources, persons, real world facts, which are processable by computers, too.      
     
@@ -92,6 +102,8 @@ Each RDF statement (subject-predicate-object) can be **modelled** in two ways, w
 Suppose we have a digital representation of an Ancient Greek pot and we want to state this this object is an image.
 We can model this statement as:   
 1. a **triple**, which looks like a sentence:   
+
+  ![greekpot_sentence](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/greek%20pot_sentence.jpg)
     
 2. a **graph segment** consisting of two _nodes_ with a directed _edge_ between them.   
 In the graph version, the start node is the subject, the target node is the object, and the edge is the predicate pointing from the subject to the object. Thus every RDF statement is a statement regarding some relationship a subject has to an object.   

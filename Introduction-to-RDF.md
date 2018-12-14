@@ -1,18 +1,18 @@
 [1. Contextual framework: what we mean by _Web of Data_?](#contextual-framework:-what-we-mean-by-web-of-data)           
-  [1.1 Core of the _Web of Data_](#core-of-the-web-of-data)       
-  [1.2 How to create a _Web of Data_: the _Linked Data_ principles](#how-to-create-a-web-of-data-the-linked-data-principles)        
+  * [Core of the _Web of Data_](#core-of-the-web-of-data)       
+  * [How to create a _Web of Data_: the _Linked Data_ principles](#how-to-create-a-web-of-data-the-linked-data-principles)        
 
 [2. Data representation: RDF](#data-representation-rdf)               
-  [2.1 RDF components](#rdf-components)                   
-  [2.2 Modelling RDF](#modelling-rdf)                 
-  [2.3 Types of RDF data](#types-of-rdf-data)            
-  [2.4 RDF serializations](#rdf-serializations)
+  * [RDF components](#rdf-components)                   
+  * [Modelling RDF](#modelling-rdf)                 
+  * [Types of RDF data](#types-of-rdf-data)            
+  * [RDF serializations](#rdf-serializations)
     
 [3. Data representation: Ontologies and vocabularies](#data-representation-ontologies-and-vocabularies)        
-  [3.1 _Semi-formal_ and _formal_ ontologies](#semi-formal-and-formal-ontologies)                  
-  [3.2 Standard for representing a vocabulary: SKOS](#standard-for-representing-a-vocabulary)             
-  [3.3 Standards for representing an ontology: RDF-S and OWL](#standards-for-representing-an-ontology-rdf-s-and-owl)               
-  [3.4 Linked Open Vocabularies](#linked-open-vocabularies)                  
+  * [_Semi-formal_ and _formal_ ontologies](#semi-formal-and-formal-ontologies)                  
+  * [Standard for representing a vocabulary: SKOS](#standard-for-representing-a-vocabulary)             
+  * [Standards for representing an ontology: RDF-S and OWL](#standards-for-representing-an-ontology-rdf-s-and-owl)               
+  * [Linked Open Vocabularies](#linked-open-vocabularies)                  
                        
 
 [4. JSON-LD syntax: examples from Phaidra data model](#json-ld-syntax-examples-from-phaidra-data-model)     
@@ -60,7 +60,7 @@ At the basis of Semantic Web there is the assumption that computers can access b
 <br /> 
 
 * ### How to create a _Web of Data_: the _Linked Data_ principles
-[4]      
+      
 
 1) Use URIs as names for things
 
@@ -71,7 +71,7 @@ At the basis of Semantic Web there is the assumption that computers can access b
 4) Include links to other URIs. so that they can discover more things      
                          
                                               
-This is what is referred to as **Linked Data (LD)**: the use of a set of technologies and standards to create machine-readable interconnected collections of data from diverse domains   
+This is what is referred to as **Linked Data (LD)** [4]: the use of a set of technologies and standards to create machine-readable interconnected collections of data from diverse domains   
                                                             
  <br />                                        
                                                  
@@ -154,7 +154,7 @@ RDF has its own vocabulary (ex. rdf:property, rdf:type, etc), which is usually e
      
 Ontologies / vocabularies can be considered the key enablers for the Semantic Web since:     
 * they provide **context**, i.e. a machine readable description of concepts, terms, and relationships within a knowledge domain.    
-* they are the sources for providing resources of a shared **meaning** in a given domain of knowledge: meaning, in terms of human knowledge, consists on what a thing is and what are its relationships with the other things in that portion of world.    
+* they are the sources for providing resources of a shared **meaning** in a given domain of knowledge: meaning, in terms of human knowledge, consists on what a thing is and which are its relationships with the other things in that portion of world.    
         
 Per se, the term _ontology_ refers to an ontology in its simple form, such as a taxonomy, controlled vocabulary, thesaurus, as well as to an ontology in its formal and much more complex structure. However, there are some differences:    
                                

@@ -21,7 +21,7 @@
 ## 1. Contextual framework: what we mean by _Web of Data_?        
       
 * ### Core of the _Web of Data_:  
-<br />    
+   
           
 **1)** **Associations** between every bit of information, and not between documents:
 
@@ -165,8 +165,10 @@ These can be classified as **_semi-formal_ ontologies**. A thesaurus or classifi
                                                         
 Suppose you are doing a research on the history of the Roman Empire and in order to focus on a specific aspect, you first need to explain how the Roman society was organised. You will describe the empire's territorial organisation and explain what a "province" was in Ancient Rome, you will detail the history of the Roman political structure and then focus on a specific temporal instance of the government, and so on. Partly, you could come up with a sort of conceptual map like this:     
     
-  ![ancientRome_government](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/AncientRome_government.jpg)
-                              
+  ![ancientRome_government](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/AncientRome_government.jpg)      
+                                                        
+<br />        
+                                    
 In a philosophical sense (Aristotle firstly introduced the concept), the term _ontology_ exactly refers to an abstract model of the state of affairs of an certain area of interest, 'a particular system of categories accounting for a certain vision of the world' (Guarino, 1998). An ontology takes the objects, concepts and other relevant entities and it explicitly defines them and the relationships among them.                  
                                                         
 Computer science community has adapted the word _ontology_ to the digital environment to describe an engineering artifact which can be defined as a '**formal, explicit specification of a shared conceptualisation**' of a domain of interest (Studer et al., 1998). I.e. a formal specification of a conceptualization of a piece of our world that define in a machine-readable manner, through axioms and facts (thus in an ontology representation language):                  
@@ -209,6 +211,7 @@ It is the specific language for modelling ontologies and their formal semantics 
    <br />                                
 
 * ### Linked Open Vocabularies 
+<br /> 
 
   ![LOV](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/LOV.jpg)
 
@@ -254,7 +257,9 @@ Also, JSON-LD is an extension of JSON, which is a property-value format: it is s
 * But predicates are not the only position where we can point to ontologies/vocabularies. In order to make our data really machine-readable and machine-processable we should refer to a specific class of an ontology to specify what the thing we are describing is. In the subject or object positions this can be done associating a type keyword (in JSON-LD syntax ```@type```), which tells the application that you are talking about an instance of a specific class explicitly defined in an external ontology. In the figure below, we are typing our object as in instance of the class _Concept_ in SKOS vocabulary. 
 
    ![object_@type](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/object_%40type.jpg)                                      
-                                                                     
+
+<br /> 
+                                                                  
 Now, assume we have digitised an old book about botany published in the 18th century and we are going to describe this digital object in our repository. The object of our RDF statements can be:                      
                                    
  1. a **string** (called _term_ in JSON-LD grammar):                  

@@ -282,7 +282,7 @@ For example, we want to specify an additional rights statement referred to the d
 
   ![value+language_rights](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/value%2Blanguage_rights.jpg)               
                                         
- 4. an **object** with is own properties (called _node object_ in JSON-LD grammar):           
+ 4. an **object** with its own properties (called _node object_ in JSON-LD grammar):           
                             
 It may happen that the object of your statement needs more than a single predicate to be described. This is the case of complex objects that have multiple properties, e.g. a title, which could have sub-fields as a translated title and a subtitle, or a name, with its associated firstname, lastname, VIAF id, role of the contribution to the resource, etc.                            
                                  

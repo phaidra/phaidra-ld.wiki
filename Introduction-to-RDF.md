@@ -1,23 +1,23 @@
-[1. Contextual framework: what we mean by _Web of Data_?](##-1.-contextual-framework:-what-we-mean-by-web-of-data)           
+[1. Contextual framework: what we mean by _Web of Data_?](#-1.-contextual-framework:-what-we-mean-by-web-of-data)           
 1.1 Core of the _Web of Data_        
 1.2 How to create a _Web of Data_: the _Linked Data_ principles    
 
-[2. Data representation: RDF](##-2.-data-representation:-RDF)               
+[2. Data representation: RDF](#-2.-data-representation:-RDF)               
   2.1 RDF components                   
   2.2 Modelling RDF                 
   2.3 Types of RDF data            
   2.4 RDF serializations
     
-[3. Data representation: Ontologies and vocabularies](##-3.-data-representation:-Ontologies-and-vocabularies)        
+[3. Data representation: Ontologies and vocabularies](#-3.-data-representation:-Ontologies-and-vocabularies)        
   3.1 _Semi-formal_ and _formal_ ontologies                  
   3.2 Standard for representing a vocabulary: SKOS             
   3.3 Standards for representing an ontology: RDF-S and OWL               
   3.4 Linked Open Vocabularies                  
                        
 
-[4. JSON-LD syntax: examples from Phaidra data model](##-4.-json-ld-syntax:-examples-from-Phaidra-data-model)     
+[4. JSON-LD syntax: examples from Phaidra data model](#-4.-json-ld-syntax:-examples-from-Phaidra-data-model)     
       
-[5. References](##-5.-References) 
+[5. References](#-5.-References) 
 
 
 ## 1. Contextual framework: what we mean by _Web of Data_?        

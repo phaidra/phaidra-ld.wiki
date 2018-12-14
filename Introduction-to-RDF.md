@@ -20,7 +20,7 @@
 [5. References](#5.-References) 
 
 
-## Contextual framework: what we mean by _Web of Data_?        
+# Contextual framework: what we mean by _Web of Data_?        
       
 * ### Core of the _Web of Data_:  
    

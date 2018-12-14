@@ -2,7 +2,7 @@
 1.1 Core of the _Web of Data_        
 1.2 How to create a _Web of Data_: the _Linked Data_ principles    
 
-[2. Data representation: RDF](#2.-data-representation:-RDF)               
+[Data representation: RDF](#data-representation:-RDF)               
   2.1 RDF components                   
   2.2 Modelling RDF                 
   2.3 Types of RDF data            
@@ -73,7 +73,7 @@ This is what is referred to as **Linked Data (LD)**: the use of a set of technol
  <br />                                        
                                                  
                                                                   
-## 2.  Data representation: RDF   
+## Data representation: RDF   
       
 * ### RDF components    
      

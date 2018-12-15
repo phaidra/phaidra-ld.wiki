@@ -1,4 +1,4 @@
-[1. Contextual framework: what we mean by _Web of Data_?](#contextual-framework:-what-we-mean-by-web-of-data)           
+[1. Contextual framework: what we mean by _Web of Data_?](#contextual-framework-what-we-mean-by-web-of-data)           
   * [Core of the _Web of Data_](#core-of-the-web-of-data)       
   * [How to create a _Web of Data_: the _Linked Data_ principles](#how-to-create-a-web-of-data-the-linked-data-principles)        
 
@@ -10,7 +10,7 @@
     
 [3. Data representation: Ontologies and vocabularies](#data-representation-ontologies-and-vocabularies)        
   * [_Semi-formal_ and _formal_ ontologies](#semi-formal-and-formal-ontologies)                  
-  * [Standard for representing a vocabulary: SKOS](#standard-for-representing-a-vocabulary)             
+  * [Standard for representing a vocabulary: SKOS](#standard-for-representing-a-vocabulary-skos)             
   * [Standards for representing an ontology: RDF-S and OWL](#standards-for-representing-an-ontology-rdf-s-and-owl)               
   * [Linked Open Vocabularies](#linked-open-vocabularies)                  
                        

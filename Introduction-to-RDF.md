@@ -44,8 +44,8 @@ With provided context, for example, a search engine would be able to recognise w
 
 ![wordJaguar](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/wordJaguar.png)    
 Source image: [3]          
-
-    
+                                  
+                        
 This means render explicit the process through which people acquire knowledge and tend to think: what is the object I am talking about and how it relates with other resources.      
              
 ►   Outcomes: efficient communication and much more meaningful information discovery.              
@@ -93,6 +93,7 @@ Each statement takes the form of a triple made of three elements:
   ![RDFstatement](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/RDFstatement.jpg)               
    Source image: [6]                 
                              
+<br />
    
 RDF's ability of associating data lies on the fact that the subject of a triple could be at the same time in the object position of another triple: RDF is then able to interlink the two triples.
 
@@ -133,7 +134,7 @@ So, the previous example could be extended with other RDF objects as in the foll
 * ### RDF serializations    
      
 In its turn RDF can be serialized in different formats, i.e. it can be expressed using different syntaxes.     
-The main serializations are [8][2]:    
+The main serializations are [2][8]:    
 * **RDF/XML**: it is the standard interchange format for Semantic Web data. It is very difficult to read.    
 * **Turtle** (Terse RDF Triple Language): it is well suited for human comprehension (easy to read). It can almost seem at times like English language sentences.     
 * **Notation 3**, or N3: similar to Turtle.     
@@ -147,9 +148,7 @@ The main serializations are [8][2]:
 RDF (and RDF serializations) cannot be understood without taking in consideration the nature and the role of ontologies.
 As mentioned in the contextual introduction of this page, each term and relationship needs a formal definition in order to be understood by computers. Indeed, RDF would require that you are able to **relate any subject, predicate or object URI to a vocabulary**, such as a taxonomy or ontology: a vocabulary identifies what the URI is, describing the basic concept the term refers to [2]. 
 RDF has its own vocabulary (ex. rdf:property, rdf:type, etc), which is usually extended using other vocabularies in order to describe objects and their properties. We will list the main Linked Open Vocabularies in a moment, but first we will explain what an ontology is and how it relates to a _vocabulary_.     
-      
- <br /> 
-
+<br />
 * ### _Semi-formal_ and _formal_ ontologies     
      
 Ontologies / vocabularies can be considered the key enablers for the Semantic Web since:     
@@ -159,8 +158,8 @@ Ontologies / vocabularies can be considered the key enablers for the Semantic We
 Per se, the term _ontology_ refers to an ontology in its simple form, such as a taxonomy, controlled vocabulary, thesaurus, as well as to an ontology in its formal and much more complex structure. However, there are some differences:    
                                
   ![vocabulariesVsontology](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/vocabulariesVsontologies.jpg)       
-   Source image: [9]                                    
-                                 
+   Source image: [9]                                         
+<br />
 * Taxonomies, thesauri or controlled vocabularies (ex. COAR Resource Type Vocabulary) are structured collections of terms used to describe a field of interest or area of concern. Each term has its definition and terms are in **hierarchical** (parent-child) or **associative** relationship to other terms.                                     
                                                   
   ↓      
@@ -171,11 +170,10 @@ These can be classified as **_semi-formal_ ontologies**. A thesaurus or classifi
 * Controlled vocabularies in their turn may be part of an ontology. Ontologies (in the strict sense) are more complex and more formal knowledge representations.                                                
                                                         
 Suppose you are doing a research on the history of the Roman Empire and in order to focus on a specific aspect, you first need to explain how the Roman society was organised. You will describe the empire's territorial organisation and explain what a "province" was in Ancient Rome, you will detail the history of the Roman political structure and then focus on a specific temporal instance of the government, and so on. Partly, you could come up with a sort of conceptual map like this:     
-    
+<br />    
   ![ancientRome_government](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/AncientRome_government.jpg)     
    Source image: [10]    
-         
-                                                        
+                                                            
 <br />        
                                     
 In a philosophical sense (Aristotle firstly introduced the concept), the term _ontology_ exactly refers to an abstract model of the state of affairs of an certain area of interest, 'a particular system of categories accounting for a certain vision of the world' [11]. An ontology takes the objects, concepts and other relevant entities and it explicitly defines them and the relationships among them.                  
@@ -251,20 +249,30 @@ a conceptual model which provides a formal structure for describing the implicit
 Learning what it means to define the nature of an object, i.e. categorizing it as being of a specific class of an ontology, was a pivotal step for understanding the modelling in JSON-LD syntax which will be discussed here.
 
 As we mentioned above, **JSON-LD** (which stands for _JavaScript Object Notation for Linked Data_) is one of the possible format to encode Linked Data and it is particularly intended to be used in Web-based programming environments.
-We will go through Phaidra's RDF data model in order to explain JSON-LD syntax, but first some preliminary notions (which summarise what can be found here: [18][19][20][21]) are needed.            
+We will go through Phaidra's RDF data model in order to explain JSON-LD syntax, but first some preliminary notions (which summarise what can be found here: [17][18][19][20]) are needed.            
                              
 * The JSON-LD document should be read as a **hierarchical structure**. The root node, i.e. the subject of all the RDF statements, is our digital object: this is what we are describing. Predicates follow, with their correspondent objects: in JSON-LD the object of each statement is what is included between two **curly brackets**, after the predicate.      
 Also, JSON-LD is an extension of JSON, which is a property-value format: it is structured as a set of key-value pairs, as for example:     
    ```"type" : "Person"```               
-   ```"name" : "John"```                          
-     
-  ![JSON-LD_structure](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/JSON-LD_structure.jpg)                           
-                            
-* As we have seen, vocabularies/ontologies should be referenced in order to explain the meaning of data. When modelling our metadata elements in RDF data model, the **predicate** portion of a triple should thus come from a vocabulary/ontology, which lets computers "understand" the meaning of any of these terms. The namespace is the mechanism through which it is stated which vocabularies or ontologies define the properties (or classes, see following point) of the described resources: e.g. _dce:title_ refers to the property _title_ of the Dublin Core Metadata Elements Set vocabulary, whereas _bf:shelfMark_ refers to the property _shelfMark_ of the BIBFRAME vocabulary.                  
+   ```"name" : "John"``` 
+                         
+<br /> 
     
-  ![predicate_dcetitle](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/predicate_dcetitle.jpg)                                     
+  ![JSON-LD_structure](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/JSON-LD_structure.jpg)  
+                         
+<br />
+                           
+* As we have seen, vocabularies/ontologies should be referenced in order to explain the meaning of data. When modelling our metadata elements in RDF data model, the **predicate** portion of a triple should thus come from a vocabulary/ontology, which lets computers "understand" the meaning of any of these terms. The namespace is the mechanism through which it is stated which vocabularies or ontologies define the properties (or classes, see following point) of the described resources: e.g. _dce:title_ refers to the property _title_ of the Dublin Core Metadata Elements Set vocabulary, whereas _bf:shelfMark_ refers to the property _shelfMark_ of the BIBFRAME vocabulary.                  
+
+<br /> 
+   
+  ![predicate_dcetitle](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/predicate_dcetitle.jpg) 
                                     
-* But predicates are not the only position where we can point to ontologies/vocabularies. In order to make our data really machine-readable and machine-processable we should refer to a specific class of an ontology to specify what the thing we are describing is. In the subject or object positions this can be done associating a type keyword (in JSON-LD syntax ```@type```), which tells the application that you are talking about an instance of a specific class explicitly defined in an external ontology. In the figure below, we are typing our object as an instance of the class _Concept_ in SKOS vocabulary. 
+<br />
+                                    
+* But predicates are not the only position where we can point to ontologies/vocabularies. In order to make our data really machine-readable and machine-processable we should refer to a specific class of an ontology to specify what the thing we are describing is. In the subject or object positions this can be done associating a type keyword (in JSON-LD syntax ```@type```), which tells the application that you are talking about an instance of a specific class explicitly defined in an external ontology. In the figure below, we are typing our object as an instance of the class _Concept_ in SKOS vocabulary.
+ 
+<br />
 
    ![object_@type](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/object_%40type.jpg)                                      
 
@@ -274,23 +282,32 @@ Now, assume we have digitised an old book about botany published in the 18th cen
                                    
  1. a **string** (called _term_ in JSON-LD grammar):                  
                                         
-We want to say that this book is written in latin. After selected the property _language_ from DCMI Metadata Terms vocabulary as our predicate, we simply need the value of the language ("la") as the object of this statement. 
+We want to say that this book is written in latin. After selected the property _language_ from DCMI Metadata Terms vocabulary as our predicate, we simply need the value of the language ("la") as the object of this statement.   
+<br />     
 
   ![string_language](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/string_language.jpg)                   
+
+<br />
                                          
  2. an **URI** (also called _term_ in JSON-LD grammar):                   
                               
 We want to define which license is applied to our digital object: in doing so, as the object of the property _rights_ coming from Europeana Data Model vocabulary, we want to use the unique URI of the Creative Commons license which we refer to.   
+<br />
 
   ![URI_license](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/URI_license.jpg)                                        
-                                    
+  
+<br />
+                                  
  3. a **value with its language** (called _value object_ in JSON-LD grammar):          
                              
 The keyword ```@language``` allows what JSON-LD names _string internationalization_, i.e. to annotate a string with its language. This is particularly useful when you need to express the value of a property in multiple languages.                
                                  
-For example, we want to specify an additional rights statement referred to the digital object: we will write this string in German but we also want to duplicate this statement to give its translation into English.
+For example, we want to specify an additional rights statement referred to the digital object: we will write this string in German but we also want to duplicate this statement to give its translation into English.      
+<br />
 
-  ![value+language_rights](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/value%2Blanguage_rights.jpg)               
+  ![value+language_rights](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/value%2Blanguage_rights.jpg) 
+
+<br />              
                                         
  4. an **object** with its own properties (called _node object_ in JSON-LD grammar):           
                             
@@ -302,21 +319,32 @@ In creating your object within another object you are modelling an object in its
                                               
 We will go through a visual example in order to understand how this nesting works.
 First, this would be the hierarchy if represented in a graph:                        
+<br />
 
-  ![nodeobject_hierarchy](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/node%20object_hierarchy.jpg)                                            
+  ![nodeobject_hierarchy](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/node%20object_hierarchy.jpg)  
+
+<br />                                          
                                        
 Now, in JSON-LD syntax:   
+<br />
                               
   ![nodeobject_1](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/node%20object_1.jpg)
 
+<br />
+
   ![nodeobject_2](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/node%20object_2.jpg)
+
+<br />
 
   ![nodeobject_3](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/node%20object_3.jpg)
 
+<br />
+
   ![nodeobject_4](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/node%20object_4.jpg)
 
-                      
-  <br />                               
+<br />
+
+                              
 
 ## References       
                  

@@ -124,7 +124,7 @@ In the graph version, the start node is the subject, the target node is the obje
     
 An RDF statement is intended to be consumed by software. In other words, it is written in such a way that a computer can **unambiguously identify** each of its components so that it can relate them to other statements [2]. According to this, each component should consist of **unique identifiers (IRIs)**, which both uniquely identify a thing and provide a pointer to it (as in the above example).   
      
-However, **an object does not have to be an IRI**, and this is the only exception to RDF’s IRI requirement. An object can be also a data value (_literal value_) such as a number, a date, a string, or some other data type [2][7].    
+However, **an object does not have to be an IRI**, and this is the only exception to RDF’s IRI requirement. An object can be also a data value (_literal value_) such as a number, a date, a string, or some other data type [2][5].    
 So, the previous example could be extended with other RDF objects as in the following picture: 
      
   ![typesOfRDFdata](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/typesOfRDFdata.jpg) 
@@ -134,7 +134,7 @@ So, the previous example could be extended with other RDF objects as in the foll
 * ### RDF serializations    
      
 In its turn RDF can be serialized in different formats, i.e. it can be expressed using different syntaxes.     
-The main serializations are [2][8]:    
+The main serializations are [2][7]:    
 * **RDF/XML**: it is the standard interchange format for Semantic Web data. It is very difficult to read.    
 * **Turtle** (Terse RDF Triple Language): it is well suited for human comprehension (easy to read). It can almost seem at times like English language sentences.     
 * **Notation 3**, or N3: similar to Turtle.     
@@ -158,7 +158,7 @@ Ontologies / vocabularies can be considered the key enablers for the Semantic We
 Per se, the term _ontology_ refers to an ontology in its simple form, such as a taxonomy, controlled vocabulary, thesaurus, as well as to an ontology in its formal and much more complex structure. However, there are some differences:    
                                
   ![vocabulariesVsontology](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/vocabulariesVsontologies.jpg)       
-   Source image: [9]                                         
+   Source image: [8]                                         
 <br />
 * Taxonomies, thesauri or controlled vocabularies (ex. COAR Resource Type Vocabulary) are structured collections of terms used to describe a field of interest or area of concern. Each term has its definition and terms are in **hierarchical** (parent-child) or **associative** relationship to other terms.                                     
                                                   
@@ -172,18 +172,18 @@ These can be classified as **_semi-formal_ ontologies**. A thesaurus or classifi
 Suppose you are doing a research on the history of the Roman Empire and in order to focus on a specific aspect, you first need to explain how the Roman society was organised. You will describe the empire's territorial organisation and explain what a "province" was in Ancient Rome, you will detail the history of the Roman political structure and then focus on a specific temporal instance of the government, and so on. Partly, you could come up with a sort of conceptual map like this:     
 <br />    
   ![ancientRome_government](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/AncientRome_government.jpg)     
-   Source image: [10]    
+   Source image: [9]    
                                                             
 <br />        
                                     
-In a philosophical sense (Aristotle firstly introduced the concept), the term _ontology_ exactly refers to an abstract model of the state of affairs of an certain area of interest, 'a particular system of categories accounting for a certain vision of the world' [11]. An ontology takes the objects, concepts and other relevant entities and it explicitly defines them and the relationships among them.                  
+In a philosophical sense (Aristotle firstly introduced the concept), the term _ontology_ exactly refers to an abstract model of the state of affairs of an certain area of interest, 'a particular system of categories accounting for a certain vision of the world' [10]. An ontology takes the objects, concepts and other relevant entities and it explicitly defines them and the relationships among them.                  
                                                         
-Computer science community has adapted the word _ontology_ to the digital environment to describe an engineering artifact which can be defined as a '**formal, explicit specification of a shared conceptualisation**' [12] of a domain of interest. I.e. a formal specification of a conceptualization of a piece of our world that define in a machine-readable manner, through axioms and facts (thus in an ontology representation language):                  
+Computer science community has adapted the word _ontology_ to the digital environment to describe an engineering artifact which can be defined as a '**formal, explicit specification of a shared conceptualisation**' [11] of a domain of interest. I.e. a formal specification of a conceptualization of a piece of our world that define in a machine-readable manner, through axioms and facts (thus in an ontology representation language):                  
                      • the concepts in a domain (_classes_)                                      
                      • concrete examples of these concepts (_instances_)                                
                      • the relationships between concepts (_properties_)                                  
                                               
-Explaining the definition, _conceptualization_ refers to an abstract model of some phenomenon in the world by identifying the relevant concepts of that phenomenon. _Explicit_ means that the types of concepts used and the constraints on their use are explicitly defined. _Formal_ refers to the fact that an ontology is based on the Description Logic, i.e. a series of facts and axioms about the world. This enables computer to reason (and deduce) over information. _Shared_ reflects the notion that an ontology captures consensual knowledge, that is, it is not private to some individual, but accepted by a group [12].                                      
+Explaining the definition, _conceptualization_ refers to an abstract model of some phenomenon in the world by identifying the relevant concepts of that phenomenon. _Explicit_ means that the types of concepts used and the constraints on their use are explicitly defined. _Formal_ refers to the fact that an ontology is based on the Description Logic, i.e. a series of facts and axioms about the world. This enables computer to reason (and deduce) over information. _Shared_ reflects the notion that an ontology captures consensual knowledge, that is, it is not private to some individual, but accepted by a group [11].                                      
                                                    
  ↓      
 These types of ontologies are classified as **_formal_ ontologies**, which are the ones which enable Semantic Web services to reason over data: they specify the logic characteristics and constraints of properties, the equivalence of terms, the cardinalities of associations, and on these features inference techniques can be applied.
@@ -192,7 +192,7 @@ These types of ontologies are classified as **_formal_ ontologies**, which are t
 
 * ### Standard for representing a vocabulary: SKOS
                               
-The most common format for representing semi-formal **Knowledge Organization Systems (_KOS_)** (controlled vocabularies, thesauri, taxonomies, etc) is **Simple Knowledge Organization System (SKOS)** data model [13][14]. This is defined as a data-sharing standard (in context of Semantic Web and Linked Data) recommended by the W3C community for representing existing systems used to organize information.         
+The most common format for representing semi-formal **Knowledge Organization Systems (_KOS_)** (controlled vocabularies, thesauri, taxonomies, etc) is **Simple Knowledge Organization System (SKOS)** data model [12][13]. This is defined as a data-sharing standard (in context of Semantic Web and Linked Data) recommended by the W3C community for representing existing systems used to organize information.         
                                 
 Based on the assumption that the Knowledge Organization Systems share a similar structure and content, SKOS allows them to be transformed from isolated entities of organized information into a global machine-readable network of highly integrated conceptual schemes, which are thus publishable in the Web, shareable, readable, wider re-usable and therefore automatically (and much more meaningfully) discoverable by software applications.                 
                                   
@@ -205,7 +205,7 @@ SKOS per se is not a formal language, although it may be used with one of them: 
 Ontologies require a specific language for their representation. Two standards exist:  
                                             
 * **RDF-S (RDF Schema)**:
-RDF-S is an extension of the RDF vocabulary with basic ontology elements: it is a language for describing basic types and relationships for Semantic Web vocabularies [2][15].                                   
+RDF-S is an extension of the RDF vocabulary with basic ontology elements: it is a language for describing basic types and relationships for Semantic Web vocabularies [2][14].                                   
 The RDF Schema uses some primitives for specifying hierarchical relationship:                                 
     • a **class** is the means to specify what the concept in your domain is, e.g. an animal, a person, etc. It can be seen as a conceptual category. As an example, in FOAF, an ontology for describing people and people-related information, foaf:Person and foaf:Organization are two classes.                             
     • a **subClass** allows a refinement of the class in a hierarchical way, and each subClass inherits all the characteristics from its super Class. In FOAF ontology, both foaf:Person and foaf:Organization are sub-classes of foaf:Agent.                                   
@@ -221,7 +221,7 @@ It is the specific language for modelling ontologies and their formal semantics 
 <br /> 
 
   ![LOV](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/LOV.jpg)      
-   Source image: [16]
+   Source image: [15]
 
 Some of the main Linked Open Vocabularies (LOV) (https://lov.linkeddata.es/dataset/lov/) used to describe data in RDF are:               
                                
@@ -249,7 +249,7 @@ a conceptual model which provides a formal structure for describing the implicit
 Learning what it means to define the nature of an object, i.e. categorizing it as being of a specific class of an ontology, was a pivotal step for understanding the modelling in JSON-LD syntax which will be discussed here.
 
 As we mentioned above, **JSON-LD** (which stands for _JavaScript Object Notation for Linked Data_) is one of the possible format to encode Linked Data and it is particularly intended to be used in Web-based programming environments.
-We will go through Phaidra's RDF data model in order to explain JSON-LD syntax, but first some preliminary notions (which summarise what can be found here: [17][18][19][20]) are needed.            
+We will go through Phaidra's RDF data model in order to explain JSON-LD syntax, but first some preliminary notions (which summarise what can be found here: [16][17][18][19]) are needed.            
                              
 * The JSON-LD document should be read as a **hierarchical structure**. The root node, i.e. the subject of all the RDF statements, is our digital object: this is what we are describing. Predicates follow, with their correspondent objects: in JSON-LD the object of each statement is what is included between two **curly brackets**, after the predicate.      
 Also, JSON-LD is an extension of JSON, which is a property-value format: it is structured as a set of key-value pairs, as for example:     
@@ -358,35 +358,33 @@ Now, in JSON-LD syntax:
                           
 5. World Wide Web Consortium, 2014. RDF 1.1 Concepts and Abstract Syntax. W3C Recommendation. [online] Available at: <https://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/> [Accessed 14 December 2018].     
           
-6. IoT ONE, 2018. Resource Description Framework (RDF). [image online] Available at: <https://www.iotone.com/files/term/resource-description-framework--rdf-_1.jpg> [Accessed 14 December 2018]. License: https://creativecommons.org/licenses/by/4.0/.             
-              
-7. World Wide Web Consortium, 2014. RDF 1.1 Concepts and Abstract Syntax. W3C Recommendation. [online] Available at: <https://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/> [Accessed 14 December 2018].           
+6. IoT ONE, 2018. Resource Description Framework (RDF). [image online] Available at: <https://www.iotone.com/files/term/resource-description-framework--rdf-_1.jpg> [Accessed 14 December 2018]. License: https://creativecommons.org/licenses/by/4.0/.                       
                      
-8. Neumaier, S., Polleres, A., Steyskal, S. and Umbrich, J., 2017. Data Integration for Open Data on the Web. In: G. Ianni et al., Reasoning Web. Semantic Interoperability on the Web. Tutorial Lectures. Springer, pp.1-28.         
+7. Neumaier, S., Polleres, A., Steyskal, S. and Umbrich, J., 2017. Data Integration for Open Data on the Web. In: G. Ianni et al., Reasoning Web. Semantic Interoperability on the Web. Tutorial Lectures. Springer, pp.1-28.         
                 
-9. Hedden, H., 2015. Taxonomy Displays. Bridging UX & Taxonomy Design. [image online] Available at: <https://www.slideshare.net/HeatherHedden/taxonomy-displays-seattle-meetup> [Accessed 14 December 2018]. License: https://creativecommons.org/licenses/by/4.0/.                
+8. Hedden, H., 2015. Taxonomy Displays. Bridging UX & Taxonomy Design. [image online] Available at: <https://www.slideshare.net/HeatherHedden/taxonomy-displays-seattle-meetup> [Accessed 14 December 2018]. License: https://creativecommons.org/licenses/by/4.0/.                
                 
-10. The Government of Rome in the Republic, 2007. [image online] Available at: <https://pages.uoregon.edu/klio/maps/rr/const_system.jpg> [Accessed 14 December 2018]. License: https://creativecommons.org/licenses/by/4.0/.      
+9. The Government of Rome in the Republic, 2007. [image online] Available at: <https://pages.uoregon.edu/klio/maps/rr/const_system.jpg> [Accessed 14 December 2018]. License: https://creativecommons.org/licenses/by/4.0/.      
                                 
-11. Guarino, N., 1998. Formal Ontology and Information Systems. In Proceedings of FOIS'98, Trento, Italy, 6-8 Junes 1998, amended version. Amsterdam: IOS Press, pp.3-15.                    
+10. Guarino, N., 1998. Formal Ontology and Information Systems. In Proceedings of FOIS'98, Trento, Italy, 6-8 Junes 1998, amended version. Amsterdam: IOS Press, pp.3-15.                    
                               
-12. Studer, R., Benjamins, V. R. and Fensel., D., 1998. Knowledge Engineering: Principles and methods, Data & Knowledge Engineering, [online] Avilable at: <https://www.sciencedirect.com/science/article/pii/S0169023X97000566> [Accessed 14 December 2018].                 
+11. Studer, R., Benjamins, V. R. and Fensel., D., 1998. Knowledge Engineering: Principles and methods, Data & Knowledge Engineering, [online] Avilable at: <https://www.sciencedirect.com/science/article/pii/S0169023X97000566> [Accessed 14 December 2018].                 
                       
-13. World Wide Web Consortium, 2009. SKOS Simple Knowledge Organization System Primer. Working Group Note. [online] Available at: <https://www.w3.org/TR/skos-primer/> [Accessed 14 December 2018].              
+12. World Wide Web Consortium, 2009. SKOS Simple Knowledge Organization System Primer. Working Group Note. [online] Available at: <https://www.w3.org/TR/skos-primer/> [Accessed 14 December 2018].              
                               
-14. World Wide Web Consortium, 2009. SKOS Simple Knowledge Organization System Reference. W3C Recommendation. [online] Available at: <https://www.w3.org/TR/skos-reference/> [Accessed 14 December 2018].    
+13. World Wide Web Consortium, 2009. SKOS Simple Knowledge Organization System Reference. W3C Recommendation. [online] Available at: <https://www.w3.org/TR/skos-reference/> [Accessed 14 December 2018].    
             
-15. World Wide Web Consortium, 2014. RDF Schema 1.1. W3C Recommendation. [online] Available at: <https://www.w3.org/TR/2014/REC-rdf-schema-20140225/> [Accessed 14 December 2018].                   
+14. World Wide Web Consortium, 2014. RDF Schema 1.1. W3C Recommendation. [online] Available at: <https://www.w3.org/TR/2014/REC-rdf-schema-20140225/> [Accessed 14 December 2018].                   
                        
-16. Linked Open Vocabularies. [web page] Available at: <https://lov.linkeddata.es/dataset/lov>  [Accessed 14 December 2018]. License: https://creativecommons.org/licenses/by/4.0/.                        
+15. Linked Open Vocabularies. [web page] Available at: <https://lov.linkeddata.es/dataset/lov>  [Accessed 14 December 2018]. License: https://creativecommons.org/licenses/by/4.0/.                        
                                    
-17. World Wide Web Consortium, 2014. JSON-LD 1.0. A JSON-based Serialization for Linked Data. W3C Recommendation. [online] Available at: <http://www.w3.org/TR/2014/REC-json-ld-20140116/> [Accessed 14 December 2018].      
+16. World Wide Web Consortium, 2014. JSON-LD 1.0. A JSON-based Serialization for Linked Data. W3C Recommendation. [online] Available at: <http://www.w3.org/TR/2014/REC-json-ld-20140116/> [Accessed 14 December 2018].      
                  
-18. World Wide Web Consortium, 2018. JSON-LD 1.0. A JSON-based Serialization for Linked Data. Editor's Draft. [online] Available at: <https://w3c.github.io/json-ld-syntax/> [Accessed 14 December 2018].                       
+17. World Wide Web Consortium, 2018. JSON-LD 1.0. A JSON-based Serialization for Linked Data. Editor's Draft. [online] Available at: <https://w3c.github.io/json-ld-syntax/> [Accessed 14 December 2018].                       
                                          
-19. Sporny, M., 2012. What is JSON-LD?. [video online] Available at: <https://www.youtube.com/watch?v=vioCbTo3C-4>  [Accessed 14 December 2018].                                    
+18. Sporny, M., 2012. What is JSON-LD?. [video online] Available at: <https://www.youtube.com/watch?v=vioCbTo3C-4>  [Accessed 14 December 2018].                                    
                              
-20. Sporny, M., 2017. JSON-LD: Core Markup. [video online] Available at: <https://www.youtube.com/watch?v=UmvWk_TQ30A> [Accessed 14 December 2018].                     
+19. Sporny, M., 2017. JSON-LD: Core Markup. [video online] Available at: <https://www.youtube.com/watch?v=UmvWk_TQ30A> [Accessed 14 December 2018].                     
                         
               
                  

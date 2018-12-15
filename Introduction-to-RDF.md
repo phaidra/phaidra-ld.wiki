@@ -348,43 +348,43 @@ Now, in JSON-LD syntax:
 
 ## References       
                  
-1. Fidjeland, M. K., Reitan, B. K., Hansen, B. J., Halvorsen, J., Langsæter, T. and Hafnor, H., 2010. From a Web of Documents to a Web of Data. [image online] Available at: <https://www.researchgate.net/profile/Bjorn_Hansen6/publication/267989033/figure/fig4/AS:295466601336848@1447456135906/From-a-Web-of-Documents-to-a-Web-of-Data.png> [Accessed 14 December 2018]. License: https://creativecommons.org/licenses/by/4.0/.      
+1. Fidjeland, M. K., Reitan, B. K., Hansen, B. J., Halvorsen, J., Langsæter, T. and Hafnor, H., 2010. _From a Web of Documents to a Web of Data._ [image online] Available at: <https://www.researchgate.net/profile/Bjorn_Hansen6/publication/267989033/figure/fig4/AS:295466601336848@1447456135906/From-a-Web-of-Documents-to-a-Web-of-Data.png> [Accessed 14 December 2018]. License: https://creativecommons.org/licenses/by/4.0/.      
                            
-2. Powell, J., and Hopkins, M., 2015. A Librarian’s Guide to Graphs, Data and the Semantic Web. Chandos Publishing.     
+2. Powell, J., and Hopkins, M., 2015. _A Librarian’s Guide to Graphs, Data and the Semantic Web_. Chandos Publishing.     
                     
-3. Sikos, L. F., 2015. Mastering structured data on the Semantic Web. From HTML5 Microdata to Linked Open Data. APress.            
+3. Sikos, L. F., 2015. _Mastering structured data on the Semantic Web. From HTML5 Microdata to Linked Open Data_. APress.            
                
-4. Berners-Lee, T., 2009. Linked Data. [web page] Available at: <https://www.w3.org/DesignIssues/LinkedData.html> [Accessed 14 December 2018].                 
+4. Berners-Lee, T., 2009. _Linked Data_. [web page] Available at: <https://www.w3.org/DesignIssues/LinkedData.html> [Accessed 14 December 2018].                 
                           
-5. World Wide Web Consortium, 2014. RDF 1.1 Concepts and Abstract Syntax. W3C Recommendation. [online] Available at: <https://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/> [Accessed 14 December 2018].     
+5. World Wide Web Consortium, 2014. _RDF 1.1 Concepts and Abstract Syntax_. W3C Recommendation. [online] Available at: <https://www.w3.org/TR/2014/REC-rdf11-concepts-20140225/> [Accessed 14 December 2018].     
           
-6. IoT ONE, 2018. Resource Description Framework (RDF). [image online] Available at: <https://www.iotone.com/files/term/resource-description-framework--rdf-_1.jpg> [Accessed 14 December 2018]. License: https://creativecommons.org/licenses/by/4.0/.                       
+6. IoT ONE, 2018. _Resource Description Framework (RDF)_. [image online] Available at: <https://www.iotone.com/files/term/resource-description-framework--rdf-_1.jpg> [Accessed 14 December 2018]. License: https://creativecommons.org/licenses/by/4.0/.                       
                      
-7. Neumaier, S., Polleres, A., Steyskal, S. and Umbrich, J., 2017. Data Integration for Open Data on the Web. In: G. Ianni et al., Reasoning Web. Semantic Interoperability on the Web. Tutorial Lectures. Springer, pp.1-28.         
+7. Neumaier, S., Polleres, A., Steyskal, S. and Umbrich, J., 2017. Data Integration for Open Data on the Web. In: G. Ianni et al., _Reasoning Web. Semantic Interoperability on the Web_. Tutorial Lectures. Springer, pp.1-28.         
                 
-8. Hedden, H., 2015. Taxonomy Displays. Bridging UX & Taxonomy Design. [image online] Available at: <https://www.slideshare.net/HeatherHedden/taxonomy-displays-seattle-meetup> [Accessed 14 December 2018]. License: https://creativecommons.org/licenses/by/4.0/.                
+8. Hedden, H., 2015. Taxonomy Displays. _Bridging UX & Taxonomy Design_. [image online] Available at: <https://www.slideshare.net/HeatherHedden/taxonomy-displays-seattle-meetup> [Accessed 14 December 2018]. License: https://creativecommons.org/licenses/by/4.0/.                
                 
-9. The Government of Rome in the Republic, 2007. [image online] Available at: <https://pages.uoregon.edu/klio/maps/rr/const_system.jpg> [Accessed 14 December 2018]. License: https://creativecommons.org/licenses/by/4.0/.      
+9. _The Government of Rome in the Republic_, 2007. [image online] Available at: <https://pages.uoregon.edu/klio/maps/rr/const_system.jpg> [Accessed 14 December 2018]. License: https://creativecommons.org/licenses/by/4.0/.      
                                 
-10. Guarino, N., 1998. Formal Ontology and Information Systems. In Proceedings of FOIS'98, Trento, Italy, 6-8 Junes 1998, amended version. Amsterdam: IOS Press, pp.3-15.                    
+10. Guarino, N., 1998. Formal Ontology and Information Systems. In _Proceedings of FOIS'98, Trento, Italy, 6-8 Junes 1998_, amended version. Amsterdam: IOS Press, pp.3-15.                    
                               
-11. Studer, R., Benjamins, V. R. and Fensel., D., 1998. Knowledge Engineering: Principles and methods, Data & Knowledge Engineering, [online] Avilable at: <https://www.sciencedirect.com/science/article/pii/S0169023X97000566> [Accessed 14 December 2018].                 
+11. Studer, R., Benjamins, V. R. and Fensel., D., 1998. _Knowledge Engineering: Principles and methods, Data & Knowledge Engineering_. [online] Available at: <https://www.sciencedirect.com/science/article/pii/S0169023X97000566> [Accessed 14 December 2018].                 
                       
-12. World Wide Web Consortium, 2009. SKOS Simple Knowledge Organization System Primer. Working Group Note. [online] Available at: <https://www.w3.org/TR/skos-primer/> [Accessed 14 December 2018].              
+12. World Wide Web Consortium, 2009. _SKOS Simple Knowledge Organization System Primer_. Working Group Note. [online] Available at: <https://www.w3.org/TR/skos-primer/> [Accessed 14 December 2018].              
                               
-13. World Wide Web Consortium, 2009. SKOS Simple Knowledge Organization System Reference. W3C Recommendation. [online] Available at: <https://www.w3.org/TR/skos-reference/> [Accessed 14 December 2018].    
+13. World Wide Web Consortium, 2009. _SKOS Simple Knowledge Organization System Reference_. W3C Recommendation. [online] Available at: <https://www.w3.org/TR/skos-reference/> [Accessed 14 December 2018].    
             
-14. World Wide Web Consortium, 2014. RDF Schema 1.1. W3C Recommendation. [online] Available at: <https://www.w3.org/TR/2014/REC-rdf-schema-20140225/> [Accessed 14 December 2018].                   
+14. World Wide Web Consortium, 2014. _RDF Schema 1.1_. W3C Recommendation. [online] Available at: <https://www.w3.org/TR/2014/REC-rdf-schema-20140225/> [Accessed 14 December 2018].                   
                        
-15. Linked Open Vocabularies. [web page] Available at: <https://lov.linkeddata.es/dataset/lov>  [Accessed 14 December 2018]. License: https://creativecommons.org/licenses/by/4.0/.                        
+15. _Linked Open Vocabularies_. [web page] Available at: <https://lov.linkeddata.es/dataset/lov>  [Accessed 14 December 2018]. License: https://creativecommons.org/licenses/by/4.0/.                        
                                    
-16. World Wide Web Consortium, 2014. JSON-LD 1.0. A JSON-based Serialization for Linked Data. W3C Recommendation. [online] Available at: <http://www.w3.org/TR/2014/REC-json-ld-20140116/> [Accessed 14 December 2018].      
+16. World Wide Web Consortium, 2014. _JSON-LD 1.0. A JSON-based Serialization for Linked Data_. W3C Recommendation. [online] Available at: <http://www.w3.org/TR/2014/REC-json-ld-20140116/> [Accessed 14 December 2018].      
                  
-17. World Wide Web Consortium, 2018. JSON-LD 1.0. A JSON-based Serialization for Linked Data. Editor's Draft. [online] Available at: <https://w3c.github.io/json-ld-syntax/> [Accessed 14 December 2018].                       
+17. World Wide Web Consortium, 2018. _JSON-LD 1.0. A JSON-based Serialization for Linked Data_. Editor's Draft. [online] Available at: <https://w3c.github.io/json-ld-syntax/> [Accessed 14 December 2018].                       
                                          
-18. Sporny, M., 2012. What is JSON-LD?. [video online] Available at: <https://www.youtube.com/watch?v=vioCbTo3C-4>  [Accessed 14 December 2018].                                    
+18. Sporny, M., 2012. _What is JSON-LD?_. [video online] Available at: <https://www.youtube.com/watch?v=vioCbTo3C-4>  [Accessed 14 December 2018].                                    
                              
-19. Sporny, M., 2017. JSON-LD: Core Markup. [video online] Available at: <https://www.youtube.com/watch?v=UmvWk_TQ30A> [Accessed 14 December 2018].                     
+19. Sporny, M., 2017. _JSON-LD: Core Markup_. [video online] Available at: <https://www.youtube.com/watch?v=UmvWk_TQ30A> [Accessed 14 December 2018].                     
                         
               
                  

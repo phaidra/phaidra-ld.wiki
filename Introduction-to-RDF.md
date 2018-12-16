@@ -380,7 +380,7 @@ Now, in JSON-LD syntax:
                                    
 16. World Wide Web Consortium, 2014. _JSON-LD 1.0. A JSON-based Serialization for Linked Data_. W3C Recommendation. [online] Available at: <http://www.w3.org/TR/2014/REC-json-ld-20140116/> [Accessed 14 December 2018].      
                  
-17. World Wide Web Consortium, 2018. _JSON-LD 1.0. A JSON-based Serialization for Linked Data_. Editor's Draft. [online] Available at: <https://w3c.github.io/json-ld-syntax/> [Accessed 14 December 2018].                       
+17. World Wide Web Consortium, 2018. _JSON-LD 1.1. A JSON-based Serialization for Linked Data_. Editor's Draft. [online] Available at: <https://w3c.github.io/json-ld-syntax/> [Accessed 14 December 2018].                       
                                          
 18. Sporny, M., 2012. _What is JSON-LD?_. [video online] Available at: <https://www.youtube.com/watch?v=vioCbTo3C-4>  [Accessed 14 December 2018].                                    
                              

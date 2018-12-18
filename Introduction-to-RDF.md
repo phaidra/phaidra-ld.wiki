@@ -332,19 +332,19 @@ Being a title a complex object, the modelling will be that of a _node object_. F
 <br />                                          
                                        
 Now, in JSON-LD syntax:   
-<br />
+<br /><br />
                               
   ![nodeobject_1](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/node%20object_1.jpg)
 
-<br />
+<br /><br />
 
   ![nodeobject_2](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/node%20object_2.jpg)
 
-<br />
+<br /><br />
 
   ![nodeobject_3](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/node%20object_3.jpg)
 
-<br />
+<br /><br />
 
   ![nodeobject_4](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/node%20object_4.jpg)
 

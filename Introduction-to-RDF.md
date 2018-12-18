@@ -258,7 +258,7 @@ We will go through Phaidra's RDF data model in order to explain JSON-LD syntax, 
     
   ![JSON-LD_structure](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/JSON-LD_structure.jpg)  
                          
-<br />
+<br /><br />
                            
 * As we have seen, vocabularies/ontologies should be referenced in order to explain the meaning of data. When modelling our metadata elements in RDF data model, the **predicate** portion of a triple should thus come from a vocabulary/ontology, which lets computers "understand" the meaning of any of these terms. The namespace is the mechanism through which it is stated which vocabularies or ontologies define the properties (or classes, see following point) of the described resources: e.g. _dce:title_ refers to the property _title_ of the Dublin Core Metadata Elements Set vocabulary, whereas _bf:shelfMark_ refers to the property _shelfMark_ of the BIBFRAME vocabulary.                  
 

@@ -252,7 +252,7 @@ As we mentioned above, **JSON-LD** (which stands for _JavaScript Object Notation
 We will go through Phaidra's RDF data model in order to explain JSON-LD syntax, but first some preliminary notions (which summarise what can be found here: [16][17][18][19]) are needed.            
                              
 * The JSON-LD document should be read as a **hierarchical structure**. The root node, i.e. the subject of all the RDF statements, is our digital object: this is what we are describing. Predicates follow, with their correspondent objects.          
-[Technically, RDF objects are simply called nodes in JSON-LD grammar, since the term _object_ is used for referring to a JSON-specific data type]      
+[Technically, RDF objects are simply called _nodes_ in JSON-LD grammar, since the term _object_ is used for referring to a JSON-specific data type]      
                          
 <br /> 
     

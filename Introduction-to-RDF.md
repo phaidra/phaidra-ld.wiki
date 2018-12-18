@@ -251,10 +251,8 @@ Learning what it means to define the nature of an object, i.e. categorizing it a
 As we mentioned above, **JSON-LD** (which stands for _JavaScript Object Notation for Linked Data_) is one of the possible format to encode Linked Data and it is particularly intended to be used in Web-based programming environments.
 We will go through Phaidra's RDF data model in order to explain JSON-LD syntax, but first some preliminary notions (which summarise what can be found here: [16][17][18][19]) are needed.            
                              
-* The JSON-LD document should be read as a **hierarchical structure**. The root node, i.e. the subject of all the RDF statements, is our digital object: this is what we are describing. Predicates follow, with their correspondent objects: in JSON-LD the object of each statement is what is included between two **curly brackets**, after the predicate.      
-Also, JSON-LD is an extension of JSON, which is a property-value format: it is structured as a set of key-value pairs, as for example:     
-   ```"type" : "Person"```               
-   ```"name" : "John"``` 
+* The JSON-LD document should be read as a **hierarchical structure**. The root node, i.e. the subject of all the RDF statements, is our digital object: this is what we are describing. Predicates follow, with their correspondent objects.          
+[Technically, RDF objects are simply called nodes in JSON-LD grammar, since the term _object_ is used for referring to a JSON-specific data type]      
                          
 <br /> 
     
@@ -270,7 +268,8 @@ Also, JSON-LD is an extension of JSON, which is a property-value format: it is s
                                     
 <br />
                                     
-* But predicates are not the only position where we can point to ontologies/vocabularies. In order to make our data really machine-readable and machine-processable we should refer to a specific class of an ontology to specify what the thing we are describing is. In the subject or object positions this can be done associating a type keyword (in JSON-LD syntax ```@type```), which tells the application that you are talking about an instance of a specific class explicitly defined in an external ontology. In the figure below, we are typing our object as an instance of the class _Concept_ in SKOS vocabulary.
+* But predicates are not the only position where we can point to ontologies/vocabularies. In Linked Data it is important to clarify what the things we are modelling in RDF are. So, whereas the semantics of our resources could actually be inferred by the predicates associated with our nodes, making explicit, whenever possible, that we are referring to a specific class of an ontology would rather help data to be really machine-readable and machine-processable. According to JSON syntax, in the subject or object positions this can be done associating a ```@type``` keyword, which tells the application that you are talking about an instance of a specific class explicitly defined in an external ontology [17].      
+Exemplifying, in the figure below we are typing our object as an instance of the class _Concept_ in SKOS vocabulary.
  
 <br />
 
@@ -278,6 +277,11 @@ Also, JSON-LD is an extension of JSON, which is a property-value format: it is s
 
 <br /> 
                                                                   
+* In order to be linked and externally referenced, each node in a graph should have an identifier (an IRI), and in JSON-LD context this is accomplished by using the ```@d``` keyword. However, there are cases where we could not be able to uniquely identify a node: in linked data graphs these locally-created pieces of information without an identifier are called _blank nodes_. Whereas in RDF data model blank nodes should have their own _blank nodes identifiers_, JSON-LD syntax allows the use of blank nodes by simply omitting the ```@d``` keyword.    
+In all our examples taken from JSON-LD serialization of Phaidra data model all the nodes miss an ```@d```: they can thus be identified as _blank nodes_.
+
+<br />   
+
 Now, assume we have digitised an old book about botany published in the 18th century and we are going to describe this digital object in our repository. The object of our RDF statements can be:                      
                                    
  1. a **string** (called _term_ in JSON-LD grammar):                  
@@ -300,9 +304,12 @@ We want to define which license is applied to our digital object: in doing so, a
                                   
  3. a **value with its language** (called _value object_ in JSON-LD grammar):          
                              
-The keyword ```@language``` allows what JSON-LD names _string internationalization_, i.e. to annotate a string with its language. This is particularly useful when you need to express the value of a property in multiple languages.                
-                                 
-For example, we want to specify an additional rights statement referred to the digital object: we will write this string in German but we also want to duplicate this statement to give its translation into English.      
+The keyword ```@language``` allows what JSON-LD names _string internationalization_, i.e. to annotate a string with its language. This is particularly useful when you need to express the value of a property in multiple languages.    
+You have probably already noticed that this is a case where we find the term _object_ as intended in JSON-LD syntax. A _JSON object_ is a structure 'represented as a pair of curly brackets surrounding zero or more members composed of name-value pairs' [16], where the name (or key) has always to be unique. Two key-value pairs would be for example:
+  ```"type" : "Person"```
+  ```"name" : "John"```
+                 
+Going back to our real-world example, we want to specify an additional rights statement referred to the digital object: we will write this string in German but we also want to duplicate this statement to give its translation into English. As you can see from the picture, we will have two _value objects_, each of which is contained in a pair of **curly** brackets. Both the value objects are then sorrounded by a pair of **square** brackets: these brackets need to be used in any case where there is an array of variables, in this example two objects. The **square** brackets represent a specific structure in JSON called _array_.     
 <br />
 
   ![value+language_rights](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/value%2Blanguage_rights.jpg) 
@@ -314,11 +321,10 @@ For example, we want to specify an additional rights statement referred to the d
 It may happen that the object of your statement needs more than a single predicate to be described. This is the case of complex objects that have multiple properties, e.g. a title, which could have sub-fields as a translated title and a subtitle, or a name, with its associated firstname, lastname, VIAF id, role of the contribution to the resource, etc.                            
                                  
 The _embedding_ is a JSON-LD feature that allows to use an object as value of another object, i.e. to create an object with is own predicates and link it to the subject of your statement. It can be seen as a **nesting**, since it creates a parent-child relationship between the two nodes.                                
-                              
-In creating your object within another object you are modelling an object in its own right. Hence (as mentioned many times so far) you have to make clear the computer what the thing in your domain is: you will type it (```@type```) as an instance of a class of the vocabulary/ontology that appropriately describes it.                           
+In creating your object within another object you are modelling an object in its own right. As mentioned many times so far, it would thus be useful to make clear the computer what the thing in your domain is.                  
                                               
-We will go through a visual example in order to understand how this nesting works.
-First, this would be the hierarchy if represented in a graph:                        
+We will go through a visual example in order to understand how this nesting works. We are cataloguing our book and we want to add the main entry for it, i.e. the title "Plantarum Icones Hactenus Ineditæ / Fasciculus III" and its subtitle "Plerumque Ad Plantas In Herbario Linnæano Conservatas Delineatæ", which we want to register distinctly from the title but still as associated with it.
+Being a title a complex object, the modelling will be that of a _node object_. First, this would be the hierarchy if represented in a graph:                      
 <br />
 
   ![nodeobject_hierarchy](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/node%20object_hierarchy.jpg)  

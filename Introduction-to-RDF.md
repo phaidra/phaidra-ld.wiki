@@ -277,10 +277,10 @@ Exemplifying, in the figure below we are typing our object as an instance of the
 
 <br /> 
                                                                   
-* In order to be linked and externally referenced, each node in a graph should have an identifier (an IRI), and in JSON-LD context this is accomplished by using the ```@d``` keyword. However, there are cases where we could not be able to uniquely identify a node: in linked data graphs these locally-created pieces of information without an identifier are called _blank nodes_. Whereas in RDF data model blank nodes should have their own _blank nodes identifiers_, JSON-LD syntax allows the use of blank nodes by simply omitting the ```@d``` keyword.    
-In all our examples taken from JSON-LD serialization of Phaidra data model all the nodes miss an ```@d```: they can thus be identified as _blank nodes_.
+* In order to be linked and externally referenced, each node in a graph should have an identifier (an IRI), and in JSON-LD context this is accomplished by using the ```@id``` keyword. However, there are cases where we could not be able to uniquely identify a node: in linked data graphs these locally-created pieces of information without an identifier are called _blank nodes_. Whereas in RDF data model blank nodes should have their own _blank nodes identifiers_, JSON-LD syntax allows the use of blank nodes by simply omitting the ```@id``` keyword.    
+In all our examples taken from JSON-LD serialization of Phaidra data model all the nodes miss an ```@id```: they can thus be identified as _blank nodes_.
 
-<br />   
+<br /><br />   
 
 Now, assume we have digitised an old book about botany published in the 18th century and we are going to describe this digital object in our repository. The object of our RDF statements can be:                      
                                    

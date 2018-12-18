@@ -291,7 +291,7 @@ We want to say that this book is written in latin. After selected the property _
 
   ![string_language](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/string_language.jpg)                   
 
-<br />
+<br /><br />
                                          
  2. an **URI** (also called _term_ in JSON-LD grammar):                   
                               
@@ -300,7 +300,7 @@ We want to define which license is applied to our digital object: in doing so, a
 
   ![URI_license](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/URI_license.jpg)                                        
   
-<br />
+<br /><br />
                                   
  3. a **value with its language** (called _value object_ in JSON-LD grammar):          
                              
@@ -314,7 +314,7 @@ Going back to our real-world example, we want to specify an additional rights st
 
   ![value+language_rights](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/value%2Blanguage_rights.jpg) 
 
-<br />              
+<br /><br />              
                                         
  4. an **object** with its own properties (called _node object_ in JSON-LD grammar):           
                             
@@ -329,7 +329,7 @@ Being a title a complex object, the modelling will be that of a _node object_. F
 
   ![nodeobject_hierarchy](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/node%20object_hierarchy.jpg)  
 
-<br />                                          
+<br /><br />                                          
                                        
 Now, in JSON-LD syntax:   
 <br />

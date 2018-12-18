@@ -306,7 +306,7 @@ We want to define which license is applied to our digital object: in doing so, a
                              
 The keyword ```@language``` allows what JSON-LD names _string internationalization_, i.e. to annotate a string with its language. This is particularly useful when you need to express the value of a property in multiple languages.    
 You have probably already noticed that this is a case where we find the term _object_ as intended in JSON-LD syntax. A _JSON object_ is a structure 'represented as a pair of curly brackets surrounding zero or more members composed of name-value pairs' [16], where the name (or key) has always to be unique. Two key-value pairs would be for example:
-  ```"type" : "Person"```
+  ```"type" : "Person"```        
   ```"name" : "John"```
                  
 Going back to our real-world example, we want to specify an additional rights statement referred to the digital object: we will write this string in German but we also want to duplicate this statement to give its translation into English. As you can see from the picture, we will have two _value objects_, each of which is contained in a pair of **curly** brackets. Both the value objects are then sorrounded by a pair of **square** brackets: these brackets need to be used in any case where there is an array of variables, in this example two objects. The **square** brackets represent a specific structure in JSON called _array_.     
@@ -323,7 +323,7 @@ It may happen that the object of your statement needs more than a single predica
 The _embedding_ is a JSON-LD feature that allows to use an object as value of another object, i.e. to create an object with is own predicates and link it to the subject of your statement. It can be seen as a **nesting**, since it creates a parent-child relationship between the two nodes.                                
 In creating your object within another object you are modelling an object in its own right. As mentioned many times so far, it would thus be useful to make clear the computer what the thing in your domain is.                  
                                               
-We will go through a visual example in order to understand how this nesting works. We are cataloguing our book and we want to add the main entry for it, i.e. the title "Plantarum Icones Hactenus Ineditæ / Fasciculus III" and its subtitle "Plerumque Ad Plantas In Herbario Linnæano Conservatas Delineatæ", which we want to register distinctly from the title but still as associated with it.
+We will go through a visual example in order to understand how this nesting works. We are cataloguing our book and we want to add the main entry for it, i.e. the title "Plantarum Icones Hactenus Ineditæ / Fasciculus III" and its subtitle "Plerumque Ad Plantas In Herbario Linnæano Conservatas Delineatæ", which we want to register distinctly from the title but still as associated with it.       
 Being a title a complex object, the modelling will be that of a _node object_. First, this would be the hierarchy if represented in a graph:                      
 <br />
 
@@ -336,19 +336,19 @@ Now, in JSON-LD syntax:
                               
   ![nodeobject_1](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/node%20object_1.jpg)
 
-<br />
+<br /><br />
 
   ![nodeobject_2](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/node%20object_2.jpg)
 
-<br />
+<br /><br />
 
   ![nodeobject_3](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/node%20object_3.jpg)
 
-<br />
+<br /><br />
 
   ![nodeobject_4](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/node%20object_4.jpg)
 
-<br />
+<br /><br />
 
                               
 

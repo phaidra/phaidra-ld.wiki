@@ -791,10 +791,6 @@ Content matter.
 
 #### Form definition examples
 
-TODO
-
-:exclamation: using rdfs:comment to mark to what 'input field' this subject should go to or to be able to index it separately. Not sure it is right, but I need something like that and using custom predicates (like some others do) seems wrong to me.
-
 ```json
 "dcterms:subject": [
   {
@@ -804,10 +800,7 @@ TODO
        "@value": "romans",
        "@language": "eng"
      }
-   ],
-   "rdfs:comment": [
-      "ethnographic"
-    ]
+   ]
   }
 ]
 ```

@@ -779,32 +779,6 @@ TODO
 ]
 ```
 
-### Subject
-
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-
-#### Description
-
-Content matter.
-
-#### Form definition examples
-
-```json
-"dcterms:subject": [
-  {
-   "@type":"skos:Concept",
-   "skos:prefLabel": [
-     {
-       "@value": "romans",
-       "@language": "eng"
-     }
-   ]
-  }
-]
-```
-
 ### Keywords
 
 | Digital | Analog | Subject |

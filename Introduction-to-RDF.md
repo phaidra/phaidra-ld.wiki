@@ -305,7 +305,7 @@ We want to define which license is applied to our digital object: in doing so, a
  3. a **value with its language** (called _value object_ in JSON-LD grammar):          
                              
 The keyword ```@language``` allows what JSON-LD names _string internationalization_, i.e. to annotate a string with its language. This is particularly useful when you need to express the value of a property in multiple languages.    
-You have probably already noticed that this is a case where we find the term _object_ as intended in JSON-LD syntax. A _JSON object_ is a structure 'represented as a pair of curly brackets surrounding zero or more members composed of name-value pairs' [16], where the name (or key) has always to be unique. Two key-value pairs would be for example:
+You have probably already noticed that this is a case where we find the term _object_ as intended in JSON-LD syntax. A _JSON object_ is a structure 'represented as a pair of curly brackets surrounding zero or more members composed of name-value pairs' [16], where the name (or key) has always to be unique. Two key-value pairs would be for example:        
   ```"type" : "Person"```        
   ```"name" : "John"```
                  
@@ -321,7 +321,7 @@ Going back to our real-world example, we want to specify an additional rights st
 It may happen that the object of your statement needs more than a single predicate to be described. This is the case of complex objects that have multiple properties, e.g. a title, which could have sub-fields as a translated title and a subtitle, or a name, with its associated firstname, lastname, VIAF id, role of the contribution to the resource, etc.                            
                                  
 The _embedding_ is a JSON-LD feature that allows to use an object as value of another object, i.e. to create an object with is own predicates and link it to the subject of your statement. It can be seen as a **nesting**, since it creates a parent-child relationship between the two nodes.                                
-In creating your object within another object you are modelling an object in its own right. As mentioned many times so far, it would thus be useful to make clear the computer what the thing in your domain is.                  
+In creating your object within another object you are modelling an object in its own right. As mentioned many times so far, it would be thus useful to make clear the computer what the thing in your domain is.                  
                                               
 We will go through a visual example in order to understand how this nesting works. We are cataloguing our book and we want to add the main entry for it, i.e. the title "Plantarum Icones Hactenus Ineditæ / Fasciculus III" and its subtitle "Plerumque Ad Plantas In Herbario Linnæano Conservatas Delineatæ", which we want to register distinctly from the title but still as associated with it.       
 Being a title a complex object, the modelling will be that of a _node object_. First, this would be the hierarchy if represented in a graph:                      

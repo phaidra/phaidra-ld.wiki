@@ -1494,13 +1494,15 @@ A statement of any changes in ownership and custody of the resource since its cr
 }
 ```
 
+:exclamation: TODO: this is a text, so it should probably not be a 'skos:prefLabel'
+
 #### JSON-LD example
 
 ```json
 "dctems:provenance": [
   {
     "@type": "dcterms:ProvenanceStatement",
-    "rdfs:label": {
+    "skos:prefLabel": {
       "@value": "bla bla bla",
       "@language": "deu"
     }

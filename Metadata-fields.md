@@ -391,6 +391,7 @@ Contributors. The list of possible roles comes from [MARC Code List for Relators
 'degreegrantor': 'Degree grantor',
 'uploader': 'Uploader'
 ```
+The array of objects the role predicate is pointing at (eg authors) is [ordered in @context](https://www.w3.org/2018/jsonld-cg-reports/json-ld/#sets-and-lists).
 
 #### Form definition examples
 

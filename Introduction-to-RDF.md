@@ -1,4 +1,4 @@
-[1. Contextual framework: what we mean by _Web of Data_?](#contextual-framework-what-we-mean-by-web-of-data)           
+[1. Contextual framework: what do we mean by _Web of Data_?](#contextual-framework-what-do-we-mean-by-web-of-data)           
   * [Core of the _Web of Data_](#core-of-the-web-of-data)       
   * [How to create a _Web of Data_: the _Linked Data_ principles](#how-to-create-a-web-of-data-the-linked-data-principles)        
 
@@ -20,7 +20,7 @@
 [5. References](#references) 
 
 
-## Contextual framework: what we mean by _Web of Data_?        
+## Contextual framework: what do we mean by _Web of Data_?        
       
 ### Core of the _Web of Data_:  
    

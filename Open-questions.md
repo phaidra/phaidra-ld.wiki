@@ -22,3 +22,7 @@ event {
   place
 }
 ```
+
+## digitized object
+
+should we somehow express the fact that the object from which the digital object was derived from was actually digitized?

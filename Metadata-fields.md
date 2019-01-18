@@ -113,7 +113,6 @@ Digital object metadata can contain all metadata fields where 'digital' has a  :
   }
 ],
 "prov:wasDerivedFrom": {
-  "@type":"phaidra:DigitizedObject",
   ... see Analog object metadata ...
 }
 ```
@@ -122,11 +121,8 @@ Digital object metadata can contain all metadata fields where 'digital' has a  :
 
 Analog object metadata can contain all metadata fields where 'analog' has a  :heavy_check_mark:
 
-Analog object metadata metadata are distinguished from a usual subject by using the type phaidra:DigitizedObject.
-
 ```json
-"dcterms:subject": {
-  "@type":"phaidra:DigitizedObject",
+"prov:wasDerivedFrom": {
   "dce:title": [
     {
       "@type": "bf:Title",

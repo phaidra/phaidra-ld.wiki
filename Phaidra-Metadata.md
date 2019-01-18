@@ -52,7 +52,7 @@ Example:
 * material
 * ...etc
 
-**Subject Metadata** - information related to the subject of the digital object (eg the artwork it represents)
+**Subject Metadata** - information related to the subject of the digital object (eg the artwork it represents) but using dcterms:subject pointing to an existing (local or external) concept should be preferred (especially for cases where this concept should be re-used).
 
 Example:
 * title

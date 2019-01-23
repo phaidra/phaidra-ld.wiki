@@ -700,6 +700,7 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 | Label | Class | Comment |
 | ----------------------- | ------------------------ | ----------------- |
 | <default> | bf:Note | General description |
+| Abstract | bf:Summary | |
 | Remark | phaidra:Remark | Additional information |
 | Condition | phaidra:ConditionNote | Condition of the analogue object |
 | Reproduction note | phaidra:ReproductionNote | States if the analogue object is a copy or an original |

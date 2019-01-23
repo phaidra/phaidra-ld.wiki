@@ -610,7 +610,7 @@ TODO
 #### JSON-LD example
 
 ```json
-"rdau:adaptationOf.en": [
+"rdau:P60227": [
  {
   "@type": "schema:CreativeWork",
   "dce:title": [

@@ -576,21 +576,26 @@ TODO
 
 :question: Should we not use dce:title->bf:Title for the title of the journal?
 
+rdau:P60101 - pat of a book 
+rdau:P60193 - article in journal 
+
 #### JSON-LD example
 
 ```json
-"rdau:containedIn.en": [
+"rdau:P60193": [
   {
    "@type": "schema:CreativeWork",
    "rdfs:label": "Journal of Clinical Investigation",
    "bibo:volume": "1",
    "bibo:issue": "10",
    "identifiers:issn": "0021-9738",
-   "dcterms:issued": "2017-05-10"
+   "dcterms:issued": "2017-05-10",
+   "schema:pageStart": "4387",
+   "schema:pageEnd": "4394",
+   "skos:exactMatch": "http://ld.zdb-services.de/resource/2018375-6"
   }
 ],
-"schema:pageStart": "4387",
-"schema:pageEnd": "4394"
+
 ```
 
 ### Adaptation of

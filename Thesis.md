@@ -11,7 +11,7 @@
 | title_ger | dce:title | `"@type": "bf:ParallelTitle"` |
 | title_deckblatt | dce:title | use as mainMember title if available |
 | creator | role:aut (Author/AutorIn) | firstname/lastname ? |
-| studienid | frapo:isOutputOf | |
+| studienid | frapo:isOutputOf | skos:notation: spl-26-593-412 |
 | keywords | dce:subject | in language of `lang` |
 | keywords_eng | dce:subject |
 | abstract | bf:note | in language of `lang` `"@type": "bf:Summary"` |

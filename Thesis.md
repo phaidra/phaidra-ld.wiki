@@ -20,9 +20,8 @@
 | betreuer | role:adviser (Adviser/BetreuerIn) | |
 | mitbetreuer | new role Co-Adviser/MitbetreuerIn | |
 | begut_1 | new role Assessor | we have reviewer already, currently translated as 'KritikerIn', also it's called Assessor in othes |
-| begut_2 | new role 2. Assessor :question: | we have reviewer already, currently translated as 'KritikerIn', also it's called Assessor in othes |
+| begut_2 | new role Assessor | we have reviewer already, currently translated as 'KritikerIn', also it's called Assessor in othes |
 | date_issue | dc:issued | "date of publication" from the cover |
-| date_beurteilung | :question:  | is added later. Is not shown in othes, so we probably don't need it here. | 
 | pages | schema:numberOfPages | |
 | lang | dcterms:language | |
 | thesis_type | edm:hasType | [Thesis type vocabulary](#thesis-type-vocabulary) |
@@ -35,8 +34,8 @@
 * Members not in search results, only containers - but ev list them in containers's search result box
 
 Hopla2 meeting 26.11.2018
-* assessor - in othes it's explicitly "Assessor" and "2. Assessor". But it seems we don't need a new role ("co-assessor"), just the order.
-* adviser - there can be more advisers and more co-advisers. In principle, a specific co-adviser is related to a specific adviser, but we don't have to reflect that
+* assessor - in othes it's explicitly "Assessor" and "2. Assessor". But it seems we don't need a new role ("co-assessor"). Confirmed on 28.1.2019 - both assessors have the same role.
+* adviser - there can be more advisers and more co-advisers. In principle, a specific co-adviser is related to a specific adviser, but we don't have to reflect that. Confirmed on 28.1.2019.
 
 ## Thesis type vocabulary
 

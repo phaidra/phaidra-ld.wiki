@@ -111,10 +111,7 @@ Digital object metadata can contain all metadata fields where 'digital' has a  :
     "@type":"phaidra:Subject",
     ... see Subject metadata ...
   }
-],
-"prov:wasDerivedFrom": {
-  ... see Analog object metadata ...
-}
+]
 ```
 
 ## Subject metadata

@@ -1,6 +1,7 @@
 :exclamation: :exclamation: :exclamation: This specification is a draft :exclamation: :exclamation: :exclamation: 
 
 * [An example](#an-example)
+* [Container object](#container-object)
 
 # An example
 

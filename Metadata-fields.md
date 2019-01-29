@@ -642,9 +642,6 @@ Study plan that is associated with the resource.
   }
 ]
 ```
-
-## Physical object
-
 ### Accession number
 
 #### Description

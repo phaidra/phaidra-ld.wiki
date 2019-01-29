@@ -827,8 +827,6 @@ The weight of the product or person.
 }
 ```
 
-## Provenance
-
 #### Description
 
 A statement of any changes in ownership and custody of the resource since its creation that are significant for its authenticity, integrity, and interpretation. The statement may include a description of any changes successive custodians made to the resource.
@@ -846,8 +844,6 @@ A statement of any changes in ownership and custody of the resource since its cr
   }
 ]
 ```
-
-## Georeference
 
 #### Description
 

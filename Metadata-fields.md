@@ -26,7 +26,7 @@
 | [Funder](#funder) | frapo:hasFundingAgency |  |
 | [Project](#project) | frapo:isOutputOf | "@type":"foaf:Project" |
 | [Study plan](#study-plan) | frapo:isOutputOf | "@type":"phaidra:StudyPlan" |
-| [Contained In](#contained-in) | rdau:P60193 |  |
+| [Contained In](#contained-in) | rdau:P60101 or rdau:P60193 |  |
 | [Adaptation Of](#adaptation-of) | rdau:P60227 |  |
 | [Supplementary material](#supplementary-material) | bf:supplementaryContent |  |
 | [Awards](#awards) | bf:awards |  |
@@ -98,40 +98,13 @@ A term or terms that designate a category characterizing a particular style, for
 
 ### Membership
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :x: | :x: |
-
 TODO see mods:relatedItem in samvera mapping
 
-## Bibliographic
-
 ### Title 
-
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
 
 #### Description
 
 A name given to the resource. Typically, a Title will be a name by which the resource is formally known.
-
-#### Form definition examples
-
-```js
-{
-  predicate: 'dce:title',
-  metadataset: 'digital',
-  component: 'p-title',
-  required: true,
-  multiplicable: true,
-  multilingual: true,
-  label: 'Title',
-  title: '',
-  subtitle: '',
-  language: '',
-}
-```
 
 #### JSON-LD Example
 
@@ -166,47 +139,13 @@ A name given to the resource. Typically, a Title will be a name by which the res
 
 ### Roles
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-
 #### Description
 
 Contributors. The list of possible roles comes from [MARC Code List for Relators](https://www.loc.gov/marc/relators/relaterm.html) with following Phaidra extensions:
 
-```js
-'initiator': 'Initiator',
-'evaluator': 'Evaluator',
-'technicalinspector': 'Technical inspector',
-'textprocessor': 'Textprocessor',
-'pedagogicexpert': 'Pedagogic expert',
-'interpreter': 'Interpreter',
-'digitiser': 'Digitiser',
-'keeperoftheoriginal': 'Keeper of the original',
-'adviser': 'Adviser',
-'degreegrantor': 'Degree grantor',
-'uploader': 'Uploader'
-```
+TODO
+
 The array of objects the role predicate is pointing at (eg authors) is [ordered in @context](https://www.w3.org/2018/jsonld-cg-reports/json-ld/#sets-and-lists) as a @list.
-
-#### Form definition examples
-
-```js
-{
-  predicate: 'role',
-  metadataset: 'digital',
-  component: 'p-entity',
-  type: 'personal',
-  multiplicable: true,
-  ordered: true,
-  ordergroup: 'general-entity',
-  label: 'Contributions',
-  firstname: '',
-  lastname: '',
-  role: '',
-  date: ''
-}
-```
 
 #### JSON-LD example
 
@@ -259,36 +198,11 @@ With ID
   ]
 ```
 
-With date  
-:exclamation: dcterms:date is not valid in schema:Person, but I find it practical because the role (eg photographer) often implicitly defines an event (was photographed) and adding a date to it (as it is in uwmetadata) is a simple solution to otherwise rather complex modeling of roles through events. Samvera mapping does not seem to respect the ontologies 100% either, so I guess we can get away with this.
-```json
-"role:aut": [
-    {
-      "@type": "schema:Person",
-      "schema:givenName": {
-        "@value": "Max"
-      },
-      "schema:familyName": {
-        "@value": "Mustermann"
-      },
-      "dcterms:date": "2018-09-11"
-    }
-  ]
-```
-
 ### Publisher
-
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :x: |
 
 #### Description
 
 [bf:ProvisionActivity](http://id.loc.gov/ontologies/bibframe.html#c_ProvisionActivity)
-
-#### Form definition examples
-
-TODO
 
 #### JSON-LD example
 
@@ -320,19 +234,11 @@ TODO
 
 ### Awards
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-
 #### Description
 
 Information on awards associated with the described resource.
 
 :exclamation: Bibframe says this should be literal, but I can see it being exactMatch to some awards vocabulary? So I keep it as skos:Concept.
-
-#### Form definition examples
-
-TODO
 
 #### JSON-LD example
 
@@ -358,25 +264,15 @@ TODO
 ]
 ```
 
-## Bibliographic relations
-
 ### Contained In
-
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :x: |
 
 #### Description
 
 TODO
 
-#### Form definition examples
-
-TODO
-
 :question: Should we not use dce:title->bf:Title for the title of the journal?
 
-rdau:P60101 - pat of a book 
+rdau:P60101 - part of a book 
 rdau:P60193 - article in journal 
 
 #### JSON-LD example
@@ -400,17 +296,9 @@ rdau:P60193 - article in journal
 
 ### Adaptation of
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:  |
-
 #### Description
 
 Relates a work to a work that has been modified for a purpose, use, or medium other than that for which it was originally intended.
-
-#### Form definition examples
-
-TODO
 
 #### JSON-LD example
 
@@ -442,34 +330,22 @@ TODO
 ]
 ```
 
-## Content
-
-### Description
-
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
+### Description 
 
 #### Description
 
 Information, usually in textual form, on attributes of a resource or some aspect of a resource.
 
-#### From definition example
+#### Description type vocabulary
 
-```js
-{
-  predicate: 'bf:note',
-  type: 'bf:Note',
-  metadataset: 'digital',
-  component: 'p-text-field',
-  multiplicable: true,
-  multilingual: true,
-  multiline: true,
-  label: 'Description',
-  value: '',
-  language: ''
-}
-```
+| Label | Class | Comment |
+| ----------------------- | ------------------------ | ----------------- |
+| <default> | bf:Note | General description |
+| Abstract | bf:Summary | |
+| Remark | phaidra:Remark | Additional information |
+| Condition | phaidra:ConditionNote | Condition of the analogue object |
+| Reproduction note | phaidra:ReproductionNote | States if the analogue object is a copy or an original |
+| Digitization note | phaidra:DigitizationNote | Describes the digitization process (eg. scanner, OCR process...) |
 
 #### JSON-LD example
 
@@ -499,19 +375,6 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
     }
 ]
 ```
-
-#### Description type vocabulary
-
-| Label | Class | Comment |
-| ----------------------- | ------------------------ | ----------------- |
-| <default> | bf:Note | General description |
-| Abstract | bf:Summary | |
-| Remark | phaidra:Remark | Additional information |
-| Condition | phaidra:ConditionNote | Condition of the analogue object |
-| Reproduction note | phaidra:ReproductionNote | States if the analogue object is a copy or an original |
-| Digitization note | phaidra:DigitizationNote | Describes the digitization process (eg. scanner, OCR process...) |
-
-### Simple subject
 
 #### Description
 
@@ -547,8 +410,6 @@ Classifies the object using a controlled vocabulary.
   }
 ]
 ```
-
-### Complex subject
 
 #### Description
 
@@ -606,9 +467,7 @@ Keywords
 | modified |
 | valid |
 
-Possible types
-
-[EDTF](https://www.loc.gov/standards/datetime/edtf.html) or edm:TimeSpan
+Possible types: [EDTF](https://www.loc.gov/standards/datetime/edtf.html) or edm:TimeSpan
 
 #### JSON-LD Example
 
@@ -620,7 +479,9 @@ Possible types
   {
     "@type": "edm:TimeSpan",
     "skos:prefLabel": [
-      "@value": "Imperial Roman"
+      {
+        "@value": "Imperial Roman"
+      }
     ],
     "skos:exactMatch": [
       "http://vocab.getty.edu/aat/300020541"
@@ -644,7 +505,9 @@ The temporalCoverage indicates the period that the content applies to, i.e. that
   {
     "@type": "edm:TimeSpan",
     "skos:prefLabel": [
-      "@value": "Imperial Roman"
+      {
+        "@value": "Imperial Roman"
+      }
     ],
     "skos:exactMatch": [
       "http://vocab.getty.edu/aat/300020541"
@@ -655,19 +518,9 @@ The temporalCoverage indicates the period that the content applies to, i.e. that
 
 ### Supplementary material
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :x: | 
-
 #### Description
 
 Material such as an index, bibliography, appendix intended to supplement the primary content of a resource.
-
-#### Form definition examples
-
-```js
-TODO
-```
 
 #### JSON-LD example
 
@@ -694,26 +547,9 @@ TODO
 
 ### License
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :x: | :x: |
-
 #### Description
 
 Defines license of the digital object.
-
-#### Form definition examples
-
-```js
-{
-  predicate: 'edm:rights',
-  metadataset: 'digital',
-  component: 'p-select',
-  vocabulary: 'licenses',
-  label: 'License',
-  value: ''
-}
-```
 
 #### JSON-LD example
 
@@ -723,28 +559,9 @@ Defines license of the digital object.
 
 ### Rights statement
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :x: | :x: |
-
 #### Description
 
 Additional rights statement.
-
-#### Form definition examples
-
-```js
-{
-  predicate: 'dce:rights',
-  metadataset: 'digital',
-  component: 'p-text-field',
-  multiline: true,
-  multilingual: true,
-  label: 'Rights statement',
-  value: '',
-  language: ''
-}
-```
 
 #### JSON-LD example
 
@@ -757,33 +574,13 @@ Additional rights statement.
 ]
 ```
 
-
-
 ## Funding
 
 ### Funder
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
-
 #### Description
 
 Describes the funding agency associated with the resource.
-
-#### Form definition examples
-
-```js
-{
-  predicate: 'frapo:hasFundingAgency',
-  metadataset: 'digital',
-  component: 'p-funder',
-  multiplicable: true,
-  name: '',
-  nameLanguage: '',
-  identifier: ''
-}
-```
 
 #### JSON-LD example
 
@@ -850,25 +647,9 @@ Study plan that is associated with the resource.
 
 ### Accession number
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :x: | :heavy_check_mark: | :heavy_check_mark: | 
-
 #### Description
 
 Use for identification number assigned to a particular donation or acquisition of the analogue object.
-
-#### Form definition examples
-
-```js
-{
-  predicate: 'opaque:cco_accessionNumber',
-  metadataset: 'analog',
-  component: 'p-text-field',
-  label: 'Accession number',
-  value: ''
-}
-```
 
 #### JSON-LD example
 
@@ -878,26 +659,9 @@ Use for identification number assigned to a particular donation or acquisition o
 
 ### Call number / Shelf mark
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :x: | :heavy_check_mark: | :heavy_check_mark: | 
-
 #### Description
 
 Piece identifier, such as a call or other type of number.
-
-#### Form definition examples
-
-```js
-{
-  predicate: 'bf:shelfMark',
-  metadataset: 'analog',
-  component: 'p-text-field',
-  multiplicable: true,
-  label: 'Call number',
-  value: ''
-}
-```
 
 #### JSON-LD example
 
@@ -907,25 +671,9 @@ Piece identifier, such as a call or other type of number.
 
 ### Physical location
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :x: | :heavy_check_mark: | :heavy_check_mark: | 
-
 #### Description
 
 Location in the holding agency where the item is shelved or stored.
-
-#### Form definition examples
-
-```js
-{
-  predicate: 'bf:physicalLocation',
-  metadataset: 'analog',
-  component: 'p-text-field',
-  label: 'Physical location',
-  value: ''
-}
-```
 
 #### JSON-LD example
 
@@ -940,59 +688,30 @@ Location in the holding agency where the item is shelved or stored.
 
 ### Inscription
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :x: | :heavy_check_mark: | :heavy_check_mark: | 
-
 #### Description
 
 All marks or written words added to the object at the time of production or in its subsequent
 history, including signatures, dates, dedications, texts, and colophons, as well as marks, such as the
 stamps of silversmiths, publishers, or printers.
 
-#### Form definition examples
-
-```js
-{
-  predicate: 'vra:hasInscription',
-  metadataset: 'analog',
-  component: 'select',
-  vocabulary: 'https://phaidra.org/vocabularies/stamp/',
-  label: 'Stamp',
-  value: '',
-}
-```
-
-```js
-{
-  predicate: 'vra:hasInscription',
-  metadataset: 'analog',
-  component: 'p-text-field',
-  multiline: true,
-  multiplicable: true,
-  multilingual: true,
-  label: 'Inscription',
-  value: '',
-  language: ''
-}
-```
+TODO component variants
 
 #### JSON-LD example
 
-:exclamation: The text should probably be under vra:text but it does not bring much (?) so I stay with rdfs:label
+:exclamation: The text should probably be under vra:text but it does not bring much (?) so I stay with skos:prefLabel
 
 ```json
 "vra:hasInscription": [ 
   {
     "@type": "vra:Inscription",
-    "rdfs:label": {
+    "skos:prefLabel": {
       "@value": "I was here. F.",
       "@language": "eng"
     }
   },
   {
     "@type": "vra:Inscription",
-    "rdfs:label": {
+    "skos:prefLabel": {
       "@value": "Aus dem Nachlass Frh. Heinrich v. Ferstel",
       "@language": "deu"
     }
@@ -1002,29 +721,9 @@ stamps of silversmiths, publishers, or printers.
 
 ### Material
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :x: | :heavy_check_mark: | :heavy_check_mark: | 
-
 #### Description
 
 The substance of which a work or an image is composed. 
-
-#### Form definition examples
-
-```js
-{
-  predicate: 'vra:material',
-  type: 'vra:Material',
-  metadataset: 'analog',
-  component: 'p-text-field',
-  multilingual: true,
-  multiplicable: true,
-  label: 'Material description',
-  value: '',
-  language: ''
-}
-```
 
 #### JSON-LD example
 
@@ -1042,43 +741,12 @@ The substance of which a work or an image is composed.
 
 ### Technique
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
-
 #### Description
 
 The production or manufacturing processes, techniques, and methods incorporated in the
 fabrication or alteration of the work or image.
 
-#### Form definition examples
-
-```js
-{
-  predicate: 'vra:technique',
-  type: 'vra:Technique',
-  metadataset: 'analog',
-  component: 'select',
-  vocabulary: 'getty-aat-photo',
-  label: 'Technique',
-  value: 'http://vocab.getty.edu/aat/300162056',
-  rdfslabels: {}
-}
-```
-
-```js
-{
-  predicate: 'vra:technique',
-  type: 'vra:Technique',
-  metadataset: 'analog',
-  component: 'p-text-field',
-  multilingual: true,
-  multiplicable: true,
-  label: 'Technique',
-  value: '',
-  language: ''
-}
-```
+TODO component variants
 
 #### JSON-LD example
 
@@ -1104,26 +772,9 @@ fabrication or alteration of the work or image.
 
 ### Width
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :x: | :heavy_check_mark: | :heavy_check_mark: | 
-
 #### Description
 
 The width of the item.
-
-#### Form definition examples
-
-```js
-{
-  predicate: 'schma:width',
-  metadataset: 'analog',
-  component: 'p-dimension',
-  label: 'Width',
-  unitCode: 'CMT',
-  value: ''
-}
-```
 
 #### JSON-LD example
 
@@ -1137,26 +788,9 @@ The width of the item.
 
 ### Height
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :x: | :heavy_check_mark: | :heavy_check_mark: | 
-
 #### Description
 
 The height of the item.
-
-#### Form definition examples
-
-```js
-{
-  predicate: 'schma:height',
-  metadataset: 'analog',
-  component: 'p-dimension',
-  label: 'Height',
-  unitCode: 'CMT',
-  value: ''
-}
-```
 
 #### JSON-LD example
 
@@ -1170,26 +804,9 @@ The height of the item.
 
 ### Depth
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :x: | :heavy_check_mark: | :heavy_check_mark: | 
-
 #### Description
 
 The depth of the item.
-
-#### Form definition examples
-
-```js
-{
-  predicate: 'schma:depth',
-  metadataset: 'analog',
-  component: 'p-dimension',
-  label: 'Depth',
-  unitCode: 'CMT',
-  value: ''
-}
-```
 
 #### JSON-LD example
 
@@ -1203,26 +820,9 @@ The depth of the item.
 
 ### Weight
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :x: | :heavy_check_mark: | :heavy_check_mark: | 
-
 #### Description
 
 The weight of the product or person.
-
-#### Form definition examples
-
-```js
-{
-  predicate: 'schma:weight',
-  metadataset: 'analog',
-  component: 'p-dimension',
-  label: 'Weight',
-  unitCode: 'KGM',
-  value: ''
-}
-```
 
 #### JSON-LD example
 
@@ -1236,30 +836,9 @@ The weight of the product or person.
 
 ## Provenance
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :x: | :heavy_check_mark: | :x: | 
-
 #### Description
 
 A statement of any changes in ownership and custody of the resource since its creation that are significant for its authenticity, integrity, and interpretation. The statement may include a description of any changes successive custodians made to the resource.
-
-#### Form definition examples
-
-```js
-{
-  predicate: 'dcterms:provenance',
-  metadataset: 'analog',
-  component: 'p-text-field',
-  multiline: true,
-  multilingual: true,
-  label: 'Provenance',
-  value: '',
-  language: ''
-}
-```
-
-:exclamation: TODO: this is a text, so it should probably not be a 'skos:prefLabel'
 
 #### JSON-LD example
 
@@ -1277,39 +856,9 @@ A statement of any changes in ownership and custody of the resource since its cr
 
 ## Georeference
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :x: | :heavy_check_mark: | :heavy_check_mark: | 
-
 #### Description
 
-#### Form definition examples
-
-```js
-{
-  predicate: 'dcterms:spatial',
-  metadataset: 'analog',
-  component: 'p-gbv-suggest-getty',
-  voc: 'tgn',
-  label: 'Place',
-  value: '',
-  preflabels: {},
-  rdfslabels: {}
-}
-```
-
-```js
-{
-  predicate: 'dcterms:spatial',
-  metadataset: 'analog',
-  inputtype: 'p-text-field',
-  multilingual: true,
-  multiplicable: true,
-  label: 'Place (local name)',
-  value: '',
-  language: ''
-}
-```
+TODO component variants
 
 #### JSON-LD example
 
@@ -1354,19 +903,9 @@ A statement of any changes in ownership and custody of the resource since its cr
 
 ### Subtitle language
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :x: | 
-
 #### Description
 
 Languages in which subtitles/captions are available.
-
-#### Form definition examples
-
-```js
-TODO
-```
 
 #### JSON-LD example
 
@@ -1378,19 +917,9 @@ TODO
 
 ### Available language
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :x: | 
-
 #### Description
 
 A language someone may use with or at the item, service or place.
-
-#### Form definition examples
-
-```js
-TODO
-```
 
 #### JSON-LD example
 
@@ -1402,19 +931,9 @@ TODO
 
 ### Sound characteristic
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :x: | 
-
 #### Description
 
 Technical specification relating to the encoding of sound in a resource.
-
-#### Form definition examples
-
-```js
-TODO
-```
 
 #### JSON-LD example
 
@@ -1426,81 +945,44 @@ TODO
 	
 ### Duration
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :x: | 
-
 #### Description
 
 The duration of the item (movie, audio recording, event, etc.) in [ISO 8601 date format](https://en.wikipedia.org/wiki/ISO_8601#Durations).
 
-#### Form definition examples
-
-```js
-TODO
-```
-
 #### JSON-LD example
 
 ```json
-"schema:duration": "PT4M5S"
+"schema:duration": [ 
+  "PT4M5S" 
+]
 ```
 
 ### File name
-
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :x: | :x: | 
 
 #### Description
 
 The name of the file containing the Resource.
 
-#### Form definition examples
-
-```js
-{
-  predicate: 'ebucore:filename',
-  metadataset: 'digital',
-  component: 'p-text-field',
-  label: 'Filename',
-  value: ''
-}
-```
-
 #### JSON-LD example
 
 ```json
-"ebucore:filename": "test.jpg"
+"ebucore:filename": [
+  "test.jpg"
+]
 ```
 
 ### MIME type
-
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :x: | :x: | 
 
 #### Description
 
 To specify the Mime type of a Resource.
 
-#### Form definition example
-
-```js
-{
-  predicate: 'ebucore:hasMimeType',
-  metadataset: 'digital',
-  component: 'p-select',
-  vocabulary: 'mime-types',
-  label: 'MIME type',
-  value: 'image/tiff'
-}
-```
-
 #### JSON-LD example
 
 ```json
-"ebucore:hasMimeType": "image/tiff"
+"ebucore:hasMimeType": [
+  "image/tiff"
+]
 ```
 
 # Namespaces	

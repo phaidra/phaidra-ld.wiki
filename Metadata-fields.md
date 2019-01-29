@@ -574,10 +574,6 @@ Additional rights statement.
 ]
 ```
 
-## Funding
-
-### Funder
-
 #### Description
 
 Describes the funding agency associated with the resource.

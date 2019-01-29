@@ -1,178 +1,57 @@
-:exclamation: :exclamation: :exclamation: This specification is a draft :exclamation: :exclamation: :exclamation: 
+:exclamation: This specification is a draft :exclamation:
 
-[Introduction](#introduction)
-* [Digital object metadata](#digital-object-metadata)  
-* [Analog object metadata](#analog-object-metadata)  
-* [Subject metadata](#subject-metadata)  
+* [Overview](#Overview) 
+* [Fields](#fields) 
+* [Namespaces](#namespaces) 
+* [Resources](#resources) 
 
-[Metadata fields](#metadata-fields)
-* [General](#general) 
-  * [Type of resource](#type-of-resource)  
-  * [Membership](#membership)  
+## Overview
 
-* [Bibliographic](#bibliographic) 
-  * [Title](#title)
-  * [Language](#language)  
-  * [Roles](#roles)
-  * [Publisher](#publisher)  
-  * [Awards](#awards)  
+| Field | Predicate | Note |
+| :---- | :---- | :---- |
+| [Type of resource](#type-of-resource) | dcterms:type | technical (eg Audio) |
+| [Genre](#genre) | edm:hasType | content (eg Comedy) |
+| [Title](#title) | dce:title | |
+| [Language](#language) | dcterms:language |  |
+| [Roles](#roles) | role:`phaidra role code` | |
+| [Publisher](#publisher) | bf:provisionActivity | |
+| [Description](#description-7) | bf:note | |
+| [Simple subject](#simple-subject) | dcterms:subject | "@type":"skos:Concept" |
+| [Complex subject](#complex-subject) | dcterms:subject | "@type":"phaidra:Subject" |
+| [Keywords](#keywords) | dce:subject | |
+| [Date](#date) | dcterms:`dcterms date types` | |
+| [Temporal coverage](#temporal-coverage) | dcterms:temporal | |
+| [License](#license) | edm:rights |  |
+| [Rights statement](#rights-statement) | dce:rights | |
+| [Funder](#funder) | frapo:hasFundingAgency |  |
+| [Project](#project) | frapo:isOutputOf | "@type":"foaf:Project" |
+| [Study plan](#study-plan) | frapo:isOutputOf | "@type":"phaidra:StudyPlan" |
+| [Contained In](#contained-in) | rdau:P60193 |  |
+| [Adaptation Of](#adaptation-of) | rdau:P60227 |  |
+| [Supplementary material](#supplementary-material) | bf:supplementaryContent |  |
+| [Awards](#awards) | bf:awards |  |
+| [Accession number](#accession-number) | opaque:cco_accessionNumber |  |
+| [Call number / Shelf mark](#call-number--shelf-mark) | bf:shelfMark |  |
+| [Physical location](#physical-location) | bf:physicalLocation |  |
+| [Inscription](#inscription) | vra:hasInscription |  |
+| [Material](#material) | vra:material |  |
+| [Technique](#technique) | vra:technique |  |
+| [Width](#width) | schema:width |  |
+| [Height](#height) | schema:height |  |
+| [Depth](#depth) | schema:depth |  |
+| [Weight](#weight) | schema:weight |  |
+| [Provenance](#provenance) | dcterms:provenance |  |
+| [Georeference](#georeference) | dcterms:spatial |  |
+| [Available language](#available-language) | schema:availableLanguage |  |
+| [Subtitle language](#subtitle-language) | schema:subtitleLanguage |  |
+| [Sound characteristic](#sound-characteristic) | bf:soundCharacteristic |  |
+| [Duration](#duration) | schema:duration |  |
+| [File name](#file-name) | ebucore:filename |  |
+| [MIME type](#mime-type) | ebucore:hasMimeType |  |
 
-* [Bibliographic relations](#bibliographic-relations)
-  * [Contained In](#contained-in)
-  * [Adaptation Of](#adaptation-of)
+## Fields
 
-* [Content](#content)  
-  * [Description](#description-1)  
-  * [Classification](#classification)
-  * [Ad hoc classification](#ad-hoc-classification)
-  * [Subject](#subject)
-  * [Keywords](#keywords)
-  * [Genre](#genre)
-  * [Temporal coverage](#temporal-coverage)
-  * [Supplementary material](#supplementary-material)
-
-* [Rights](#rights) 
-  * [License](#license)
-  * [Rights statement](#rights-statement)
-
-* [Funding](#funding)
-  * [Funder](#funder)
-  * [Project](#project)
-
-* [Physical object](#physical-object)
-  * [Accession number](#accession-number)
-  * [Call number / Shelf mark](#call-number--shelf-mark)
-  * [Physical location](#physical-location)
-  * [Inscription](#inscription)
-  * [Material](#material)
-  * [Technique](#technique)  
-  * [Width](#width)
-  * [Height](#height)
-  * [Depth](#depth)
-  * [Weight](#weight)
-
-* [Provenance](#provenance)  
-
-* [Georeference](#georeference)  
-
-* [Technical](#technical)  
-  * [Available language](#available-language)
-  * [Subtitle language](#subtitle-language)
-  * [Sound characteristic](#sound-characteristic)
-  * [Duration](#duration)
-  * [File name](#file-name)
-  * [MIME type](#mime-type)
-
-[Namespaces](#namespaces) 
-
-[Resources](#resources) 
-
-# Introduction
-
-See [Phaidra Metadata](https://github.com/phaidra/phaidra-ld/wiki/Phaidra-Metadata) wiki page for a brief introduction to the concept of "digital object", "analog object" and "subject" metadata.
-
-## Digital object metadata
-
-Digital object metadata can contain all metadata fields where 'digital' has a  :heavy_check_mark:
-
-```json
-"role:dtc": [
-  {
-    "@type": "schema:Organization",
-    "schema:name": {
-      "@value": "Digital Archive of This and That"
-    }
-  }
-],
-"role:uploader": [
-  {
-    "@type": "schema:Person",
-    "schema:givenName": {
-      "@value": "Rasta"
-    },
-    "schema:familyName": {
-      "@value": "Blasta"
-    }
-  }
-],
-"edm:rights": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-"dcterms:subject": [ 
-  {
-   "@type":"skos:Concept",
-   "skos:prefLabel": [
-     {
-       "@value": "krähen",
-       "@language": "deu"
-     }
-   ],
-   "skos:exactMatch": "https://gd.eppo.int/taxon/1CORVG"
-  },
-  {
-    "@type":"phaidra:Subject",
-    ... see Subject metadata ...
-  }
-]
-```
-
-## Subject metadata
-
-Subject metadata can contain all metadata fields where 'subject' has a  :heavy_check_mark:
-
-Subject metadata are distinguished from a usual subject by using the type phaidra:Subject.
-
-```json
-"dcterms:subject": [
-  {
-   "@type":"phaidra:Subject",
-   "skos:prefLabel": {
-     "@value": "Painting of St. Nicholas",
-     "@language": "eng"
-   },
-   "role:art": [
-    {
-      "@type": "schema:Person",
-      "schema:name": {
-        "@value": "Anonymous"
-      },
-    }
-   ],
-   "schema:temporalCoverage": [
-      {
-        "@value": "11th century"
-      }
-    ]
-  }
-]
-```
-
-```json
-"dcterms:subject": [
-  {
-   "@type":"phaidra:Subject",
-   "skos:prefLabel": {
-     "@value": "External resources",
-     "@language": "eng"
-   },
-   "schema:url": [
-     "https://wikipedia.org/wiki/Saint_Nicholas",
-     "https://www.heiligenlexikon.de/BiographienN/Nikolaus_von_Myra.htm"
-   ]
-  }
-]
-```
-
-# Metadata fields
-
-## General
-
-
-
-
-### Type of resource
-
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :x: | :x: |
+### Resource type
 
 #### Description
 
@@ -180,26 +59,40 @@ The Resource Type vocabulary defines concepts to identify the genre of a resourc
 
 [COAR Resource Type Vocabulary](http://vocabularies.coar-repositories.org/documentation/resource_types/)
 
-#### Form definition examples
-
-```js
-{
-  predicate: 'dcterms:type',
-  metadataset: 'digital',
-  component: 'p-select',
-  vocabulary: 'http://purl.org/coar/resource_type/',
-  required: true,
-  multiplicable: false,
-  label: 'Resource type',
-  value: ''
-}
-```
-
 #### JSON-LD Example
 
 ```json
+
 "dcterms:type": [
-  "http://purl.org/coar/resource_type/c_ecc8"
+   {
+    "@type": "skos:Concept",
+    "skos:prefLabel": [
+      {
+        "@value": "still image"
+      } 
+    ],
+    "skos:exactMatch": [ "http://purl.org/coar/resource_type/c_ecc8" ]
+  }
+]
+```
+### Genre
+
+#### Description
+
+A term or terms that designate a category characterizing a particular style, form, or content, such as artistic, musical, literary composition, etc.
+
+#### JSON-LD example
+
+```json
+"edm:hasType": [
+  {
+    "@type": "skos:Concept",
+    "rdfs:label": {
+      "@value": "science-fiction film",
+      "@language": "eng"
+    },
+    "skos:exactMatch": "http://vocab.getty.edu/aat/300375155"
+  }
 ]
 ```
 
@@ -259,24 +152,9 @@ A name given to the resource. Typically, a Title will be a name by which the res
 ```
 ### Language
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+#### Description
 
-#### Form definition examples
-
-```js
-{
-  predicate: 'dcterms:language',
-  metadataset: 'digital',
-  component: 'p-select',
-  vocabulary: 'lang',
-  required: true,
-  multiplicable: true,
-  label: 'Language',
-  value: ''
-}
-```
+[BCP 47 language tag](https://tools.ietf.org/html/bcp47)
 
 #### JSON-LD example
 
@@ -406,7 +284,7 @@ With date
 
 #### Description
 
-TODO
+[bf:ProvisionActivity](http://id.loc.gov/ontologies/bibframe.html#c_ProvisionActivity)
 
 #### Form definition examples
 
@@ -633,19 +511,13 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 | Reproduction note | phaidra:ReproductionNote | States if the analogue object is a copy or an original |
 | Digitization note | phaidra:DigitizationNote | Describes the digitization process (eg. scanner, OCR process...) |
 
-### Classification
-
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+### Simple subject
 
 #### Description
 
 Classifies the object using a controlled vocabulary.
 
-#### Form definition examples
-
-TODO
+#### JSON-LD example
 
 ```json
 "dcterms:subject": [
@@ -676,58 +548,28 @@ TODO
 ]
 ```
 
-### Ad hoc classification
-
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+### Complex subject
 
 #### Description
 
-Classifies the object using an ad-hoc controlled vocabulary, ie using the terms user provides, but treating them as new terms for a local vocabulary
+Creates nested RDF object
 
-:exclamation: This isn't implemented, it's just a note on how to do such thing if it should be needed
-
-#### Form definition examples
-
-TODO
+#### JSON-LD example
 
 ```json
-"dcterms:subject": [
+"dcterms:subject": [ 
   {
-   "@type":"mynamespace:MyAnimals",
-   "skos:prefLabel": {
-     "@value": "My Unicorn",
-     "@language": "eng"
-   }
+    "@type":"phaidra:Subject",
+    ... can contain all fields, including another complex subject (recursively) ...
   }
 ]
 ```
 
 ### Keywords
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-
 #### Description
 
 Keywords
-
-#### Form definition examples
-
-```js
-{
-  predicate: 'dce:subject',
-  metadataset: 'digital',
-  component: 'p-text-field-suggest',
-  suggester: 'keywordsuggester'
-  multiplicable: true,
-  multilingual: true,
-  label: 'Keyword',
-  value: ''
-}
-```
 
 #### JSON-LD Example
 
@@ -749,63 +591,64 @@ Keywords
   }
 ]
 ```
-### Genre
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+### Date
 
 #### Description
 
-A term or terms that designate a category characterizing a particular style, form, or content, such as artistic, musical, literary composition, etc.
+| Possible predicates |
+| :----- |
+| date |
+| dateAccepted |
+| dateCopyrighted |
+| dateSubmitted |
+| issued |
+| modified |
+| valid |
 
-#### Form definition examples
+Possible types
 
-TODO
+[EDTF](https://www.loc.gov/standards/datetime/edtf.html) or edm:TimeSpan
 
-#### JSON-LD example
+#### JSON-LD Example
 
 ```json
-"edm:hasType": [
+"dcterms:issued": [ "1983" ],
+"dcterms:valid": [ "2004-06/2006-08" ],
+"dcterms:created": [ 
+  "72~",
   {
-    "@type": "skos:Concept",
-    "rdfs:label": {
-      "@value": "science-fiction film",
-      "@language": "eng"
-    },
-    "skos:exactMatch": "http://vocab.getty.edu/aat/300375155"
+    "@type": "edm:TimeSpan",
+    "skos:prefLabel": [
+      "@value": "Imperial Roman"
+    ],
+    "skos:exactMatch": [
+      "http://vocab.getty.edu/aat/300020541"
+    ]
   }
-]
 ```
 
 ### Temporal coverage
-
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :x: | :heavy_check_mark: |
 
 #### Description
 
 The temporalCoverage indicates the period that the content applies to, i.e. that it describes.
 
-#### Form definition examples
-
-```js
-{
-  predicate: 'schema:temporalCoverage',
-  metadataset: 'analog',
-  component: 'p-text-field',
-  label: 'Temporal coverage',
-  value: ''
-}
-```
+[EDTF](https://www.loc.gov/standards/datetime/edtf.html) or edm:TimeSpan
 
 #### JSON-LD Example
 
 ```json
-"schema:temporalCoverage": [
+"schema:temporalCoverage": [ 
+  "72?",
   {
-    "@value": "1880/1889"
+    "@type": "edm:TimeSpan",
+    "skos:prefLabel": [
+      "@value": "Imperial Roman"
+    ],
+    "skos:exactMatch": [
+      "http://vocab.getty.edu/aat/300020541"
+    ]
   }
 ]
 ```
@@ -959,33 +802,11 @@ Describes the funding agency associated with the resource.
 
 ### Project
 
-| Digital | Analog | Subject |
-| :----: | :----: | :----: |
-| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
-
 #### Description
 
 Describes the project that is associated with the resource.
 
-#### Form definition examples
-
-```js
-{
-  predicate: 'frapo:isOutputOf',
-  metadataset: 'digital',
-  component: 'p-project',
-  multiplicable: true,
-  name: '',
-  nameLanguage: '',
-  description: '',
-  descriptionLanguage: '',
-  identifier: '',
-  homepage: ''
-}
-```
-
 #### JSON-LD example
-
 
 ```json
 "frapo:isOutputOf": [
@@ -1000,7 +821,27 @@ Describes the project that is associated with the resource.
      "@language": "eng"
    },
    "foaf:homepage": "http://meketre.org/",
-   "skos:exactMatch": "P25958"
+   "skos:notation": "P25958"
+  }
+]
+```
+### Study plan
+
+#### Description
+
+Study plan that is associated with the resource.
+
+#### JSON-LD example
+
+```json
+"frapo:isOutputOf": [
+  {
+   "@type":"phaidra:StudyPlan",
+   "rdfs:label": {
+     "@value": "LA Musikerziehung LA Physik (ASVS)",
+     "@language": "deu"
+   },
+   "skos:notation": "spl-26-593-288"
   }
 ]
 ```

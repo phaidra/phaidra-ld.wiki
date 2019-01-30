@@ -13,13 +13,13 @@
 | [Genre](#genre) | edm:hasType | content (eg Comedy) |
 | [Title](#title) | dce:title | |
 | [Language](#language) | dcterms:language |  |
-| [Roles](#roles) | role:`phaidra role code` | |
+| [Roles](#roles) | role:`marc/phaidra role code` | |
 | [Publisher](#publisher) | bf:provisionActivity | |
 | [Description](#description-9) | bf:note | |
 | [Simple subject](#simple-subject) | dcterms:subject | "@type":"skos:Concept" |
 | [Complex subject](#complex-subject) | dcterms:subject | "@type":"phaidra:Subject" |
 | [Keywords](#keywords) | dce:subject | |
-| [Date](#date) | dcterms:`dcterms date types` | |
+| [Date](#date) | dcterms:`dcterms date types` / phaidra:dateAccessioned | |
 | [Temporal coverage](#temporal-coverage) | dcterms:temporal | |
 | [License](#license) | edm:rights |  |
 | [Rights statement](#rights-statement) | dce:rights | |

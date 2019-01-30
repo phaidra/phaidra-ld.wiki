@@ -62,18 +62,19 @@ The Resource Type vocabulary defines concepts to identify the genre of a resourc
 #### JSON-LD Example
 
 ```json
-
-"dcterms:type": [
-   {
-    "@type": "skos:Concept",
-    "skos:prefLabel": [
-      {
-        "@value": "still image"
-      } 
-    ],
-    "skos:exactMatch": [ "http://purl.org/coar/resource_type/c_ecc8" ]
-  }
-]
+  "dcterms:type": [
+    {
+      "@type": "skos:Concept",
+      "skos:prefLabel": [
+        {
+          "@value": "still image"
+        }
+      ],
+      "skos:exactMatch": [
+        "http://purl.org/coar/resource_type/c_ecc8"
+      ]
+    }
+  ]
 ```
 ### Genre
 
@@ -84,16 +85,20 @@ A term or terms that designate a category characterizing a particular style, for
 #### JSON-LD example
 
 ```json
-"edm:hasType": [
-  {
-    "@type": "skos:Concept",
-    "rdfs:label": {
-      "@value": "science-fiction film",
-      "@language": "eng"
-    },
-    "skos:exactMatch": "http://vocab.getty.edu/aat/300375155"
-  }
-]
+  "edm:hasType": [
+    {
+      "@type": "skos:Concept",
+      "rdfs:label": [
+        {
+          "@value": "science-fiction film",
+          "@language": "eng"
+        }
+      ],
+      "skos:exactMatch": [
+        "http://vocab.getty.edu/aat/300375155"
+      ]
+    }
+  ]
 ```
 
 ### Membership
@@ -109,19 +114,23 @@ A name given to the resource. Typically, a Title will be a name by which the res
 #### JSON-LD Example
 
 ```json
-"dce:title": [
+  "dce:title": [
     {
       "@type": "bf:Title",
-      "bf:mainTitle": {
-        "@value": "This is the main title",
-        "@language": "deu"
-      },
-      "bf:subtitle": {
-        "@value": "This is subtitle",
-        "@language": "deu"
-      }
+      "bf:mainTitle": [
+        {
+          "@value": "This is the main title",
+          "@language": "deu"
+        }
+      ],
+      "bf:subtitle": [
+        {
+          "@value": "This is subtitle",
+          "@language": "deu"
+        }
+      ]
     }
-]
+  ]
 ```
 ### Language
 
@@ -132,9 +141,9 @@ A name given to the resource. Typically, a Title will be a name by which the res
 #### JSON-LD example
 
 ```json
-"dcterms:language": [
-  "deu"
-]
+  "dcterms:language": [
+    "deu"
+  ]
 ```
 
 ### Roles
@@ -151,49 +160,65 @@ The array of objects the role predicate is pointing at (eg authors) is [ordered 
 
 Personal
 ```json
-"role:aut": [
+  "role:aut": [
     {
       "@type": "schema:Person",
-      "schema:givenName": {
-        "@value": "Brenda"
-      },
-      "schema:familyName": {
-        "@value": "Walsh"
-      },
-      "schema:affiliation": {
-        "@type": "schema:Organization",
-        "schema:name": {
-          "@value": "University of Vienna"
+      "schema:givenName": [
+        {
+          "@value": "Brenda"
         }
-      }
+      ],
+      "schema:familyName": [
+        {
+          "@value": "Walsh"
+        }
+      ],
+      "schema:affiliation": [
+        {
+          "@type": "schema:Organization",
+          "schema:name": [
+            {
+              "@value": "University of Vienna"
+            }
+          ]
+        }
+      ]
     }
   ]
 ```
 
 Corporate
 ```json
-"role:aut": [
+  "role:aut": [
     {
       "@type": "schema:Organization",
-      "schema:name": {
-        "@value": "University of Vienna"
-      }
+      "schema:name": [
+        {
+          "@value": "University of Vienna"
+        }
+      ]
     }
-]
+  ]
 ```
 
 With ID
 ```json
-"role:aut": [
+  "role:aut": [
     {
       "@type": "schema:Person",
-      "schema:givenName": {
-        "@value": "Erika"
-      },
-      "schema:familyName": {
-        "@value": "Mustermann"
-      },
-      "skos:exactMatch": "http://id.loc.gov/rwo/agents/n50007142"
+      "schema:givenName": [
+        {
+          "@value": "Erika"
+        }
+      ],
+      "schema:familyName": [
+        {
+          "@value": "Mustermann"
+        }
+      ],
+      "skos:exactMatch": [
+        "http://id.loc.gov/rwo/agents/n50007142"
+      ]
     }
   ]
 ```
@@ -207,29 +232,37 @@ With ID
 #### JSON-LD example
 
 ```json
-"bf:provisionActivity": [
-  {
-    "@type": "bf:Publication",
-    "bf:agent": {
-      "@type": "schema:Organization",
-      "schema:name": {
-        "@value": "Example Publishing"
-      }
-    },
-    "bf:place": {
-      "@type": "schema:Place",
-      "skos:exactMatch": [
-        "http://vocab.getty.edu/page/tgn/7003097"
-      ],
-      "skos:prefLabel": [
+  "bf:provisionActivity": [
+    {
+      "@type": "bf:Publication",
+      "bf:agent": [
         {
-          "@value": "Graz"
-        } 
+          "@type": "schema:Organization",
+          "schema:name": [
+            {
+              "@value": "Example Publishing"
+            }
+          ]
+        }
+      ],
+      "bf:place": [
+        {
+          "@type": "schema:Place",
+          "skos:prefLabel": [
+            {
+              "@value": "Graz"
+            }
+          ],
+          "skos:exactMatch": [
+            "http://vocab.getty.edu/page/tgn/7003097"
+          ],
+        }
+      ],
+      "bf:date": [
+        "1996"
       ]
-    },
-    "bf:date": "1996"
-  }
-]
+    }
+  ]
 ```
 
 ### Awards
@@ -281,14 +314,32 @@ rdau:P60193 - article in journal
 "rdau:P60193": [
   {
    "@type": "schema:CreativeWork",
-   "rdfs:label": "Journal of Clinical Investigation",
-   "bibo:volume": "1",
-   "bibo:issue": "10",
-   "identifiers:issn": "0021-9738",
-   "dcterms:issued": "2017-05-10",
-   "schema:pageStart": "4387",
-   "schema:pageEnd": "4394",
-   "skos:exactMatch": "http://ld.zdb-services.de/resource/2018375-6"
+   "skos:prefLabel": [
+     {
+        "@value":"Journal of Clinical Investigation"
+     }
+   ],
+   "bibo:volume": [
+     "1"
+   ],
+   "bibo:issue": [
+     "10"
+   ],
+   "identifiers:issn": [
+     "0021-9738"
+   ],
+   "dcterms:issued": [
+     "2017-05-10"
+   ],
+   "schema:pageStart": [
+     "4387"
+   ],
+   "schema:pageEnd": [
+     "4394"
+   ],
+   "skos:exactMatch": [
+     "http://ld.zdb-services.de/resource/2018375-6"
+   ]
   }
 ],
 

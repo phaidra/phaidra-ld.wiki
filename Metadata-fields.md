@@ -969,40 +969,44 @@ TODO component variants
 #### JSON-LD example
 
 ```json
-"dcterms:spatial": [
- {
-  "@type": "schema:Place",
-  "skos:exactMatch": [
-    "http://vocab.getty.edu/tgn/7003182"
-  ],
-  "skos:prefLabel": [
+  "dcterms:spatial": [
     {
-       "@value": "Gloggnitz"
-    } 
-  ],
-  "rdfs:label": [
+      "@type": "schema:Place",
+      "skos:prefLabel": [
+        {
+          "@value": "Gloggnitz"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "Gloggnitz--Niederösterreich--Österreich--Europe--World"
+        }
+      ],
+      "schema:geo": [
+        {
+          "@type": "schema:GeoCoordinates",
+          "schema:latitude": [
+            "47.6833"
+          ],
+          "schema:longitude": [
+            "15.95"
+          ]
+        }
+      ],
+      "skos:exactMatch": [
+        "http://vocab.getty.edu/tgn/7003182"
+      ]
+    },
     {
-       "@value": "Gloggnitz--Niederösterreich--Österreich--Europe--World"
-    } 
-  ],
-  "schema:geo": [
-    {
-      "@type": "schema:GeoCoordinates",
-      "schema:latitude": "47.6833",
-      "schema:longitude": "15.95"
+      "@type": "schema:Place",
+      "skos:prefLabel": [
+        {
+          "@value": "Klokotnica",
+          "@language": "sla"
+        }
+      ]
     }
   ]
- },
- {
-  "@type": "schema:Place",
-  "rdfs:label": [
-    {
-       "@value": "Klokotnica",
-       "@language": "sla"
-    }
-  ]
- }
-]
 ```
 
 ## Technical
@@ -1016,9 +1020,10 @@ Languages in which subtitles/captions are available.
 #### JSON-LD example
 
 ```json
-"schema:subtitleLanguage": [
-  "eng", "deu"
-]
+  "schema:subtitleLanguage": [
+    "eng",
+    "deu"
+  ]
 ```
 
 ### Available language
@@ -1030,9 +1035,10 @@ A language someone may use with or at the item, service or place.
 #### JSON-LD example
 
 ```json
-"schema:availableLanguage": [
-  "eng", "deu"
-]
+  "schema:availableLanguage": [
+    "eng",
+    "deu"
+  ]
 ```
 
 ### Sound characteristic
@@ -1044,9 +1050,10 @@ Technical specification relating to the encoding of sound in a resource.
 #### JSON-LD example
 
 ```json
-"bf:soundCharacteristic": [
-  "DD 1.0 Mono"
-]
+  "bf:soundCharacteristic": [
+    "Dolby Digital 5.1",
+    "Stereo 2.0"
+  ]
 ```
 	
 ### Duration
@@ -1058,9 +1065,9 @@ The duration of the item (movie, audio recording, event, etc.) in [ISO 8601 date
 #### JSON-LD example
 
 ```json
-"schema:duration": [ 
-  "PT4M5S" 
-]
+  "schema:duration": [
+    "PT4M5S"
+  ]
 ```
 
 ### File name
@@ -1072,9 +1079,9 @@ The name of the file containing the Resource.
 #### JSON-LD example
 
 ```json
-"ebucore:filename": [
-  "test.jpg"
-]
+  "ebucore:filename": [
+    "test.jpg"
+  ]
 ```
 
 ### MIME type
@@ -1086,9 +1093,9 @@ To specify the Mime type of a Resource.
 #### JSON-LD example
 
 ```json
-"ebucore:hasMimeType": [
-  "image/tiff"
-]
+  "ebucore:hasMimeType": [
+    "image/tiff"
+  ]
 ```
 
 # Namespaces	

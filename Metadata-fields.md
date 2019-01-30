@@ -514,6 +514,7 @@ Keywords
 | date |
 | created |
 | modified |
+| available |
 | issued |
 | valid |
 | dateAccepted |

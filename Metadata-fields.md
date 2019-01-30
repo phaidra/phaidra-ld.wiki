@@ -512,12 +512,13 @@ Keywords
 | Possible predicates |
 | :----- |
 | date |
+| created |
+| modified |
+| issued |
+| valid |
 | dateAccepted |
 | dateCopyrighted |
 | dateSubmitted |
-| issued |
-| modified |
-| valid |
 
 Possible types: [EDTF](https://www.loc.gov/standards/datetime/edtf.html) or edm:TimeSpan
 

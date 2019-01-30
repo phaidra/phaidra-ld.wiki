@@ -511,15 +511,16 @@ Keywords
 
 | Possible predicates |
 | :----- |
-| date |
-| created |
-| modified |
-| available |
-| issued |
-| valid |
-| dateAccepted |
-| dateCopyrighted |
-| dateSubmitted |
+| dcterms:date |
+| dcterms:created |
+| dcterms:modified |
+| dcterms:available |
+| dcterms:issued |
+| dcterms:valid |
+| dcterms:dateAccepted |
+| dcterms:dateCopyrighted |
+| dcterms:dateSubmitted |
+| phaidra:dateAccessioned |
 
 Possible types: [EDTF](https://www.loc.gov/standards/datetime/edtf.html) or edm:TimeSpan
 

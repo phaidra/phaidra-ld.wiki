@@ -311,38 +311,37 @@ rdau:P60193 - article in journal
 #### JSON-LD example
 
 ```json
-"rdau:P60193": [
-  {
-   "@type": "schema:CreativeWork",
-   "skos:prefLabel": [
-     {
-        "@value":"Journal of Clinical Investigation"
-     }
-   ],
-   "bibo:volume": [
-     "1"
-   ],
-   "bibo:issue": [
-     "10"
-   ],
-   "identifiers:issn": [
-     "0021-9738"
-   ],
-   "dcterms:issued": [
-     "2017-05-10"
-   ],
-   "schema:pageStart": [
-     "4387"
-   ],
-   "schema:pageEnd": [
-     "4394"
-   ],
-   "skos:exactMatch": [
-     "http://ld.zdb-services.de/resource/2018375-6"
-   ]
-  }
-],
-
+  "rdau:P60193": [
+    {
+      "@type": "schema:CreativeWork",
+      "skos:prefLabel": [
+        {
+          "@value": "Journal of Clinical Investigation"
+        }
+      ],
+      "bibo:volume": [
+        "1"
+      ],
+      "bibo:issue": [
+        "10"
+      ],
+      "identifiers:issn": [
+        "0021-9738"
+      ],
+      "dcterms:issued": [
+        "2017-05-10"
+      ],
+      "schema:pageStart": [
+        "4387"
+      ],
+      "schema:pageEnd": [
+        "4394"
+      ],
+      "skos:exactMatch": [
+        "http://ld.zdb-services.de/resource/2018375-6"
+      ]
+    }
+  ]
 ```
 
 ### Adaptation of
@@ -354,31 +353,31 @@ Relates a work to a work that has been modified for a purpose, use, or medium ot
 #### JSON-LD example
 
 ```json
-"rdau:P60227": [
- {
-  "@type": "schema:CreativeWork",
-  "dce:title": [
-   {
-    "@type": "bf:Title",
-    "bf:mainTitle": {
-      "@value": "The Third Son",
-      "@language": "eng"
-    }
-   }
-  ],
-  "role:aut": [
+  "rdau:P60227": [
     {
-      "@type": "schema:Person",
-      "schema:givenName": {
-        "@value": "Andrei"
-      },
-      "schema:familyName": {
-        "@value": "Platanov"
-      }
+      "@type": "schema:CreativeWork",
+      "dce:title": [
+        {
+          "@type": "bf:Title",
+          "bf:mainTitle": {
+            "@value": "The Third Son",
+            "@language": "eng"
+          }
+        }
+      ],
+      "role:aut": [
+        {
+          "@type": "schema:Person",
+          "schema:givenName": {
+            "@value": "Andrei"
+          },
+          "schema:familyName": {
+            "@value": "Platanov"
+          }
+        }
+      ]
     }
   ]
- }
-]
 ```
 
 ### Description 
@@ -401,30 +400,30 @@ Information, usually in textual form, on attributes of a resource or some aspect
 #### JSON-LD example
 
 ```json
-"bf:note": [
+  "bf:note": [
     {
       "@type": "bf:Note",
-      "rdfs:label": {
+      "skos:prefLabel": {
         "@value": "This is a description",
         "@language": "deu"
       }
     }
-]
+  ]
 ```
 
 A note may have a type, expressed by class. There are no specific note classes defined within
 BIBFRAME, so the class would be from our own [vocabulary](#description-type-vocabulary). 
 
 ```json
-"bf:note": [
+  "bf:note": [
     {
       "@type": "phaidra:ConditionNote",
       "rdfs:label": {
-         "@value": "Top-left corner damaged by plasma cannon",
-         "@language": "eng"
+        "@value": "Top-left corner damaged by plasma cannon",
+        "@language": "eng"
       }
     }
-]
+  ]
 ```
 
 #### Description
@@ -434,32 +433,34 @@ Classifies the object using a controlled vocabulary.
 #### JSON-LD example
 
 ```json
-"dcterms:subject": [
-  {
-   "@type":"skos:Concept",
-   "skos:prefLabel": [
-     {
-       "@value": "crows",
-       "@language": "eng"
-     },
-     {
-       "@value": "krähen",
-       "@language": "deu"
-     }
-   ],
-   "rdfs:label": [
-     {
-       "@value": "crows--corvids--birds--animals",
-       "@language": "eng"
-     },
-     {
-       "@value": "krähen--rabenvögel--vögel--tiere",
-       "@language": "eng"
-     }
-   ],
-   "skos:exactMatch": "https://gd.eppo.int/taxon/1CORVG"
-  }
-]
+  "dcterms:subject": [
+    {
+      "@type": "skos:Concept",
+      "skos:prefLabel": [
+        {
+          "@value": "crows",
+          "@language": "eng"
+        },
+        {
+          "@value": "krähen",
+          "@language": "deu"
+        }
+      ],
+      "rdfs:label": [
+        {
+          "@value": "crows--corvids--birds--animals",
+          "@language": "eng"
+        },
+        {
+          "@value": "krähen--rabenvögel--vögel--tiere",
+          "@language": "eng"
+        }
+      ],
+      "skos:exactMatch": [
+        "https://gd.eppo.int/taxon/1CORVG"
+      ]
+    }
+  ]
 ```
 
 #### Description
@@ -469,12 +470,12 @@ Creates nested RDF object
 #### JSON-LD example
 
 ```json
-"dcterms:subject": [ 
-  {
-    "@type":"phaidra:Subject",
-    ... can contain all fields, including another complex subject (recursively) ...
-  }
-]
+  "dcterms:subject": [ 
+    {
+      "@type":"phaidra:Subject",
+      ... can contain all fields, including another complex subject (recursively) ...
+    }
+  ]
 ```
 
 ### Keywords
@@ -486,22 +487,22 @@ Keywords
 #### JSON-LD Example
 
 ```json
-"dce:subject": [
-  {
-    "@type": "skos:Concept",
-    "skos:prefLabel": {
-      "@language": "eng",
-      "@value": "barbaricum"
+  "dce:subject": [
+    {
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@language": "eng",
+        "@value": "barbaricum"
+      }
+    },
+    {
+      "@type": "skos:Concept",
+      "skos:prefLabel": {
+        "@language": "eng",
+        "@value": "rome"
+      }
     }
-  },
-  {
-    "@type": "skos:Concept",
-    "skos:prefLabel": {
-      "@language": "eng",
-      "@value": "rome"
-    }
-  }
-]
+  ]
 ```
 
 ### Date
@@ -523,21 +524,26 @@ Possible types: [EDTF](https://www.loc.gov/standards/datetime/edtf.html) or edm:
 #### JSON-LD Example
 
 ```json
-"dcterms:issued": [ "1983" ],
-"dcterms:valid": [ "2004-06/2006-08" ],
-"dcterms:created": [ 
-  "72~",
-  {
-    "@type": "edm:TimeSpan",
-    "skos:prefLabel": [
-      {
-        "@value": "Imperial Roman"
-      }
-    ],
-    "skos:exactMatch": [
-      "http://vocab.getty.edu/aat/300020541"
-    ]
-  }
+  "dcterms:issued": [
+    "1983"
+  ],
+  "dcterms:valid": [
+    "2004-06/2006-08"
+  ],
+  "dcterms:created": [
+    "72~",
+    {
+      "@type": "edm:TimeSpan",
+      "skos:prefLabel": [
+        {
+          "@value": "Imperial Roman"
+        }
+      ],
+      "skos:exactMatch": [
+        "http://vocab.getty.edu/aat/300020541"
+      ]
+    }
+  ]
 ```
 
 ### Temporal coverage
@@ -551,20 +557,20 @@ The temporalCoverage indicates the period that the content applies to, i.e. that
 #### JSON-LD Example
 
 ```json
-"schema:temporalCoverage": [ 
-  "72?",
-  {
-    "@type": "edm:TimeSpan",
-    "skos:prefLabel": [
-      {
-        "@value": "Imperial Roman"
-      }
-    ],
-    "skos:exactMatch": [
-      "http://vocab.getty.edu/aat/300020541"
-    ]
-  }
-]
+  "schema:temporalCoverage": [
+    "72?",
+    {
+      "@type": "edm:TimeSpan",
+      "skos:prefLabel": [
+        {
+          "@value": "Imperial Roman"
+        }
+      ],
+      "skos:exactMatch": [
+        "http://vocab.getty.edu/aat/300020541"
+      ]
+    }
+  ]
 ```
 
 ### Supplementary material
@@ -576,22 +582,26 @@ Material such as an index, bibliography, appendix intended to supplement the pri
 #### JSON-LD example
 
 ```json
-"bf:supplementaryContent": [ 
-  {
-    "@type": "bf:SupplementaryContent",
-    "skos:prefLabel": {
-      "@value": "Interaktive Menü",
-      "@language": "deu"
+  "bf:supplementaryContent": [
+    {
+      "@type": "bf:SupplementaryContent",
+      "skos:prefLabel": [
+        {
+          "@value": "Interaktive Menü",
+          "@language": "deu"
+        }
+      ]
+    },
+    {
+      "@type": "bf:SupplementaryContent",
+      "skos:prefLabel": [
+        {
+          "@value": "Szenenauswahl",
+          "@language": "deu"
+        }
+      ]
     }
-  },
-  {
-    "@type": "bf:SupplementaryContent",
-    "skos:prefLabel": {
-      "@value": "Szenenauswahl",
-      "@language": "deu"
-    }
-  }
-]
+  ]
 ```
 
 ## Rights
@@ -605,7 +615,9 @@ Defines license of the digital object.
 #### JSON-LD example
 
 ```json
-"edm:rights": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  "edm:rights": [
+    "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  ]
 ```
 
 ### Rights statement
@@ -617,12 +629,12 @@ Additional rights statement.
 #### JSON-LD example
 
 ```json
-"dce:rights": [
-  {
-    "@value": "You may find additional information about the copyright status of the Item on the website of the organization that has made the Item available.",
-    "@language": "eng"
-  }
-]
+  "dce:rights": [
+    {
+      "@value": "You may find additional information about the copyright status of the Item on the website of the organization that has made the Item available.",
+      "@language": "eng"
+    }
+  ]
 ```
 
 #### Description
@@ -632,16 +644,18 @@ Describes the funding agency associated with the resource.
 #### JSON-LD example
 
 ```json
-"frapo:hasFundingAgency": [
-  {
-   "@type":"frapo:FundingAgency",
-   "rdfs:label": {
-     "@value": "Austrian Science Fund",
-     "@language": "eng"
-   },
-   "skos:exactMatch": "http://dx.doi.org/10.13039/501100002428"
-  }
-]
+  "frapo:hasFundingAgency": [
+    {
+      "@type": "frapo:FundingAgency",
+      "skos:prefLabel": {
+        "@value": "Austrian Science Fund",
+        "@language": "eng"
+      },
+      "skos:exactMatch": [
+        "http://dx.doi.org/10.13039/501100002428"
+      ]
+    }
+  ]
 ```
 
 ### Project
@@ -653,21 +667,29 @@ Describes the project that is associated with the resource.
 #### JSON-LD example
 
 ```json
-"frapo:isOutputOf": [
-  {
-   "@type":"foaf:Project",
-   "rdfs:label": {
-     "@value": "Vom Vorbild zum Abbild",
-     "@language": "deu"
-   },
-   "rdfs:comment": {
-     "@value": "From Object to Icon is an interdisciplinary research project, conducted at the Institute of Egyptology in cooperation with the research group Multimedia Information Systems at the University of Vienna. It is based on the research that was initiated with the project MeKeTRE.",
-     "@language": "eng"
-   },
-   "foaf:homepage": "http://meketre.org/",
-   "skos:notation": "P25958"
-  }
-]
+  "frapo:isOutputOf": [
+    {
+      "@type": "foaf:Project",
+      "skos:prefLabel": [
+        {
+          "@value": "Vom Vorbild zum Abbild",
+          "@language": "deu"
+        }
+      ],
+      "rdfs:comment": [
+        {
+          "@value": "From Object to Icon is an interdisciplinary research project, conducted at the Institute of Egyptology in cooperation with the research group Multimedia Information Systems at the University of Vienna. It is based on the research that was initiated with the project MeKeTRE.",
+          "@language": "eng"
+        }
+      ],
+      "foaf:homepage": [
+        "http://meketre.org/"
+      ],
+      "skos:notation": [
+        "P25958"
+      ]
+    }
+  ]
 ```
 ### Study plan
 
@@ -678,16 +700,18 @@ Study plan that is associated with the resource.
 #### JSON-LD example
 
 ```json
-"frapo:isOutputOf": [
-  {
-   "@type":"phaidra:StudyPlan",
-   "rdfs:label": {
-     "@value": "LA Musikerziehung LA Physik (ASVS)",
-     "@language": "deu"
-   },
-   "skos:notation": "spl-26-593-288"
-  }
-]
+  "frapo:isOutputOf": [
+    {
+      "@type": "phaidra:StudyPlan",
+      "skos:prefLabel": {
+        "@value": "LA Musikerziehung LA Physik (ASVS)",
+        "@language": "deu"
+      },
+      "skos:notation": [
+        "spl-26-593-288"
+      ]
+    }
+  ]
 ```
 ### Accession number
 
@@ -698,7 +722,9 @@ Use for identification number assigned to a particular donation or acquisition o
 #### JSON-LD example
 
 ```json
-"opaque:cco_accessionNumber": [ "XA1234" ]
+  "opaque:cco_accessionNumber": [
+    "XA1234"
+  ]
 ```
 
 ### Call number / Shelf mark
@@ -710,7 +736,9 @@ Piece identifier, such as a call or other type of number.
 #### JSON-LD example
 
 ```json
-"bf:shelfMark": [ "XA1234" ]
+  "bf:shelfMark": [
+    "XA1234"
+  ]
 ```
 
 ### Physical location
@@ -722,12 +750,12 @@ Location in the holding agency where the item is shelved or stored.
 #### JSON-LD example
 
 ```json
-"bf:physicalLocation": [
-  {
-    "@value": "Some Collection, Some institution",
-    "@language": "eng"
-  }
-]
+  "bf:physicalLocation": [
+    {
+      "@value": "Some Collection, Some institution",
+      "@language": "eng"
+    }
+  ]
 ```
 
 ### Inscription
@@ -745,22 +773,26 @@ TODO component variants
 :exclamation: The text should probably be under vra:text but it does not bring much (?) so I stay with skos:prefLabel
 
 ```json
-"vra:hasInscription": [ 
-  {
-    "@type": "vra:Inscription",
-    "skos:prefLabel": {
-      "@value": "I was here. F.",
-      "@language": "eng"
+  "vra:hasInscription": [
+    {
+      "@type": "vra:Inscription",
+      "skos:prefLabel": [
+        {
+          "@value": "I was here. F.",
+          "@language": "eng"
+        }
+      ]
+    },
+    {
+      "@type": "vra:Inscription",
+      "skos:prefLabel": [
+        {
+          "@value": "Aus dem Nachlass Frh. Heinrich v. Ferstel",
+          "@language": "deu"
+        }
+      ]
     }
-  },
-  {
-    "@type": "vra:Inscription",
-    "skos:prefLabel": {
-      "@value": "Aus dem Nachlass Frh. Heinrich v. Ferstel",
-      "@language": "deu"
-    }
-  }
-]
+  ]
 ```
 
 ### Material
@@ -772,15 +804,17 @@ The substance of which a work or an image is composed.
 #### JSON-LD example
 
 ```json
-"vra:material": [
+  "vra:material": [
     {
       "@type": "vra:Material",
-      "rdfs:label": {
-        "@value": "celluloid",
-        "@language": "deu"
-      }
+      "skos:prefLabel": [
+        {
+          "@value": "celluloid",
+          "@language": "deu"
+        }
+      ]
     }
-]
+  ]
 ```
 
 ### Technique
@@ -795,23 +829,29 @@ TODO component variants
 #### JSON-LD example
 
 ```json
-"vra:hasTechnique": [
+  "vra:hasTechnique": [
     {
       "@type": "vra:Technique",
-      "rdfs:label": {
-        "@value": "mural painting",
-        "@language": "eng"
-      },
-      "skos:exactMatch": "http://vocab.getty.edu/aat/300178677"
+      "skos:prefLabel": [
+        {
+          "@value": "mural painting",
+          "@language": "eng"
+        }
+      ],
+      "skos:exactMatch": [
+        "http://vocab.getty.edu/aat/300178677"
+      ]
     },
     {
       "@type": "vra:Technique",
-      "rdfs:label": {
-        "@value": "in mehreren Schichten aufgebaut",
-        "@language": "deu"
-      }
+      "skos:prefLabel": [
+        {
+          "@value": "in mehreren Schichten aufgebaut",
+          "@language": "deu"
+        }
+      ]
     }
-]
+  ]
 ```
 
 ### Width
@@ -823,11 +863,17 @@ The width of the item.
 #### JSON-LD example
 
 ```json
-"schema:width": {
-  "@type": "schema:QuantitativeValue",
-  "schema:unitCode": "CMT",
-  "schema:value": "10"
-}
+  "schema:width": [
+    {
+      "@type": "schema:QuantitativeValue",
+      "schema:unitCode": [
+        "CMT"
+      ],
+      "schema:value": [
+        "10"
+      ]
+    }
+  ]
 ```
 
 ### Height
@@ -839,11 +885,17 @@ The height of the item.
 #### JSON-LD example
 
 ```json
-"schema:height": {
-  "@type": "schema:QuantitativeValue",
-  "schema:unitCode": "CMT",
-  "schema:value": "10"
-}
+  "schema:height": [
+    {
+      "@type": "schema:QuantitativeValue",
+      "schema:unitCode": [
+        "CMT"
+      ],
+      "schema:value": [
+        "10"
+      ]
+    }
+  ]
 ```
 
 ### Depth
@@ -855,11 +907,17 @@ The depth of the item.
 #### JSON-LD example
 
 ```json
-"schema:depth": {
-  "@type": "schema:QuantitativeValue",
-  "schema:unitCode": "CMT",
-  "schema:value": "10"
-}
+  "schema:depth": [
+    {
+      "@type": "schema:QuantitativeValue",
+      "schema:unitCode": [
+        "CMT"
+      ],
+      "schema:value": [
+        "10"
+      ]
+    }
+  ]
 ```
 
 ### Weight
@@ -871,11 +929,17 @@ The weight of the product or person.
 #### JSON-LD example
 
 ```json
-"schema:weight": {
-  "@type": "schema:QuantitativeValue",
-  "schema:unitCode": "KGM",
-  "schema:value": "10"
-}
+  "schema:weight": [
+    {
+      "@type": "schema:QuantitativeValue",
+      "schema:unitCode": [
+        "KGM"
+      ],
+      "schema:value": [
+        "10"
+      ]
+    }
+  ]
 ```
 
 #### Description
@@ -885,15 +949,17 @@ A statement of any changes in ownership and custody of the resource since its cr
 #### JSON-LD example
 
 ```json
-"dctems:provenance": [
-  {
-    "@type": "dcterms:ProvenanceStatement",
-    "skos:prefLabel": {
-      "@value": "bla bla bla",
-      "@language": "deu"
+  "dctems:provenance": [
+    {
+      "@type": "dcterms:ProvenanceStatement",
+      "skos:prefLabel": [
+        {
+          "@value": "bla bla bla",
+          "@language": "deu"
+        }
+      ]
     }
-  }
-]
+  ]
 ```
 
 #### Description

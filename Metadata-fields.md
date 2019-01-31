@@ -25,7 +25,7 @@
 | [Rights statement](#rights-statement) | dce:rights | |
 | [Funder](#funder) | frapo:hasFundingAgency |  |
 | [Project](#project) | frapo:isOutputOf | "@type":"foaf:Project" |
-| [Study plan](#study-plan) | frapo:isOutputOf | "@type":"phaidra:StudyPlan" |
+| [Study plan](#study-plan) | frapo:isOutputOf | "@type":"aaiso:Programme" |
 | [Contained In](#contained-in) | rdau:P60101 or rdau:P60193 |  |
 | [Adaptation Of](#adaptation-of) | rdau:P60227 |  |
 | [Supplementary material](#supplementary-material) | bf:supplementaryContent |  |
@@ -705,7 +705,7 @@ Study plan that is associated with the resource.
 ```json
   "frapo:isOutputOf": [
     {
-      "@type": "phaidra:StudyPlan",
+      "@type": "aaiso:Programme",
       "skos:prefLabel": {
         "@value": "LA Musikerziehung LA Physik (ASVS)",
         "@language": "deu"

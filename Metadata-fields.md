@@ -425,13 +425,15 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
     }
   ]
 ```
+### Subject
 
 #### Description
 
-Classifies the object using a controlled vocabulary.
+Either points to an external concept (`"@type": "skos:Concept"`) or defines an RDF object describing a particular subject of the digital object ((`"@type": "phaidra:Subject"`)).
 
 #### JSON-LD example
 
+External concept
 ```json
   "dcterms:subject": [
     {
@@ -463,17 +465,13 @@ Classifies the object using a controlled vocabulary.
   ]
 ```
 
-#### Description
-
-Creates nested RDF object
-
-#### JSON-LD example
+Subject metadata
 
 ```json
   "dcterms:subject": [ 
     {
       "@type":"phaidra:Subject",
-      ... can contain all fields, including another complex subject (recursively) ...
+      ... can contain all fields ...
     }
   ]
 ```

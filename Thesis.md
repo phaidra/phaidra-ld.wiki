@@ -51,66 +51,134 @@ Hopla2 meeting 26.11.2018
 ## Container JSON-LD example
 
 ```json
-{ 
+{
   "metadata": {
     "json-ld": {
+      "container": {
         "dce:title": [
-            {
-              "@type": "bf:Title",
-              "bf:mainTitle": [
-                {
-                  "@language": "eng",
-                  "@value": "example title"
-                }
-              ],
-              "bf:subtitle": [
-                {
-                  "@language": "eng",
-                  "@value": "example subtitle"
-                }
-              ]
-            }
+          {
+            "@type": "bf:Title",
+            "bf:mainTitle": [
+              {
+                "@language": "deu",
+                "@value": "titel beispiel"
+              }
+            ],
+            "bf:subtitle": [
+              {
+                "@language": "deu",
+                "@value": "untertitel beispiel"
+              }
+            ]
+          },
+          {
+            "@type": "bf:ParallelTitle",
+            "bf:mainTitle": [
+              {
+                "@language": "eng",
+                "@value": "translated title"
+              }
+            ],
+            "bf:subtitle": [
+              {
+                "@language": "eng",
+                "@value": "translated subtitle"
+              }
+            ]
+          }
         ],
         "role:aut": [
-            {
-              "@type": "schema:Person",
-              "schema:familyName": [
-                {
-                  "@value": "Mustermann"
-                }
-              ],
-              "schema:givenName": [
-                {
-                  "@value": "Erika"
-                }
-              ]
-            }
-        ],
-        !"studienid predicate": [
-          "117400360668619901032018"
-        ],
-        !"org predicate": [
-          !"department ID"
+          {
+            "@type": "schema:Person",
+            "schema:familyName": [
+              {
+                "@value": "mustermann"
+              }
+            ],
+            "schema:givenName": [
+              {
+                "@value": "erika"
+              }
+            ]
+          }
         ],
         "role:adviser": [
-            {
-              "@type": "schema:Person",
-              "schema:familyName": [
-                {
-                  "@value": "Mustermann"
-                }
-              ],
-              "schema:givenName": [
-                {
-                  "@value": "Max"
-                }
-              ]
-            }
+          {
+            "@type": "schema:Person",
+            "schema:familyName": [
+              {
+                "@value": "mustermann"
+              }
+            ],
+            "schema:givenName": [
+              {
+                "@value": "max"
+              }
+            ]
+          }
+        ],
+        "role:coadviser": [
+          {
+            "@type": "schema:Person",
+            "schema:familyName": [
+              {
+                "@value": "mustermann"
+              }
+            ],
+            "schema:givenName": [
+              {
+                "@value": "max"
+              }
+            ]
+          }
+        ],
+        "role:assessor": [
+          {
+            "@type": "schema:Person",
+            "schema:familyName": [
+              {
+                "@value": "mustermann"
+              }
+            ],
+            "schema:givenName": [
+              {
+                "@value": "max"
+              }
+            ]
+          }
+        ],
+        "edm:hasType": [
+          {
+            "@type": "skos:Concept",
+            "skos:prefLabel": [
+              {
+                "@language": "deu",
+                "@value": "Masterarbeit"
+              }
+            ],
+            "skos:exactMatch": [
+              "http://d-nb.info/gnd/1105859770"
+            ]
+          }
+        ],
+        "frapo:isOutputOf": [
+          {
+            "@type": "aaiso:Programme",
+            "skos:prefLabel":[ 
+              {
+                "@value": "LA Musikerziehung LA Physik (ASVS)",
+                "@language": "deu"
+              }
+            ],
+            "skos:notation": [
+              "spl-26-593-288"
+            ]
+          }
         ],
         "bf:note": [
           {
-            !"@type": "bf:Note",
-            "rdfs:label": [
+            "@type": "bf:Summary",
+            "skos:prefLabel": [
               {
                 "@language": "eng",
                 "@value": "example abstract"
@@ -121,43 +189,31 @@ Hopla2 meeting 26.11.2018
         "dce:subject": [
           {
             "@type": "skos:Concept",
-            "rdfs:label": [
+            "skos:prefLabel": [
               {
                 "@language": "eng",
-                "@value": "keyword / testing / tester"
+                "@value": "keyword biologie"
               }
             ]
           }
         ],
         "dcterms:subject": [
-            {
-                "@type": "skos:Concept",
-                "rdfs:label": [
-                    {
-                        "@language": "deu",
-                        "@value": "Metaphysik, Ontologie"
-                    }
-                ],
-                "skos:exactMatch": [
-                    "http://uri.gbv.de/terminology/08.31"
-                ]
-                
-            }
-        ],
-        "dcterms:language": [
-          "deu"
-        ],
-        "dcterms:type": [
-          "http://purl.org/coar/resource_type/c_bdcc"
-        ],
-        "edm:hasType": [
-          "https://vocab.phaidra.org/vocabularies/thesis_type/3" 
-        ],
-        "dcterms:issued": [
-          "2018-10-29"
+          {
+            "@type": "skos:Concept",
+            "skos:prefLabel": [
+              {
+                "@language": "deu",
+                "@value": "Pharmazeutische Biologie"
+              }
+            ],
+            "skos:exactMatch": [
+              "bkl:44.41"
+            ]
+          }
         ]
       }
     }
+  }
 }
 
 ```
@@ -167,130 +223,60 @@ Hopla2 meeting 26.11.2018
 In most of the cases when someone/something asks for PDS metadata this should be automatically merged with the container metadata.
 
 ```json
-{ 
+{
   "metadata": {
     "json-ld": {
-        "dce:title": [
+      "dce:title": [
+        {
+          "@type": "bf:Title",
+          "bf:mainTitle": [
             {
-              "@type": "bf:Title",
-              "bf:mainTitle": [
-                {
-                  "@language": "eng",
-                  "@value": "same as thesis title"
-                }
-              ]
+              "@language": "eng",
+              "@value": "title deckblatt, falls vorhanden"
             }
-        ],
-        "schema:numberOfPages": [
-          "22"
-        ],
-        "ebucore:filename": [
-          "my_thesis.pdf"
-        ],
-        "ebucore:hasMimeType": [
-          "application/pdf"
-        ],
-        "edm:rights": [
-          "http://rightsstatements.org/vocab/InC/1.0/"
-        ]
-      }
+          ],
+          "bf:subtitle": [
+            {
+              "@language": "eng",
+              "@value": "example subtitle"
+            }
+          ]
+        }
+      ],
+      "dcterms:language": [
+        "deu"
+      ],
+      "dcterms:type": [
+        {
+          "@type": "skos:Concept",
+          "rdfs:label": [
+            {
+              "@language": "deu",
+              "@value": "text"
+            }
+          ],
+          "skos:exactMatch": [
+            "http://purl.org/coar/resource_type/c_18cf"
+          ]
+        }
+      ],
+      "dcterms:issued": [
+        "2018-10-29"
+      ],
+      "schema:numberOfPages": [
+        "60"
+      ],
+      "ebucore:filename": [
+        "test.pdf"
+      ],
+      "ebucore:hasMimeType": [
+        "application/pdf"
+      ],
+      "edm:rights": [
+        "http://rightsstatements.org/vocab/InC/1.0/"
+      ]
     }
-}
-
-```
-
-## Member JSON-LD example
-
-```json
-{ 
-  "metadata": {
-    "json-ld": {
-        "dce:title": [
-            {
-              "@type": "bf:Title",
-              "bf:mainTitle": [
-                {
-                  "@language": "eng",
-                  "@value": "example attachment title"
-                }
-              ]
-            }
-        ],
-        "role:aut": [
-            {
-              "@type": "schema:Person",
-              "schema:familyName": [
-                {
-                  "@value": "Mustermann"
-                }
-              ],
-              "schema:givenName": [
-                {
-                  "@value": "Erika"
-                }
-              ]
-            }
-        ],
-        "bf:note": [
-          {
-            "@type": "bf:Note",
-            "rdfs:label": [
-              {
-                "@language": "eng",
-                "@value": "example attachment description"
-              }
-            ]
-          }
-        ],
-        "dce:subject": [
-          {
-            "@type": "skos:Concept",
-            "rdfs:label": [
-              {
-                "@language": "eng",
-                "@value": "keyword / testing / tester"
-              }
-            ]
-          }
-        ],
-        "dcterms:subject": [
-            {
-                "@type": "skos:Concept",
-                "rdfs:label": [
-                    {
-                        "@language": "deu",
-                        "@value": "Mittelalterliche Philosophie"
-                    }
-                ],
-                "skos:exactMatch": [
-                    "http://uri.gbv.de/terminology/08.33"
-                ]
-                
-            }
-        ],
-        "dcterms:language": [
-          "deu"
-        ],
-        "dcterms:type": [
-          "http://purl.org/coar/resource_type/c_8544"
-        ],
-        "dcterms:issued": [
-          "2018-10-29"
-        ],
-        "schema:numberOfPages": [
-          "5"
-        ],
-        "ebucore:filename": [
-          "my_lecture.pdf"
-        ],
-        "ebucore:hasMimeType": [
-          "application/pdf"
-        ],
-        "edm:rights": [
-          "http://rightsstatements.org/vocab/InC/1.0/"
-        ]
-      }
-    }
+  }
 }
 
 ```

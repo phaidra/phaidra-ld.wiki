@@ -13,7 +13,7 @@
 | [Genre](#genre) | edm:hasType | content (eg Comedy) |
 | [Title](#title) | dce:title | |
 | [Language](#language) | dcterms:language |  |
-| [Roles](#roles) | role:`marc/phaidra role code` | |
+| [Roles](#roles) | role:`phaidra role code` | |
 | [Publisher](#publisher) | bf:provisionActivity | |
 | [Description](#description-9) | bf:note | |
 | [Simple subject](#simple-subject) | dcterms:subject | "@type":"skos:Concept" |
@@ -945,6 +945,8 @@ The weight of the product or person.
   ]
 ```
 
+### Provenance
+
 #### Description
 
 A statement of any changes in ownership and custody of the resource since its creation that are significant for its authenticity, integrity, and interpretation. The statement may include a description of any changes successive custodians made to the resource.
@@ -964,6 +966,8 @@ A statement of any changes in ownership and custody of the resource since its cr
     }
   ]
 ```
+
+### Georeference
 
 #### Description
 
@@ -1011,8 +1015,6 @@ TODO component variants
     }
   ]
 ```
-
-## Technical
 
 ### Subtitle language
 

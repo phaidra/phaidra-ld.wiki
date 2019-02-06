@@ -19,7 +19,7 @@
 | [Simple subject](#simple-subject) | dcterms:subject | "@type":"skos:Concept" |
 | [Complex subject](#complex-subject) | dcterms:subject | "@type":"phaidra:Subject" |
 | [Keywords](#keywords) | dce:subject | |
-| [Date](#date) | dcterms:`dcterms date types` / phaidra:dateAccessioned | |
+| [Date](#date) | see [date predicates](#date-predicates) dcterms:`dcterms date types` / phaidra:dateAccessioned | |
 | [Temporal coverage](#temporal-coverage) | dcterms:temporal | |
 | [License](#license) | edm:rights |  |
 | [Rights statement](#rights-statement) | dce:rights | |
@@ -41,7 +41,7 @@
 | [Depth](#depth) | schema:depth |  |
 | [Weight](#weight) | schema:weight |  |
 | [Provenance](#provenance) | dcterms:provenance |  |
-| [Georeference](#georeference) | dcterms:spatial |  |
+| [Georeference](#georeference) | see [spatial predicates](#spatial-predicates) |  |
 | [Available language](#available-language) | schema:availableLanguage |  |
 | [Subtitle language](#subtitle-language) | schema:subtitleLanguage |  |
 | [Sound characteristic](#sound-characteristic) | bf:soundCharacteristic |  |
@@ -509,7 +509,9 @@ Keywords
 
 #### Description
 
-| Possible predicates |
+##### Date predicates
+
+| Date predicates |
 | :----- |
 | dcterms:date |
 | dcterms:created |
@@ -971,7 +973,14 @@ A statement of any changes in ownership and custody of the resource since its cr
 
 #### Description
 
-TODO component variants
+##### Spatial predicates
+
+| Spatial predicates |
+| :----- |
+| dcterms:spatial |
+| vra:placeOfCreation |
+| vra:placeOfRepository |
+| vra:placeOfSite |
 
 #### JSON-LD example
 

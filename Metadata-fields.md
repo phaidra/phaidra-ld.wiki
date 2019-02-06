@@ -19,7 +19,7 @@
 | [Simple subject](#simple-subject) | dcterms:subject | "@type":"skos:Concept" |
 | [Complex subject](#complex-subject) | dcterms:subject | "@type":"phaidra:Subject" |
 | [Keywords](#keywords) | dce:subject | |
-| [Date](#date) | see [date predicates](#date-predicates) dcterms:`dcterms date types` / phaidra:dateAccessioned | |
+| [Date](#date) | see [date predicates](#date-predicates) | |
 | [Temporal coverage](#temporal-coverage) | dcterms:temporal | |
 | [License](#license) | edm:rights |  |
 | [Rights statement](#rights-statement) | dce:rights | |

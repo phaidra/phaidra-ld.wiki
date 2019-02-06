@@ -429,7 +429,7 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
 
 #### Description
 
-Points to an external concept. Has to contain `skos:exactMatch`.
+Points to an external concept (`skos:exactMatch`).
 
 #### JSON-LD example
 

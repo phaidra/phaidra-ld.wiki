@@ -425,15 +425,14 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
     }
   ]
 ```
-### Subject
+### Simple subject
 
 #### Description
 
-Either points to an external concept (`"@type": "skos:Concept"`) or defines an RDF object describing a particular subject of the digital object ((`"@type": "phaidra:Subject"`)).
+Points to an external concept. Has to contain `skos:exactMatch`.
 
 #### JSON-LD example
 
-External concept
 ```json
   "dcterms:subject": [
     {
@@ -465,7 +464,11 @@ External concept
   ]
 ```
 
-Subject metadata
+### Complex Subject
+
+#### Description
+
+Defines an RDF object describing a particular subject of the digital object.
 
 ```json
   "dcterms:subject": [ 

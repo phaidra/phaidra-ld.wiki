@@ -51,7 +51,7 @@
 
 ## Fields
 
-### Resource type
+### Type of resource
 
 #### Description
 

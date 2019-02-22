@@ -246,7 +246,7 @@ a conceptual model which provides a formal structure for describing the implicit
 
 ## JSON-LD syntax: examples from Phaidra data model             
                      
-Learning what it means to define the nature of an object, i.e. categorizing it as being of a specific class of an ontology, was a pivotal step for understanding the modelling in JSON-LD syntax which will be discussed here.
+Learning what defining the nature of an object means, i.e. categorizing it as being of a specific class of an ontology, was a pivotal step for understanding the modelling in JSON-LD syntax which will be discussed here.
 
 As we mentioned above, **JSON-LD** (which stands for _JavaScript Object Notation for Linked Data_) is one of the possible format to encode Linked Data and it is particularly intended to be used in Web-based programming environments.
 We will go through Phaidra's RDF data model in order to explain JSON-LD syntax, but first some preliminary notions (which summarise what can be found here: [16][17][18][19]) are needed.            

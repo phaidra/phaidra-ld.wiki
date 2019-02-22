@@ -268,7 +268,7 @@ We will go through Phaidra's RDF data model in order to explain JSON-LD syntax, 
                                     
 <br />
                                     
-* But predicates are not the only position where we can point to ontologies/vocabularies. In Linked Data it is important to clarify what the things we are modelling in RDF are. So, whereas the semantics of our resources could actually be inferred by the predicates associated with our nodes, making explicit, whenever possible, that we are referring to a specific class of an ontology would rather help data to be really machine-readable and machine-processable. According to JSON syntax, in the subject or object positions this can be done associating a ```@type``` keyword, which tells the application that you are talking about an instance of a specific class explicitly defined in an external ontology [17].      
+* But predicates are not the only position where we can point to ontologies/vocabularies. In Linked Data it is important to clarify what the things we are modelling in RDF are. So, whereas the semantics of our resources could actually be inferred by the predicates associated with our nodes, to make explicit, whenever possible, that we are referring to a specific class of an ontology would rather help data to be really machine-readable and machine-processable. According to JSON syntax, in the subject or object positions this can be done associating a ```@type``` keyword, which tells the application that you are talking about an instance of a specific class explicitly defined in an external ontology [17].      
 Exemplifying, in the figure below we are typing our object as an instance of the class _Concept_ in SKOS vocabulary.
  
 <br />

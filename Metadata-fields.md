@@ -305,8 +305,9 @@ TODO
 
 :question: Should we not use dce:title->bf:Title for the title of the journal?
 
-rdau:P60101 - part of a book 
-rdau:P60193 - article in journal 
+rdau:P60101 (is contained in) - eg. part of a book 
+
+rdau:P60193 (is in series) - eg. article in journal 
 
 #### JSON-LD example
 

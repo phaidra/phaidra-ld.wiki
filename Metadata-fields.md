@@ -303,8 +303,6 @@ Information on awards associated with the described resource.
 
 TODO
 
-:question: Should we not use dce:title->bf:Title for the title of the journal?
-
 rdau:P60101 (is contained in) - eg. part of a book 
 
 rdau:P60193 (is in series) - eg. article in journal 
@@ -312,7 +310,13 @@ rdau:P60193 (is in series) - eg. article in journal
 #### JSON-LD example
 
 ```json
-  "rdau:P60193": [
+"schema:pageStart": [
+  "4387"
+],
+"schema:pageEnd": [
+  "4394"
+], 
+"rdau:P60193": [
     {
       "@type": "schema:CreativeWork",
       "dce:title": [
@@ -335,13 +339,7 @@ rdau:P60193 (is in series) - eg. article in journal
         "0021-9738"
       ],
       "dcterms:issued": [
-        "2017-05-10"
-      ],
-      "schema:pageStart": [
-        "4387"
-      ],
-      "schema:pageEnd": [
-        "4394"
+        "2017-05"
       ],
       "skos:exactMatch": [
         "http://ld.zdb-services.de/resource/2018375-6"

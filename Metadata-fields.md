@@ -315,9 +315,21 @@ rdau:P60193 (is in series) - eg. article in journal
   "rdau:P60193": [
     {
       "@type": "schema:CreativeWork",
-      "skos:prefLabel": [
+      "dce:title": [
         {
-          "@value": "Journal of Clinical Investigation"
+          "@type": "bf:Title",
+          "bf:mainTitle": [
+            {
+              "@value": "This is the main title",
+              "@language": "deu"
+            }
+          ],
+          "bf:subtitle": [
+            {
+              "@value": "This is subtitle",
+              "@language": "deu"
+            }
+          ]
         }
       ],
       "bibo:volume": [

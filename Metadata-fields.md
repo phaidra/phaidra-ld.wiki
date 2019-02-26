@@ -320,14 +320,7 @@ rdau:P60193 (is in series) - eg. article in journal
           "@type": "bf:Title",
           "bf:mainTitle": [
             {
-              "@value": "This is the main title",
-              "@language": "deu"
-            }
-          ],
-          "bf:subtitle": [
-            {
-              "@value": "This is subtitle",
-              "@language": "deu"
+              "@value": "Journal of Clinical Investigation"
             }
           ]
         }

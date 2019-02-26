@@ -303,9 +303,9 @@ Information on awards associated with the described resource.
 
 TODO
 
-rdau:P60101 (is contained in) - eg. part of a book 
+rdau:P60101 (is contained in) - eg. part of a book - "Relates a resource to a larger resource of which a part is a discrete component."
 
-rdau:P60193 (is in series) - eg. article in journal 
+rdau:P60193 (is in series) - eg. article in journal - "Relates a resource to a resource in which a part has been issued; a title of a larger resource appears on a part."
 
 #### JSON-LD example
 

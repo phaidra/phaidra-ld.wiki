@@ -30,6 +30,7 @@
 | [Adaptation Of](#adaptation-of) | rdau:P60227 |  |
 | [Supplementary material](#supplementary-material) | bf:supplementaryContent |  |
 | [Awards](#awards) | bf:awards |  |
+| [Audience](#audience) | dcterms:audience |  |
 | [Accession number](#accession-number) | opaque:cco_accessionNumber |  |
 | [Call number / Shelf mark](#call-number--shelf-mark) | bf:shelfMark |  |
 | [Physical location](#physical-location) | bf:physicalLocation |  |
@@ -291,6 +292,28 @@ Information on awards associated with the described resource.
       {
         "@value": "Karlovy Vary International Film Festival 2002: Special Mention",
         "@language": "eng"
+      } 
+    ]
+  }
+]
+```
+
+### Audience
+
+#### Description
+
+A class of entity for whom the resource is intended or useful. Eg. age restriction.
+
+#### JSON-LD example
+
+```json
+"dcterms:audience": [
+  {
+    "@type": "skos:Concept",
+    "skos:prefLabel": [
+      {
+        "@value": "ab 16 Jahre",
+        "@language": "deu"
       } 
     ]
   }

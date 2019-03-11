@@ -31,6 +31,7 @@
 | [Supplementary material](#supplementary-material) | bf:supplementaryContent |  |
 | [Awards](#awards) | bf:awards |  |
 | [Audience](#audience) | dcterms:audience |  |
+| [Regional encoding](#regional-encoding) | rdau:P60059 | |
 | [Accession number](#accession-number) | opaque:cco_accessionNumber |  |
 | [Call number / Shelf mark](#call-number--shelf-mark) | bf:shelfMark |  |
 | [Physical location](#physical-location) | bf:physicalLocation |  |
@@ -315,6 +316,30 @@ A class of entity for whom the resource is intended or useful. Eg. age restricti
         "@value": "ab 16 Jahre",
         "@language": "deu"
       } 
+    ]
+  }
+]
+```
+
+### Regional encoding
+
+#### Description
+
+Relates a resource to a designation for one or more regions of the world for which a videodisc or video game carrier is encoded, indicating that playback is restricted to a device configured to decode it.
+
+#### JSON-LD example
+
+```json
+"dcterms:audience": [
+  {
+    "@type": "skos:Concept",
+    "skos:prefLabel": [
+      {
+        "@value": "region 1"
+      }
+    ]
+    "skos:exactMatch": [
+       "https://pid.phaidra.org/vocabulary/XXXX-XXXX"
     ]
   }
 ]

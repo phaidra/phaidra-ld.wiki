@@ -337,7 +337,7 @@ Relates a resource to a designation for one or more regions of the world for whi
       {
         "@value": "region 1"
       }
-    ]
+    ],
     "skos:exactMatch": [
        "https://pid.phaidra.org/vocabulary/XXXX-XXXX"
     ]

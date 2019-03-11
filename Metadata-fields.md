@@ -330,7 +330,7 @@ Relates a resource to a designation for one or more regions of the world for whi
 #### JSON-LD example
 
 ```json
-"dcterms:audience": [
+"rdau:P60059": [
   {
     "@type": "skos:Concept",
     "skos:prefLabel": [

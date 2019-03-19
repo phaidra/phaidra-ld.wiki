@@ -17,7 +17,9 @@
 
 [4. JSON-LD syntax: examples from Phaidra data model](#json-ld-syntax-examples-from-phaidra-data-model)     
       
-[5. References](#references) 
+[5. References](#references)   
+    
+[6. Interesting resources](#interesting-resources)
 
 
 ## Contextual framework: what do we mean by _Web of Data_?        
@@ -390,7 +392,13 @@ Now, in JSON-LD syntax:
                                          
 18. Sporny, M., 2012. _What is JSON-LD?_. [video online] Available at: <https://www.youtube.com/watch?v=vioCbTo3C-4>  [Accessed 14 December 2018].                                    
                              
-19. Sporny, M., 2017. _JSON-LD: Core Markup_. [video online] Available at: <https://www.youtube.com/watch?v=UmvWk_TQ30A> [Accessed 14 December 2018].                     
+19. Sporny, M., 2017. _JSON-LD: Core Markup_. [video online] Available at: <https://www.youtube.com/watch?v=UmvWk_TQ30A> [Accessed 14 December 2018].  
+           
+<br /><br />
+         
+## Interesting resources
+
+**GLAM flavoured semantic web list**: https://github.com/ncarboni/GLAM-Semantic-Web                    
                         
               
                  

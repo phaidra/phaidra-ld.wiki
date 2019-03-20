@@ -280,7 +280,7 @@ Exemplifying, in the figure below we are typing our object as an instance of the
 <br /> 
                                                                   
 * In order to be linked and externally referenced, each node in a graph should have an identifier (an IRI), and in JSON-LD context this is accomplished by using the ```@id``` keyword. However, there are cases where we could not be able to uniquely identify a node: in linked data graphs these locally-created pieces of information without an identifier are called _blank nodes_. Whereas in RDF data model blank nodes should have their own _blank nodes identifiers_, JSON-LD syntax allows the use of blank nodes by simply omitting the ```@id``` keyword.    
-In all our examples taken from JSON-LD serialization of Phaidra data model all the nodes miss an ```@id```: they can thus be identified as _blank nodes_.
+In all our examples taken from JSON-LD serialization of Phaidra data model, all the nodes miss an ```@id```: they can thus be identified as _blank nodes_.
 
 <br /><br />   
 
@@ -288,7 +288,7 @@ Now, assume we have digitised an old book about botany published in the 18th cen
                                    
  1. a **string** (called _term_ in JSON-LD grammar):                  
                                         
-We want to say that this book is written in latin. After selected the property _language_ from DCMI Metadata Terms vocabulary as our predicate, we simply need the value of the language ("la") as the object of this statement.   
+We want to say that this book is written in latin. After selecting the property _language_ from DCMI Metadata Terms vocabulary as our predicate, we simply need the value of the language ("la") as the object of this statement.   
 <br />     
 
   ![string_language](https://github.com/phaidra/phaidra-ld/blob/master/doc/img/string_language.jpg)                   

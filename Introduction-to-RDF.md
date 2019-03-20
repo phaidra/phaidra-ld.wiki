@@ -320,7 +320,7 @@ Going back to our real-world example, we want to specify an additional rights st
                                         
  4. an **object** with its own properties (called _node object_ in JSON-LD grammar):           
                             
-It may happen that the object of your statement needs more than a single predicate to be described. This is the case of complex objects that have multiple properties, e.g. a title, which could have sub-fields as a translated title and a subtitle, or a name, with its associated firstname, lastname, VIAF id, role of the contribution to the resource, etc.                            
+It may happen that the object of your statement needs more than a single predicate to be described. This is the case of complex objects that have multiple properties, e.g. a title, which could have sub-fields as a translated title and a subtitle, or a name, with its associated firstname, lastname, VIAF id, etc.                            
                                  
 The _embedding_ is a JSON-LD feature that allows to use an object as value of another object, i.e. to create an object with is own predicates and link it to the subject of your statement. It can be seen as a **nesting**, since it creates a parent-child relationship between the two nodes.                                
 In creating your object within another object you are modelling an object in its own right. As mentioned many times so far, it would be thus useful to make clear the computer what the thing in your domain is.                  

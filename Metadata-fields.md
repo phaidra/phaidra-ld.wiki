@@ -10,7 +10,7 @@
 | Field | Predicate | Note |
 | :---- | :---- | :---- |
 | [Type of resource](#type-of-resource) | dcterms:type | technical (eg audio) |
-| [Object type](#object-type) | edm:hasType | type of described object (eg violin) |
+| [Type of object](#type-of-object) | edm:hasType | type of described object (eg violin) |
 | [Genre](#genre) | schema:genre | content (eg comedy) |
 | [Title](#title) | dce:title | |
 | [Language](#language) | dcterms:language |  |

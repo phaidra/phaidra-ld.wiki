@@ -9,9 +9,9 @@
 
 | Field | Predicate | Note |
 | :---- | :---- | :---- |
-| [Type of resource](#type-of-resource) | dcterms:type | technical (eg Audio) |
-| [Object type](#object-type) | edm:hasType | type of object being described with subject metadata (eg Bridge, Tribe, Violin) |
-| [Genre](#genre) | schema:genre | content (eg Comedy) |
+| [Type of resource](#type-of-resource) | dcterms:type | technical (eg audio) |
+| [Object type](#object-type) | edm:hasType | type of described object (eg violin) |
+| [Genre](#genre) | schema:genre | content (eg comedy) |
 | [Title](#title) | dce:title | |
 | [Language](#language) | dcterms:language |  |
 | [Roles](#roles) | role:`phaidra role code` | |

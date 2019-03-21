@@ -10,7 +10,8 @@
 | Field | Predicate | Note |
 | :---- | :---- | :---- |
 | [Type of resource](#type-of-resource) | dcterms:type | technical (eg Audio) |
-| [Genre](#genre) | edm:hasType | content (eg Comedy) |
+| [Object type](#object-type) | edm:hasType | type of object being described with subject metadata (eg Bridge, Tribe, Violin) |
+| [Genre](#genre) | schema:genre | content (eg Comedy) |
 | [Title](#title) | dce:title | |
 | [Language](#language) | dcterms:language |  |
 | [Roles](#roles) | role:`phaidra role code` | |
@@ -78,7 +79,7 @@ The Resource Type vocabulary defines concepts to identify the genre of a resourc
     }
   ]
 ```
-### Genre
+### Type of object
 
 #### Description
 
@@ -88,6 +89,31 @@ A term or terms that designate a category characterizing a particular style, for
 
 ```json
   "edm:hasType": [
+    {
+      "@type": "skos:Concept",
+      "rdfs:label": [
+        {
+          "@value": "railroad bridge",
+          "@language": "eng"
+        }
+      ],
+      "skos:exactMatch": [
+        "http://vocab.getty.edu/aat/300007893"
+      ]
+    }
+  ]
+```
+
+### Genre
+
+#### Description
+
+Genre of the creative work, broadcast channel or group.
+
+#### JSON-LD example
+
+```json
+  "schema:genre": [
     {
       "@type": "skos:Concept",
       "rdfs:label": [

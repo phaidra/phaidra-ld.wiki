@@ -91,7 +91,7 @@ A term or terms that designate a category characterizing a particular style, for
   "edm:hasType": [
     {
       "@type": "skos:Concept",
-      "rdfs:label": [
+      "skos:prefLabel": [
         {
           "@value": "railroad bridge",
           "@language": "eng"

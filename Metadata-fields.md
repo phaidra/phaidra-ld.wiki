@@ -590,18 +590,19 @@ Keywords
 
 ##### Date predicates
 
-| Date predicates |
-| :----- |
-| dcterms:date |
-| dcterms:created |
-| dcterms:modified |
-| dcterms:available |
-| dcterms:issued |
-| dcterms:valid |
-| dcterms:dateAccepted |
-| dcterms:dateCopyrighted |
-| dcterms:dateSubmitted |
-| phaidra:dateAccessioned |
+| Date predicates | Definition |
+| :----- | :----- |
+| dcterms:date | |
+| dcterms:created | |
+| dcterms:modified | |
+| dcterms:available | |
+| dcterms:issued | |
+| dcterms:valid | |
+| dcterms:dateAccepted | |
+| dcterms:dateCopyrighted | |
+| dcterms:dateSubmitted | |
+| rdau:P60071 | "has date of production": "Relates a resource to a timespan associated with the inscription, fabrication, construction, etc., of an unpublished resource." |
+| phaidra:dateAccessioned | |
 
 Possible types: [EDTF](https://www.loc.gov/standards/datetime/edtf.html) or edm:TimeSpan
 

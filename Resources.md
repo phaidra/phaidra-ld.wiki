@@ -1,20 +1,45 @@
+A list of resources that could be useful during the modelling of the RDF Phaidra Data Model.
+
 * Metadata        
-     * RDF data models in CH digital repositories
+     * RDF Application Profiles   
+     * Usage guidelines
 * Vocabularies
+     * Where to find controlled vocabularies/thesauri
+     * Local vocabulary managers 
+     * Local controlled vocabularies
 * Ontologies
-     *  Ontologies for the organisational structure of corporate bodies
+     * Ontologies for the organisational structure of corporate bodies
 
 
 
 ## Metadata  
   
-### RDF Application Profiles in CH digital repositories     
+### RDF Application Profiles     
      
-* Amherst College Digital Collections: [Draft Amherst College Digital Collections Metadata Profile](https://gitlab.amherst.edu/acdc/acdc-metadata-profile#manuscript)    
-* ARCHE - A Resource Centre for HumanitiEs: [RDF-based schema](https://teiminator.acdh.oeaw.ac.at/services/owl2html.xql?owl=https%3A%2F%2Fraw.githubusercontent.com%2Facdh-oeaw%2Frepo-schema%2Fmaster%2Facdh-schema.owl&format=table) - [Metadata Fields](https://arche.acdh.oeaw.ac.at/browser/formats-filenames-and-metadata#metadata)  
-* Oregon Digital: [Oregon Digital Metadata Dictionary](https://docs.google.com/spreadsheets/d/1umwlp3wqJZjfLMig84IxX2S6qVZWjOdIbzTIxrcTg7o/edit#gid=0)  
-* University of Houston Digital Library: [Metadata Dictionary](https://digital.lib.uh.edu/about/metadata)  
-* UNT (University of North Texas) Digital Library: [Quick-Start Metadata Guide](https://library.unt.edu/digital-projects-unit/metadata/quick-start-guide/) - [Metadata Input Guidelines](https://library.unt.edu/digital-projects-unit/metadata/input-guidelines-descriptive/#metadata-input-guidelines)
+* **Amherst College Digital Collections** - This repository holds over one hundred thousand digitized art works, photographs, manuscripts, books, and other media from the Archives & Special Collections and the library’s Art & Architecture Collection:
+    * [Draft Amherst College Digital Collections Metadata Profile](https://gitlab.amherst.edu/acdc/acdc-metadata-profile#manuscript)    
+* **ARCHE, A Resource Centre for HumanitiEs** - Repository for humanities-related research data and resources for the Austrian community:   
+     * [RDF-based schema](https://teiminator.acdh.oeaw.ac.at/services/owl2html.xql?owl=https%3A%2F%2Fraw.githubusercontent.com%2Facdh-oeaw%2Frepo-schema%2Fmaster%2Facdh-schema.owl&format=table)
+     * [Metadata Fields](https://arche.acdh.oeaw.ac.at/browser/formats-filenames-and-metadata#metadata)  
+* **Oregon Digital** - Collections of the University of Oregon and Oregon State University: they are comprised of unique digitized and born-digital materials including photographs, articles, sheet music, manuscripts, ephemera, and more:
+     * [Oregon Digital Metadata Dictionary](https://docs.google.com/spreadsheets/d/1umwlp3wqJZjfLMig84IxX2S6qVZWjOdIbzTIxrcTg7o/edit#gid=0)  
+* **UH Digital Library** (University of Houston):
+    * [Metadata Dictionary](https://digital.lib.uh.edu/about/metadata)  
+* **reliures.bnf.fr** (Bibliothèque Nationale de France) - Database converted in a Semantic Web framework gathering a selection (200) of French digitised bookbindings:
+    * [Modèle de données RDF](http://reliures.bnf.fr/websemantique)
+* **data.bnf.fr** (Bibliothèque Nationale de France) - Online platform where data coming from different databases (Gallica digital library, BnF general catalogue and BnF Archives & Manuscripts) is re-modelled in RDF (not replacing the existing catalogues but simply providing a “glue” between them): this application basically generates web pages providing standardized information, references and links about authors, works or subjects:
+    * [BnF ontology bnf-onto](https://data.bnf.fr/ontology/bnf-onto/)
+    * [bnf.fr Open Data](https://data.bnf.fr/en/opendata)
+* **BNB Linked Data Platform** (British Library) - A subset of the full British National Bibliography. It includes published books (including monographs published over time), serial publications and new and forthcoming books, representing approximately 3.9 million records:   
+     * [Mapping MARC21 to RDF/XML](http://www.bl.uk/bibliographic/pdfs/mappingmarc2basicrdf.pdf)
+     * [British Library Data Model - Book](http://www.bl.uk/bibliographic/pdfs/bldatamodelbook.pdf9)
+     * [British Library data Model - Serial](http://www.bl.uk/bibliographic/pdfs/bldatamodelserial.pdf)    
+                
+### Usage guidelines   
+      
+* **UNT Digital Library** (University of North Texas):  
+     * [Quick-Start Metadata Guide](https://library.unt.edu/digital-projects-unit/metadata/quick-start-guide/)    
+     * [Metadata Input Guidelines](https://library.unt.edu/digital-projects-unit/metadata/input-guidelines-descriptive/#metadata-input-guidelines)
 
 
 
@@ -25,14 +50,16 @@
 * [BARTOC](https://bartoc.org/) - A database of Knowledge Organization Systems and KOS related Registries, developed by the Basel University Library, Switzerland. BARTOC includes any kind of KOS from any subject area, in any language, any publication format, and any form of accessibility.    
 * [BARTOC Skosmos Browser](https://bartoc-skosmos.unibas.ch/en/) - Provides access to SKOS concepts & vocabularies via BARTOC's SPARQL endpoint.
 
-### Local vocabulary managers in CH digital repositories   
+### Local vocabulary managers   
 
 * [Cedar](https://vocab.lib.uh.edu/en.html) - vocabulary manager based on IqVoc software and used by University of Houston (USA).   
 * [OpaqueNamespace](http://opaquenamespace.org/) - linked data service originally developed for use in [Oregon Digital](https://www.oregondigital.org/catalog/).    
          
 ### Local controlled vocabularies
 
-* [Oregon Digital controlled vocabularies](https://oregondigital.org/controlled_vocabularies)    
+* [Oregon Digital controlled vocabularies](https://oregondigital.org/controlled_vocabularies) - Controlled vocabularies configured in Oregon Digital. 
+* [Vocabularies of the Bibliothèque nationale de France](https://data.bnf.fr/en/en/vocabulary/) - Vocabularies used at the Bibliothèque Nationale de France.
+* [UNT Vocabularies](https://digital2.library.unt.edu/vocabularies/) - Controlled Vocabularies manages vocabularies used by the UNT Libraries digital infrastructure which includes: The UNT Digital Library, The Portal to Texas History, and the Gateway to Oklahoma History.     
         
 
 

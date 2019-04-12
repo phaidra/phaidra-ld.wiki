@@ -11,7 +11,7 @@ A list of resources that could be useful while working on the modelling of the R
      * [Ontologies for the organisational structure of corporate bodies](#ontologies-for-the-organisational-structure-of-corporate-bodies)
 
 
-
+<br />
 
 ## Metadata  
   
@@ -35,13 +35,15 @@ A list of resources that could be useful while working on the modelling of the R
      * [Mapping MARC21 to RDF/XML](http://www.bl.uk/bibliographic/pdfs/mappingmarc2basicrdf.pdf)
      * [British Library Data Model - Book](http://www.bl.uk/bibliographic/pdfs/bldatamodelbook.pdf9)
      * [British Library data Model - Serial](http://www.bl.uk/bibliographic/pdfs/bldatamodelserial.pdf)    
-                
+ 
+              
 ### Usage guidelines   
       
 * **UNT Digital Library** (University of North Texas):  
      * [Quick-Start Metadata Guide](https://library.unt.edu/digital-projects-unit/metadata/quick-start-guide/)    
      * [Metadata Input Guidelines](https://library.unt.edu/digital-projects-unit/metadata/input-guidelines-descriptive/#metadata-input-guidelines)
 
+<br />
 
 
 ## Vocabularies  
@@ -63,7 +65,7 @@ A list of resources that could be useful while working on the modelling of the R
 * [UNT Vocabularies](https://digital2.library.unt.edu/vocabularies/) - Controlled Vocabularies manages vocabularies used by the UNT Libraries digital infrastructure which includes: The UNT Digital Library, The Portal to Texas History, and the Gateway to Oklahoma History.     
         
 
-
+<br />
 
 ## Ontologies  
   

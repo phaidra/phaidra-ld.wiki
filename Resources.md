@@ -5,9 +5,11 @@ A list of resources that could be useful while working on the modelling of the R
      * [User guidelines](#user-guidelines)
 * [Vocabularies](#vocabularies)
      * [Where to find controlled vocabularies/thesauri](#where-to-find-controlled-vocabularies)
+     * [RDA Value Vocabularies](#rda-value-vocabularies)
      * [PBCore Controlled Vocabularies](#pbcore-controlled-vocabularies)
-     * [Local vocabulary managers](#local-vocabulary-managers) 
-     * [Local controlled vocabularies](#local-controlled-vocabularies)
+     * [Local controlled vocabularies in digital repositories](#local-controlled-vocabularies-in-digital-repositories)        
+          * [Local vocabulary managers](#local-vocabulary-managers)         
+          * [Local controlled vocabularies](#local-controlled-vocabularies)           
 * [Ontologies](#ontologies)
      * [Ontologies for the organisational structure of corporate bodies](#ontologies-for-the-organisational-structure-of-corporate-bodies)
 
@@ -53,16 +55,21 @@ A list of resources that could be useful while working on the modelling of the R
      
 * [BARTOC](https://bartoc.org/) - A database of Knowledge Organization Systems and KOS related Registries, developed by the Basel University Library, Switzerland. BARTOC includes any kind of KOS from any subject area, in any language, any publication format, and any form of accessibility.    
 * [BARTOC Skosmos Browser](https://bartoc-skosmos.unibas.ch/en/) - Provides access to SKOS concepts & vocabularies via BARTOC's SPARQL endpoint.
- 
+      
+### RDA Value Vocabularies
+* [RDA Value Vocabularies](http://www.rdaregistry.info/termList/)  
+       
 ### PBCore Controlled Vocabularies
-* [PBCore Controlled Vocabularies](http://pbcore.org/pbcore-controlled-vocabularies)       
-     
-### Local vocabulary managers   
+* [PBCore Controlled Vocabularies](http://pbcore.org/pbcore-controlled-vocabularies)  
+
+### Local controlled vocabularies in digital repositories
+  
+#### Local vocabulary managers   
 
 * [Cedar](https://vocab.lib.uh.edu/en.html) - vocabulary manager based on IqVoc software and used by University of Houston (USA).   
 * [OpaqueNamespace](http://opaquenamespace.org/) - linked data service originally developed for use in [Oregon Digital](https://www.oregondigital.org/catalog/).    
          
-### Local controlled vocabularies
+#### Local controlled vocabularies
 
 * [Oregon Digital controlled vocabularies](https://oregondigital.org/controlled_vocabularies) - Controlled vocabularies configured in Oregon Digital. 
 * [Vocabularies of the Bibliothèque nationale de France](https://data.bnf.fr/en/en/vocabulary/) - Vocabularies used at the Bibliothèque Nationale de France.

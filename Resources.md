@@ -1,4 +1,4 @@
-A list of resources that could be useful during the modelling of the RDF Phaidra Data Model.
+A list of resources that could be useful while working on the modelling of the RDF Phaidra Data Model.
 
 * Metadata        
      * RDF Application Profiles   

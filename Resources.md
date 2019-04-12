@@ -2,7 +2,7 @@ A list of resources that could be useful while working on the modelling of the R
 
 * [Metadata](#metadata)        
      * [RDF Application Profiles](#rdf-application-profiles)  
-     * [Usage guidelines](#usage-guidelines)
+     * [User guidelines](#user-guidelines)
 * [Vocabularies](#vocabularies)
      * [Where to find controlled vocabularies/thesauri](#where-to-find-controlled-vocabularies)
      * [PBCore Controlled Vocabularies](#pbcore-controlled-vocabularies)
@@ -38,7 +38,7 @@ A list of resources that could be useful while working on the modelling of the R
      * [British Library data Model - Serial](http://www.bl.uk/bibliographic/pdfs/bldatamodelserial.pdf)    
  
               
-### Usage guidelines   
+### User guidelines   
       
 * **UNT Digital Library** (University of North Texas):  
      * [Quick-Start Metadata Guide](https://library.unt.edu/digital-projects-unit/metadata/quick-start-guide/)    

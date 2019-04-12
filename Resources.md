@@ -66,8 +66,8 @@ A list of resources that could be useful while working on the modelling of the R
   
 #### Local vocabulary managers   
 
-* [Cedar](https://vocab.lib.uh.edu/en.html) - vocabulary manager based on IqVoc software and used by University of Houston (USA).   
-* [OpaqueNamespace](http://opaquenamespace.org/) - linked data service originally developed for use in [Oregon Digital](https://www.oregondigital.org/catalog/).    
+* [Cedar](https://vocab.lib.uh.edu/en.html) - Vocabulary manager based on IqVoc software and used by University of Houston (USA).   
+* [OpaqueNamespace](http://opaquenamespace.org/) - Linked data service originally developed for use in [Oregon Digital](https://www.oregondigital.org/catalog/).    
          
 #### Local controlled vocabularies
 

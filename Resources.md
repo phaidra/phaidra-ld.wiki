@@ -5,6 +5,7 @@ A list of resources that could be useful while working on the modelling of the R
      * [Usage guidelines](#usage-guidelines)
 * [Vocabularies](#vocabularies)
      * [Where to find controlled vocabularies/thesauri](#where-to-find-controlled-vocabularies)
+     * [PBCore Controlled Vocabularies](#pbcore-controlled-vocabularies)
      * [Local vocabulary managers](#local-vocabulary-managers) 
      * [Local controlled vocabularies](#local-controlled-vocabularies)
 * [Ontologies](#ontologies)
@@ -52,7 +53,10 @@ A list of resources that could be useful while working on the modelling of the R
      
 * [BARTOC](https://bartoc.org/) - A database of Knowledge Organization Systems and KOS related Registries, developed by the Basel University Library, Switzerland. BARTOC includes any kind of KOS from any subject area, in any language, any publication format, and any form of accessibility.    
 * [BARTOC Skosmos Browser](https://bartoc-skosmos.unibas.ch/en/) - Provides access to SKOS concepts & vocabularies via BARTOC's SPARQL endpoint.
-
+ 
+### PBCore Controlled Vocabularies
+* [PBCore Controlled Vocabularies](http://pbcore.org/pbcore-controlled-vocabularies)       
+     
 ### Local vocabulary managers   
 
 * [Cedar](https://vocab.lib.uh.edu/en.html) - vocabulary manager based on IqVoc software and used by University of Houston (USA).   

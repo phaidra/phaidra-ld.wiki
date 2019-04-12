@@ -1,14 +1,15 @@
 A list of resources that could be useful while working on the modelling of the RDF Phaidra Data Model.
 
-* Metadata        
-     * RDF Application Profiles   
-     * Usage guidelines
-* Vocabularies
-     * Where to find controlled vocabularies/thesauri
-     * Local vocabulary managers 
-     * Local controlled vocabularies
-* Ontologies
-     * Ontologies for the organisational structure of corporate bodies
+* [Metadata](#metadata)        
+     * [RDF Application Profiles](#rdf-application-profiles)  
+     * [Usage guidelines](#usage-guidelines)
+* [Vocabularies](#vocabularies)
+     * [Where to find controlled vocabularies/thesauri](#where-to-find-controlled-vocabularies)
+     * [Local vocabulary managers](#local-vocabulary-managers) 
+     * [Local controlled vocabularies](#local-controlled-vocabularies)
+* [Ontologies](#ontologies)
+     * [Ontologies for the organisational structure of corporate bodies](#ontologies-for-the-organisational-structure-of-corporate-bodies)
+
 
 
 

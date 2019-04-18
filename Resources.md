@@ -5,6 +5,7 @@ A list of resources that could be useful while working on the modelling of the R
      * [User guidelines](#user-guidelines)
 * [Vocabularies](#vocabularies)
      * [Where to find controlled vocabularies/thesauri](#where-to-find-controlled-vocabularies)
+     * [Criteria for selecting vocabularies for reuse or defining new terms](#criteria-for-selecting-vocabularies-for-reuse-or-defining-new-terms)
      * [RDA Value Vocabularies](#rda-value-vocabularies)
      * [PBCore Controlled Vocabularies](#pbcore-controlled-vocabularies)
      * [Local controlled vocabularies in digital repositories](#local-controlled-vocabularies-in-digital-repositories)        
@@ -59,6 +60,11 @@ A list of resources that could be useful while working on the modelling of the R
 * [BARTOC](https://bartoc.org/) - A database of Knowledge Organization Systems and KOS related Registries, developed by the Basel University Library, Switzerland. BARTOC includes any kind of KOS from any subject area, in any language, any publication format, and any form of accessibility.    
 * [BARTOC Skosmos Browser](https://bartoc-skosmos.unibas.ch/en/) - Provides access to SKOS concepts & vocabularies via BARTOC's SPARQL endpoint.
       
+### Criteria for selecting vocabularies for reuse or defining new terms    
+    
+* [Selecting vocabularies](http://linkeddatabook.com/editions/1.0/#htoc54)   
+* [Defining terms](http://linkeddatabook.com/editions/1.0/#htoc55)  
+            
 ### RDA Value Vocabularies
 * [RDA Value Vocabularies](http://www.rdaregistry.info/termList/)  
        

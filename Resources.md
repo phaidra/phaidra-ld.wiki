@@ -8,7 +8,7 @@ A list of resources that could be useful while working on the modelling of the R
      * [Criteria for selecting vocabularies for reuse or defining new terms](#criteria-for-selecting-vocabularies-for-reuse-or-defining-new-terms)
      * [RDA Value Vocabularies](#rda-value-vocabularies)
      * [PBCore Controlled Vocabularies](#pbcore-controlled-vocabularies)
-     * [Local controlled vocabularies in digital repositories](#local-controlled-vocabularies-in-digital-repositories)        
+     * [Local controlled vocabularies in digital repositories context](#local-controlled-vocabularies-in-digital-repositories-context)        
           * [Local vocabulary managers](#local-vocabulary-managers)         
           * [Local controlled vocabularies](#local-controlled-vocabularies)           
 * [Ontologies](#ontologies)
@@ -71,13 +71,14 @@ A list of resources that could be useful while working on the modelling of the R
 ### PBCore Controlled Vocabularies
 * [PBCore Controlled Vocabularies](http://pbcore.org/pbcore-controlled-vocabularies)  
 
-### Local controlled vocabularies in digital repositories
+### Local controlled vocabularies in digital repositories context
   
 #### Local vocabulary managers   
 
 * [Cedar](https://vocab.lib.uh.edu/en.html) - Vocabulary manager based on IqVoc software and used by University of Houston (USA).   
 * [OpaqueNamespace](http://opaquenamespace.org/) - Linked data service originally developed for use in [Oregon Digital](https://www.oregondigital.org/catalog/).
-* [AGROVOC](http://aims.fao.org/standards/agrovoc/functionalities/search) - Multilingual thesaurus, based on SKOSMOS, covering all areas of interest of the Food and Agriculture Organization (FAO) of the United Nations.    
+* [AGROVOC](http://aims.fao.org/standards/agrovoc/functionalities/search) - Multilingual thesaurus, based on SKOSMOS, covering all areas of interest of the Food and Agriculture Organization (FAO) of the United Nations.
+* [Finto](http://finto.fi/en/) - Finnish service for the publication and utilization of vocabularies, ontologies and classifications.    
          
 #### Local controlled vocabularies
 

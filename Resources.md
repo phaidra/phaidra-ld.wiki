@@ -76,7 +76,8 @@ A list of resources that could be useful while working on the modelling of the R
 #### Local vocabulary managers   
 
 * [Cedar](https://vocab.lib.uh.edu/en.html) - Vocabulary manager based on IqVoc software and used by University of Houston (USA).   
-* [OpaqueNamespace](http://opaquenamespace.org/) - Linked data service originally developed for use in [Oregon Digital](https://www.oregondigital.org/catalog/).    
+* [OpaqueNamespace](http://opaquenamespace.org/) - Linked data service originally developed for use in [Oregon Digital](https://www.oregondigital.org/catalog/).
+* [AGROVOC](http://aims.fao.org/standards/agrovoc/functionalities/search) - Multilingual thesaurus, based on SKOSMOS, covering all areas of interest of the Food and Agriculture Organization (FAO) of the United Nations.    
          
 #### Local controlled vocabularies
 

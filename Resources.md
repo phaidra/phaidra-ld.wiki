@@ -10,7 +10,8 @@ A list of resources that could be useful while working on the modelling of the R
      * [PBCore Controlled Vocabularies](#pbcore-controlled-vocabularies)
      * [Local controlled vocabularies in digital repositories context](#local-controlled-vocabularies-in-digital-repositories-context)        
           * [Local vocabulary managers](#local-vocabulary-managers)         
-          * [Local controlled vocabularies](#local-controlled-vocabularies)           
+          * [Local controlled vocabularies](#local-controlled-vocabularies)   
+     * [List wiki SKOS Datasets](#list-wiki-skos-datasets)      
 * [Ontologies](#ontologies)
      * [Ontologies for the organisational structure of corporate bodies](#ontologies-for-the-organisational-structure-of-corporate-bodies)
 
@@ -89,6 +90,8 @@ A list of resources that could be useful while working on the modelling of the R
 * [UNT Vocabularies](https://digital2.library.unt.edu/vocabularies/) - Controlled Vocabularies manages vocabularies used by the UNT Libraries digital infrastructure which includes: The UNT Digital Library, The Portal to Texas History, and the Gateway to Oklahoma History.   
 * [ACDH Vocabularies](https://vocabs.acdh.oeaw.ac.at/en/) - see for example [Iron-Age-Danube Thesaurus](https://vocabs.acdh.oeaw.ac.at/iad_thesaurus/en/), [travel!digital Thesaurus](https://vocabs.acdh.oeaw.ac.at/traveldigital_thesaurus/en/), [ARCHE Resource Type Category](https://vocabs.acdh.oeaw.ac.at/arche_category/en/)
         
+### [List wiki SKOS Datasets](https://www.w3.org/2001/sw/wiki/SKOS/Datasets)
+
 
 <br />
 

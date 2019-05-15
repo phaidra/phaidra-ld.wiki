@@ -59,7 +59,8 @@ A list of resources that could be useful while working on the modelling of the R
 ### Where to find controlled vocabularies/thesauri     
      
 * [BARTOC](https://bartoc.org/) - A database of Knowledge Organization Systems and KOS related Registries, developed by the Basel University Library, Switzerland. BARTOC includes any kind of KOS from any subject area, in any language, any publication format, and any form of accessibility.    
-* [BARTOC Skosmos Browser](https://bartoc-skosmos.unibas.ch/en/) - Provides access to SKOS concepts & vocabularies via BARTOC's SPARQL endpoint.
+* [BARTOC Skosmos Browser](https://bartoc-skosmos.unibas.ch/en/) - It provides access to SKOS concepts & vocabularies via BARTOC's SPARQL endpoint.
+* [Open Metadata Registry](http://metadataregistry.org/vocabulary/list.html) - It provides services to developers and consumers of controlled vocabularies and is one of the first production deployments of the RDF-based Semantic Web Community's SKOS.
       
 ### Criteria for selecting vocabularies for reuse or defining new terms    
     

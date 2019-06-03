@@ -777,6 +777,7 @@ Describes the project that is associated with the resource.
     }
   ]
 ```
+
 ### Study plan
 
 #### Description
@@ -799,6 +800,30 @@ Study plan that is associated with the resource.
     }
   ]
 ```
+
+### Associated with
+
+#### Description
+
+Relates a resource to an agent other than a creator, custodian, owner, producer, publisher, distributor, or manufacturer associated with a resource.
+
+#### JSON-LD example
+
+```json
+  "rdau:P60374": [
+    {
+      "@type": "aaiso:Faculty",
+      "skos:prefLabel": {
+        "@value": "Fakultät für Informatik",
+        "@language": "deu"
+      },
+      "skos:exactMatch": [
+        "https://pid.phaidra.org/univie-org/EXAM-PLE1"
+      ]
+    }
+  ]
+```
+
 ### Accession number
 
 #### Description

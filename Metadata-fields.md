@@ -27,6 +27,7 @@
 | [Funder](#funder) | frapo:hasFundingAgency |  |
 | [Project](#project) | frapo:isOutputOf | "@type":"foaf:Project" |
 | [Study plan](#study-plan) | frapo:isOutputOf | "@type":"aaiso:Programme" |
+| [Associated with](#associated-with) | rdau:P60374 |  |
 | [Contained In](#contained-in) | rdau:P60101 or rdau:P60193 |  |
 | [Adaptation Of](#adaptation-of) | rdau:P60227 |  |
 | [Supplementary material](#supplementary-material) | bf:supplementaryContent |  |

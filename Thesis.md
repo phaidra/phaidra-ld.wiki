@@ -12,6 +12,7 @@
 | title_deckblatt | dce:title | use as mainMember title if available |
 | creator | role:aut (Author/AutorIn) | firstname/lastname ? |
 | studienid | frapo:isOutputOf | skos:notation: spl-26-593-412 |
+| fakultaet | 
 | keywords | dce:subject | in language of `lang` |
 | keywords_eng | dce:subject |
 | abstract | bf:note | in language of `lang` `"@type": "bf:Summary"` |
@@ -157,7 +158,21 @@ Hopla2 meeting 26.11.2018
               }
             ],
             "skos:exactMatch": [
-              "http://d-nb.info/gnd/1105859770"
+              "https://pid.phaidra.org/vocabulary/P2YP-BMND"
+            ]
+          }
+        ],
+        "rdau:P60374": [
+          {
+            "@type": "aaiso:Faculty",
+            "skos:prefLabel": [
+              {
+                "@value": "Fakultät für Informatik",
+                "@language": "deu"
+              }
+            ],
+            "skos:exactMatch": [
+              "https://pid.phaidra.org/univie-org/WWYA-96YK"
             ]
           }
         ],

@@ -790,10 +790,12 @@ Study plan that is associated with the resource.
   "frapo:isOutputOf": [
     {
       "@type": "aaiso:Programme",
-      "skos:prefLabel": {
-        "@value": "LA Musikerziehung LA Physik (ASVS)",
-        "@language": "deu"
-      },
+      "skos:prefLabel": [
+        {
+          "@value": "LA Musikerziehung LA Physik (ASVS)",
+          "@language": "deu"
+        }
+      ],
       "skos:notation": [
         "spl-26-593-288"
       ]
@@ -813,12 +815,14 @@ Relates a resource to an agent other than a creator, custodian, owner, producer,
   "rdau:P60374": [
     {
       "@type": "aaiso:Faculty",
-      "skos:prefLabel": {
-        "@value": "Fakultät für Informatik",
-        "@language": "deu"
-      },
+      "skos:prefLabel": [
+        {
+          "@value": "Fakultät für Informatik",
+          "@language": "deu"
+        }
+      ],
       "skos:exactMatch": [
-        "https://pid.phaidra.org/univie-org/EXAM-PLE1"
+        "https://pid.phaidra.org/univie-org/WWYA-96YK"
       ]
     }
   ]

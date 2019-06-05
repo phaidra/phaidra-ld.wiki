@@ -28,7 +28,7 @@
 | [Funder](#funder) | frapo:hasFundingAgency |  |
 | [Project](#project) | frapo:isOutputOf | "@type":"foaf:Project" |
 | [Study plan](#study-plan) | frapo:isOutputOf | "@type":"aaiso:Programme" |
-| [Associated with](#associated-with) | rdau:P60374 |  |
+| [Associated with](#associated-with) | rdax:P00009 |  |
 | [Contained In](#contained-in) | rdau:P60101 or rdau:P60193 |  |
 | [Adaptation Of](#adaptation-of) | rdau:P60227 |  |
 | [Supplementary material](#supplementary-material) | bf:supplementaryContent |  |
@@ -834,7 +834,7 @@ Relates a resource to an agent other than a creator, custodian, owner, producer,
 #### JSON-LD example
 
 ```json
-  "rdau:P60374": [
+  "rdax:P00009": [
     {
       "@type": "aaiso:Faculty",
       "skos:prefLabel": [

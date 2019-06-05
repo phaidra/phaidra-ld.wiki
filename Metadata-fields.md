@@ -49,7 +49,7 @@
 | [Georeference](#georeference) | see [spatial predicates](#spatial-predicates) |  |
 | [Available language](#available-language) | schema:availableLanguage |  |
 | [Subtitle language](#subtitle-language) | schema:subtitleLanguage |  |
-| [Sound characteristic](#sound-characteristic) | bf:soundCharacteristic |  |
+| [Format](#format) | dce:format |  |
 | [Duration](#duration) | schema:duration |  |
 | [File name](#file-name) | ebucore:filename |  |
 | [MIME type](#mime-type) | ebucore:hasMimeType |  |
@@ -1199,16 +1199,16 @@ A language someone may use with or at the item, service or place.
   ]
 ```
 
-### Sound characteristic
+### Format
 
 #### Description
 
-Technical specification relating to the encoding of sound in a resource.
+Technical specification relating to the encoding of a resource.
 
 #### JSON-LD example
 
 ```json
-  "bf:soundCharacteristic": [
+  "dce:format": [
     "Dolby Digital 5.1",
     "Stereo 2.0"
   ]

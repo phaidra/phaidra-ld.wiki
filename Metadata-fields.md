@@ -519,7 +519,7 @@ Table of contents of the described resource.
     {
       "@type": "bf:TableOfContents",
       "skos:prefLabel": {
-        "@value": "Chapter 1\nChapter 2",
+        "@value": "Chapter 1\\nChapter 2",
         "@language": "eng"
       }
     }

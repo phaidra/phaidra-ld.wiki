@@ -12,7 +12,7 @@
 | title_deckblatt | dce:title | use as mainMember title if available |
 | creator | role:aut (Author/AutorIn) | firstname/lastname ? |
 | studienid | frapo:isOutputOf | skos:notation: spl-26-593-412 |
-| fakultaet | rdau:P60374 | |
+| fakultaet | rdax:P00009 | |
 | keywords | dce:subject | in language of `lang` |
 | keywords_eng | dce:subject |
 | abstract | bf:note | in language of `lang` `"@type": "bf:Summary"` |
@@ -162,7 +162,7 @@ Hopla2 meeting 26.11.2018
             ]
           }
         ],
-        "rdau:P60374": [
+        "rdax:P00009": [
           {
             "@type": "aaiso:Faculty",
             "skos:prefLabel": [

@@ -16,7 +16,8 @@
 | [Language](#language) | dcterms:language |  |
 | [Roles](#roles) | role:`phaidra role code` | |
 | [Publisher](#publisher) | bf:provisionActivity | |
-| [Description](#description-12) | bf:note | |
+| [Description](#description-12) | bf:note | see [description type vocabulary](#description-type-vocabulary) |
+| [Table of contents](#table-of-contents) | bf:TableOfContents | "@type": "bf:TableOfContents" |
 | [Simple subject](#simple-subject) | dcterms:subject | "@type":"skos:Concept" |
 | [Complex subject](#complex-subject) | dcterms:subject | "@type":"phaidra:Subject" |
 | [Keywords](#keywords) | dce:subject | |
@@ -504,6 +505,27 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
     }
   ]
 ```
+
+### Table Of Contents 
+
+#### Description
+
+Table of contents of the described resource.
+
+#### JSON-LD example
+
+```json
+  "bf:tableOfContents": [
+    {
+      "@type": "bf:TableOfContents",
+      "skos:prefLabel": {
+        "@value": "Chapter 1\nChapter 2",
+        "@language": "eng"
+      }
+    }
+  ]
+```
+
 ### Simple subject
 
 #### Description

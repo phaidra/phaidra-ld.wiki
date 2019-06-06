@@ -1314,6 +1314,7 @@ To specify the Mime type of a Resource.
 | Standard Identifiers Scheme | identifiers | http://id.loc.gov/vocabulary/identifiers |
 | The Funding, Research Administration and Projects Ontology | frapo | http://purl.org/cerif/frapo |
 | EBUCore - the Dublin Core for media | ebucore | http://www.ebu.ch/metadata/ontologies/ebucore/ebucore |
+| Academic Institution Internal Structure Ontology | aiiso | http://purl.org/vocab/aiiso/schema# |
 
 # Resources
 * [Samvera MODS to RDF Working Group: MODS to RDF Mapping Recommendations](https://goo.gl/SGCfev)

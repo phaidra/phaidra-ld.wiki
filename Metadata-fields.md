@@ -829,7 +829,7 @@ Study plan that is associated with the resource.
 
 #### Description
 
-Relates a resource to an agent other than a creator, custodian, owner, producer, publisher, distributor, or manufacturer associated with a resource.
+Relates an RDA entity to a corporate body who is associated with an entity.
 
 #### JSON-LD example
 

@@ -837,7 +837,7 @@ Relates an RDA entity to a corporate body who is associated with an entity.
 ```json
   "rdax:P00009": [
     {
-      "@type": "aaiso:Faculty",
+      "@type": "aiiso:Faculty",
       "skos:prefLabel": [
         {
           "@value": "Fakultät für Informatik",

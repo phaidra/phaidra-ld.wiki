@@ -50,6 +50,7 @@
 | [Available language](#available-language) | schema:availableLanguage |  |
 | [Subtitle language](#subtitle-language) | schema:subtitleLanguage |  |
 | [Format](#format) | dce:format |  |
+| [Carrier type](#carrier-type) | rdau:P60048 | |
 | [Duration](#duration) | schema:duration |  |
 | [File name](#file-name) | ebucore:filename |  |
 | [MIME type](#mime-type) | ebucore:hasMimeType |  |
@@ -1211,6 +1212,35 @@ Technical specification relating to the encoding of a resource.
   "dce:format": [
     "Dolby Digital 5.1",
     "Stereo 2.0"
+  ]
+```
+
+### Carrier type
+
+#### Description
+
+Relates a resource to a categorization reflecting a format of a storage medium and housing of a carrier in combination with a type of intermediation device required to view, play, run, etc., the content of a resource.
+
+#### JSON-LD example
+
+```json
+  "rdau:P60048": [
+    {
+      "@type": "skos:Concept",
+      "skos:prefLabel": [
+        {
+          "@value": "tape",
+          "@language": "eng"
+        },
+        {
+          "@value": "Tonband",
+          "@language": "deu"
+        }
+      ],
+      "skos:exactMatch": [
+        https://vocab.phaidra.org/vocabulary/X627-FCV9
+      ]
+    }
   ]
 ```
 	

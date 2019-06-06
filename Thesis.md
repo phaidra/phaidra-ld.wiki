@@ -178,7 +178,7 @@ Hopla2 meeting 26.11.2018
         ],
         "frapo:isOutputOf": [
           {
-            "@type": "aaiso:Programme",
+            "@type": "aiiso:Programme",
             "skos:prefLabel":[ 
               {
                 "@value": "LA Musikerziehung LA Physik (ASVS)",

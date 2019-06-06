@@ -164,7 +164,7 @@ Hopla2 meeting 26.11.2018
         ],
         "rdax:P00009": [
           {
-            "@type": "aaiso:Faculty",
+            "@type": "aiiso:Faculty",
             "skos:prefLabel": [
               {
                 "@value": "Fakultät für Informatik",

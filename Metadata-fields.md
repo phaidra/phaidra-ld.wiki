@@ -443,9 +443,39 @@ The citations characterized may be either direct and explicit (as in the referen
 
 ```json
 "cito:cites": [
-  "https://phaidra.univie.ac.at/o:359991",
-  "doi:10.5281/zenodo.579874",
-  "hdl:11353/10.438701"
+  {
+    "@type": "rdfs:Resource",
+    "skos:prefLabel": [
+      {
+        "@value": "Plakat Phaidra: Phaidra – digitale Bestände effizient aufbewahren"
+      }
+    ],
+    "skos:exactMatch": [
+       "https://phaidra.univie.ac.at/o:359991"
+    ]
+  },
+  {
+    "@type": "rdfs:Resource",
+    "skos:prefLabel": [
+      {
+        "@value": "Kopacsi, Sandor. (2017, May). COAR Resource Type Vocabulary in the Classification Server of Phaidra. Zenodo."
+      }
+    ],
+    "skos:exactMatch": [
+       "doi:10.5281/zenodo.579874"
+    ]
+  },
+  {
+    "@type": "rdfs:Resource",
+    "skos:prefLabel": [
+      {
+        "@value": "Phaidra Folder"
+      }
+    ],
+    "skos:exactMatch": [
+       "hdl:11353/10.438701"
+    ]
+  }
 ]
 ```
 

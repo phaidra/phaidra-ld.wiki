@@ -434,7 +434,7 @@ The citations characterized may be either direct and explicit (as in the referen
 
 ##### Citation predicates
 
-| Spatial predicates |
+| Citation predicates |
 | :----- |
 | cito:cites |
 | cito:isCitedBy |

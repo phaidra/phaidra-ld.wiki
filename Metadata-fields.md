@@ -447,7 +447,8 @@ The citations characterized may be either direct and explicit (as in the referen
     "@type": "rdfs:Resource",
     "skos:prefLabel": [
       {
-        "@value": "Plakat Phaidra: Phaidra – digitale Bestände effizient aufbewahren"
+        "@value": "Plakat Phaidra: Phaidra – digitale Bestände effizient aufbewahren",
+        "@language": "deu"
       }
     ],
     "skos:exactMatch": [
@@ -459,6 +460,7 @@ The citations characterized may be either direct and explicit (as in the referen
     "skos:prefLabel": [
       {
         "@value": "Kopacsi, Sandor. (2017, May). COAR Resource Type Vocabulary in the Classification Server of Phaidra. Zenodo."
+        "@language": "eng"
       }
     ],
     "skos:exactMatch": [

@@ -30,6 +30,7 @@
 | [Study plan](#study-plan) | frapo:isOutputOf | "@type":"aaiso:Programme" |
 | [Associated with](#associated-with) | rdax:P00009 |  |
 | [Contained In](#contained-in) | rdau:P60101 or rdau:P60193 |  |
+| [Citation](#citation) | see [citation predicates](#citation-predicates) |  |
 | [Adaptation Of](#adaptation-of) | rdau:P60227 |  |
 | [Supplementary material](#supplementary-material) | bf:supplementaryContent |  |
 | [Awards](#awards) | bf:awards |  |
@@ -423,6 +424,29 @@ rdau:P60193 (is in series) - eg. article in journal - "Relates a resource to a r
       ]
     }
   ]
+```
+
+### Citation
+
+#### Description
+
+The citations characterized may be either direct and explicit (as in the reference list of a journal article), indirect (e.g. a citation to a more recent paper by the same research group on the same topic), or implicit (e.g. as in artistic quotations or parodies, or in cases of plagiarism).
+
+##### Citation predicates
+
+| Spatial predicates |
+| :----- |
+| cito:cites |
+| cito:isCitedBy |
+
+#### JSON-LD example
+
+```json
+"cito:cites": [
+  "https://phaidra.univie.ac.at/o:359991",
+  "doi:10.5281/zenodo.579874",
+  "hdl:11353/10.438701"
+]
 ```
 
 ### Adaptation of
@@ -1315,6 +1339,7 @@ To specify the Mime type of a Resource.
 | The Funding, Research Administration and Projects Ontology | frapo | http://purl.org/cerif/frapo |
 | EBUCore - the Dublin Core for media | ebucore | http://www.ebu.ch/metadata/ontologies/ebucore/ebucore |
 | Academic Institution Internal Structure Ontology | aiiso | http://purl.org/vocab/aiiso/schema# |
+| CiTO, the Citation Typing Ontology | cito | http://purl.org/spar/cito/ |
 
 # Resources
 * [Samvera MODS to RDF Working Group: MODS to RDF Mapping Recommendations](https://goo.gl/SGCfev)

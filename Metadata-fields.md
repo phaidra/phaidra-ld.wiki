@@ -459,7 +459,7 @@ The citations characterized may be either direct and explicit (as in the referen
     "@type": "rdfs:Resource",
     "skos:prefLabel": [
       {
-        "@value": "Kopacsi, Sandor. (2017, May). COAR Resource Type Vocabulary in the Classification Server of Phaidra. Zenodo."
+        "@value": "Kopacsi, Sandor. (2017, May). COAR Resource Type Vocabulary in the Classification Server of Phaidra. Zenodo.",
         "@language": "eng"
       }
     ],

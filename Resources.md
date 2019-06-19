@@ -25,7 +25,7 @@ A list of resources that could be useful while working on the modelling of the R
 * **Amherst College Digital Collections** - This repository holds over one hundred thousand digitized art works, photographs, manuscripts, books, and other media from the Archives & Special Collections and the library’s Art & Architecture Collection:
     * [Draft Amherst College Digital Collections Metadata Profile](https://gitlab.amherst.edu/acdc/acdc-metadata-profile#manuscript)    
 * **ARCHE, A Resource Centre for HumanitiEs** (ACDH-OeAW) - Repository for humanities-related **research data** and resources for the Austrian community:   
-     * [RDF-based schema](https://teiminator.acdh.oeaw.ac.at/services/owl2html.xql?owl=https%3A%2F%2Fraw.githubusercontent.com%2Facdh-oeaw%2Frepo-schema%2Fmaster%2Facdh-schema.owl&format=table)
+     * RDF-based schema: [schema](https://teiminator.acdh.oeaw.ac.at/services/owl2html.xql?owl=https%3A%2F%2Fraw.githubusercontent.com%2Facdh-oeaw%2Frepo-schema%2Fmaster%2Facdh-schema.owl) or [in table](https://teiminator.acdh.oeaw.ac.at/services/owl2html.xql?owl=https%3A%2F%2Fraw.githubusercontent.com%2Facdh-oeaw%2Frepo-schema%2Fmaster%2Facdh-schema.owl&format=table)
      * [Metadata Fields](https://arche.acdh.oeaw.ac.at/browser/formats-filenames-and-metadata#metadata)  
 * **Oregon Digital** - Collections of the University of Oregon and Oregon State University: they are comprised of unique digitized and born-digital materials including photographs, articles, sheet music, manuscripts, ephemera, and more:
      * [Oregon Digital Metadata Dictionary](https://docs.google.com/spreadsheets/d/1umwlp3wqJZjfLMig84IxX2S6qVZWjOdIbzTIxrcTg7o/edit#gid=0)  

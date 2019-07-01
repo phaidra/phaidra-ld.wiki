@@ -84,6 +84,7 @@ A list of resources that could be useful while working on the modelling of the R
 * [Finto](http://finto.fi/en/) - Finnish service for the publication and utilization of vocabularies, ontologies and classifications. It is based on **SKOSMOS**. 
 * [ACDH Vocabularies](https://vocabs.acdh.oeaw.ac.at/en/) - Vocabulary repository service, based on **SKOSMOS**, that allows for collaborative maintenance and publication of vocabularies and taxonomies of any kind.  
 * [STW Thesaurus for Economics](http://zbw.eu/stw/version/latest/about.en.html) - World's most comprehensive bilingual thesaurus (almost 6,000 standardized subject headings and about 20,000 additional entry terms) for representing and searching for economics-related content. It has been developed by three institutions. 
+* [Heritage Data Vocabularies](https://www.heritagedata.org/blog/vocabularies-provided/) - National cultural heritage thesauri and vocabularies made available online as Semantic Web resources by the AHRC funded SENESCHAL project.
          
 #### Local controlled vocabularies
 

@@ -56,7 +56,7 @@ From a human perspective, documentation, such as scope notes and definitions, is
                                 
 Considering this differentiation, **<skos:definition>** was preferred against **<skos:scopeNote>** to provide the intended meaning of each concept of Phaidra controlled vocabularies.              
                      
-In quite all the cases, the meaning of the concepts of Phaidra vocabularies come from external sources: it was decided to register separately this information using the property **<skos:editorialNote>**, meant for KOS managers to  supply “information that is an aid to administrative housekeeping” [4].
+In quite all the cases, the meaning of the concepts of Phaidra vocabularies comes from external sources: it was decided to register separately this information using the property **<skos:editorialNote>**, meant for KOS managers to  supply “information that is an aid to administrative housekeeping” [4].
              
 <br />
          

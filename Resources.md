@@ -81,7 +81,7 @@ A list of resources that could be useful while working on the modelling of the R
 
 * [Cedar](https://vocab.lib.uh.edu/en.html) - Vocabulary manager based on **IqVoc** software and used by University of Houston (USA).
 * [Thesauri of GESIS Leibniz Institute for the Social Sciences](http://lod.gesis.org/thesoz/en.html) - Vocabulary manager, based on **IqVoc**, which provides thesauri and classifications with a focus on indexing and research in the social sciences. It is maintained by GESIS Leibniz Institute for the Social Sciences.    
-* [OpaqueNamespace](http://opaquenamespace.org/vocabularies) - Linked data service originally developed for use in [Oregon Digital](https://www.oregondigital.org/catalog/).
+* [OpaqueNamespace](http://opaquenamespace.org/vocabularies) - Linked data service based on [**Controlled Vocabulary Manager**](https://github.com/OregonDigital/ControlledVocabularyManager), originally developed for use in [Oregon Digital](https://www.oregondigital.org/catalog/).
 * [AGROVOC](http://aims.fao.org/standards/agrovoc/functionalities/search) - Multilingual thesaurus, based on **SKOSMOS**, covering all areas of interest of the Food and Agriculture Organization (FAO) of the United Nations.
 * [Finto](http://finto.fi/en/) - Finnish service for the publication and utilization of vocabularies, ontologies and classifications. It is based on **SKOSMOS**. 
 * [ACDH Vocabularies](https://vocabs.acdh.oeaw.ac.at/en/) - Vocabulary repository service, based on **SKOSMOS**, that allows for collaborative maintenance and publication of vocabularies and taxonomies of any kind.  

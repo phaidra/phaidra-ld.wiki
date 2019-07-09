@@ -1,6 +1,6 @@
 ## Phaidra Vocabulary Service - Modelling choices
 
-This document will work as a supporting (:exclamation: in progress :exclamation:) documentation regarding modelling decisions and approaches carried out while structuring and representing Phaidra controlled vocabularies.
+This document (:exclamation: in progress :exclamation:) will work as a supporting documentation regarding modelling decisions and approaches carried out while structuring and representing Phaidra controlled vocabularies.
 
 * [Concept scheme and collections](#concept-scheme-and-collections)        
 * [Top concepts](#top-concepts)      

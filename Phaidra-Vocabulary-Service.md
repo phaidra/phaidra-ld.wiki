@@ -41,7 +41,7 @@ In our case, the real navigation-enablers and entry points are represented by th
                   
 ## Semantic relations    
                   
-In SKOS data model concepts can be linked by hierarchical and associative semantic relations. The former category consists of two types of relations, **<skos:broader>** and **<skos:narrower>**, stating if a concept is more general or specific than the other. The latter category, **<skos:associative>**, allows to assert a non-hierarchical link, meaning that a concept is ‘related’ to another but it is not broader than it.    
+In SKOS data model concepts can be linked by hierarchical and associative semantic relations. The former category consists of two types of relations, **<skos:broader>** and **<skos:narrower>**, stating whether a concept is more general or specific than the other. The latter category, **<skos:associative>**, allows to assert a non-hierarchical link, meaning that a concept is ‘related’ to another but it is not broader than it.    
                     
 The properties **<skos:broader>** and **<skos:narrower>** are asymmetric [4]. So whenever one direction of the relation is stated, e.g. **<skos:broader>**, there’s no need to explicit **<skos:narrower>** in the encoding of the related concept because that can be easily inferred by reasoners.      
 Equally, **<skos:related>** is a symmetric property [3], which entails that if A is **<skos:related>** to B, then B is **<skos:related>** to A.                

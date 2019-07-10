@@ -60,9 +60,9 @@ A list of resources that could be useful while working on the modelling of the R
   
 ### Where to find controlled vocabularies/thesauri     
      
-* [BARTOC](https://bartoc.org/) - A database of Knowledge Organization Systems and KOS related Registries, developed by the Basel University Library, Switzerland. BARTOC includes any kind of KOS from any subject area, in any language, any publication format, and any form of accessibility.    
-* [BARTOC Skosmos Browser](https://bartoc-skosmos.unibas.ch/en/) - It provides access to SKOS concepts & vocabularies via BARTOC's SPARQL endpoint.
-* [Open Metadata Registry](http://metadataregistry.org/vocabulary/list.html) - It provides services to developers and consumers of controlled vocabularies and is one of the first production deployments of the RDF-based Semantic Web Community's SKOS.     
+* [**BARTOC**](https://bartoc.org/) - A database of Knowledge Organization Systems and KOS related Registries, developed by the Basel University Library, Switzerland. BARTOC includes any kind of KOS from any subject area, in any language, any publication format, and any form of accessibility.    
+* [**BARTOC Skosmos Browser**](https://bartoc-skosmos.unibas.ch/en/) - It provides access to SKOS concepts & vocabularies via BARTOC's SPARQL endpoint.
+* [**Open Metadata Registry**](http://metadataregistry.org/vocabulary/list.html) - It provides services to developers and consumers of controlled vocabularies and is one of the first production deployments of the RDF-based Semantic Web Community's SKOS.     
            
 ### Criteria for selecting vocabularies for reuse or defining new terms    
     
@@ -70,30 +70,30 @@ A list of resources that could be useful while working on the modelling of the R
 * [Defining terms](http://linkeddatabook.com/editions/1.0/#htoc55)  
             
 ### RDA Value Vocabularies
-* [RDA Value Vocabularies](http://www.rdaregistry.info/termList/)  
+* [**RDA Value Vocabularies**](http://www.rdaregistry.info/termList/)  
        
 ### PBCore Controlled Vocabularies
-* [PBCore Controlled Vocabularies](http://pbcore.org/pbcore-controlled-vocabularies)  
+* [**PBCore Controlled Vocabularies**](http://pbcore.org/pbcore-controlled-vocabularies)  
 
 ### Local controlled vocabularies in digital repositories 
   
 #### Local vocabulary managers   
 
-* [Cedar](https://vocab.lib.uh.edu/en.html) - Vocabulary manager based on **iQvoc** software and used by University of Houston (USA).
-* [Thesauri of GESIS Leibniz Institute for the Social Sciences](http://lod.gesis.org/thesoz/en.html) - Vocabulary manager, based on **iQvoc**, which provides thesauri and classifications with a focus on indexing and research in the social sciences. It is maintained by GESIS Leibniz Institute for the Social Sciences.    
-* [OpaqueNamespace](http://opaquenamespace.org/vocabularies) - Linked data service based on **Controlled Vocabulary Manager**, an application originally developed for use in [Oregon Digital](https://www.oregondigital.org/catalog/).
-* [AGROVOC](http://aims.fao.org/standards/agrovoc/functionalities/search) - Multilingual thesaurus, based on **SKOSMOS**, covering all areas of interest of the Food and Agriculture Organization (FAO) of the United Nations.
-* [Finto](http://finto.fi/en/) - Finnish service for the publication and utilization of vocabularies, ontologies and classifications. It is based on **SKOSMOS**. 
-* [ACDH Vocabularies](https://vocabs.acdh.oeaw.ac.at/en/) - Vocabulary repository service, based on **SKOSMOS**, that allows for collaborative maintenance and publication of vocabularies and taxonomies of any kind.  
-* [STW Thesaurus for Economics](http://zbw.eu/stw/version/latest/about.en.html) - World's most comprehensive bilingual thesaurus (almost 6,000 standardized subject headings and about 20,000 additional entry terms) for representing and searching for economics-related content. It has been developed by three institutions. 
-* [Heritage Data Vocabularies](https://heritagedata.org/live/schemes.php) - National cultural heritage thesauri and vocabularies made available online as Semantic Web resources by the AHRC funded SENESCHAL project.
+* [**Cedar**](https://vocab.lib.uh.edu/en.html) - Vocabulary manager based on **iQvoc** software and used by **University of Houston (USA)**.
+* [**Thesauri of GESIS Leibniz Institute for the Social Sciences**](http://lod.gesis.org/thesoz/en.html) - Vocabulary manager, based on **iQvoc**, which provides thesauri and classifications with a focus on indexing and research in the social sciences. It is maintained by **GESIS Leibniz Institute for the Social Sciences**.    
+* [**OpaqueNamespace**](http://opaquenamespace.org/vocabularies) - Linked data service based on **Controlled Vocabulary Manager**, an application originally developed for use in [**Oregon Digital**](https://www.oregondigital.org/catalog/).
+* [**AGROVOC**](http://aims.fao.org/standards/agrovoc/functionalities/search) - Multilingual thesaurus, based on **SKOSMOS**, covering all areas of interest of the **Food and Agriculture Organization (FAO)** of the United Nations.
+* [**Finto**](http://finto.fi/en/) - Finnish service for the publication and utilization of vocabularies, ontologies and classifications. It is based on **SKOSMOS**. 
+* [**ACDH Vocabularies**](https://vocabs.acdh.oeaw.ac.at/en/) - Vocabulary repository service, based on **SKOSMOS** and developed by **ACDH-ÖAW** (Austrian Centre for Digital Humanities - Austrian Academy of Sciences), that allows for collaborative maintenance and publication of vocabularies and taxonomies of any kind.  
+* [**STW Thesaurus for Economics**](http://zbw.eu/stw/version/latest/about.en.html) - World's most comprehensive bilingual thesaurus (almost 6,000 standardized subject headings and about 20,000 additional entry terms) for representing and searching for economics-related content. It has been developed by three institutions. 
+* [**Heritage Data Vocabularies**](https://heritagedata.org/live/schemes.php) - National cultural heritage thesauri and vocabularies made available online as Semantic Web resources by the AHRC funded **SENESCHAL project**.
          
 #### Local controlled vocabularies
 
-* [Oregon Digital controlled vocabularies](https://oregondigital.org/controlled_vocabularies) - Controlled vocabularies configured in Oregon Digital. 
-* [UNT Vocabularies](https://digital2.library.unt.edu/vocabularies/) - Controlled Vocabularies manages vocabularies used by the University of North Texas Libraries digital infrastructure which includes: The UNT Digital Library, The Portal to Texas History, and the Gateway to Oklahoma History. 
-* [Vocabularies of the Bibliothèque nationale de France](https://data.bnf.fr/en/en/vocabulary/) - Vocabularies used at the Bibliothèque Nationale de France.  
-* [ACDH Vocabularies](https://vocabs.acdh.oeaw.ac.at/en/) - see for example [Iron-Age-Danube Thesaurus](https://vocabs.acdh.oeaw.ac.at/iad_thesaurus/en/), [travel!digital Thesaurus](https://vocabs.acdh.oeaw.ac.at/traveldigital_thesaurus/en/), [ARCHE Resource Type Category](https://vocabs.acdh.oeaw.ac.at/arche_category/en/)
+* [**Oregon Digital controlled vocabularies**](https://oregondigital.org/controlled_vocabularies) - Controlled vocabularies configured in **Oregon Digital**. 
+* [**UNT Vocabularies**](https://digital2.library.unt.edu/vocabularies/) - Controlled Vocabularies used by the **University of North Texas** Libraries digital infrastructure which includes: The UNT Digital Library, The Portal to Texas History, and the Gateway to Oklahoma History. 
+* [**Vocabularies of the Bibliothèque nationale de France**](https://data.bnf.fr/en/en/vocabulary/) - Vocabularies used at the **Bibliothèque Nationale de France**.  
+* [**ACDH Vocabularies**](https://vocabs.acdh.oeaw.ac.at/en/) - see for example [Iron-Age-Danube Thesaurus](https://vocabs.acdh.oeaw.ac.at/iad_thesaurus/en/), [travel!digital Thesaurus](https://vocabs.acdh.oeaw.ac.at/traveldigital_thesaurus/en/), [ARCHE Resource Type Category](https://vocabs.acdh.oeaw.ac.at/arche_category/en/)
         
 ### [List wiki SKOS Datasets](https://www.w3.org/2001/sw/wiki/SKOS/Datasets)
 
@@ -104,5 +104,5 @@ A list of resources that could be useful while working on the modelling of the R
   
 ### Ontologies for the organisational structure of corporate bodies     
      
-* [CPOV (Core Public Organization Vocabulary)](https://joinup.ec.europa.eu/solution/core-public-organisation-vocabulary/releases) - Data model for describing public organisations in the European Union.
+* [**CPOV (Core Public Organization Vocabulary)**](https://joinup.ec.europa.eu/solution/core-public-organisation-vocabulary/releases) - Data model for describing public organisations in the European Union.
 

@@ -29,7 +29,7 @@ A list of resources that could be useful while working on the modelling of the R
      * [Metadata Fields](https://arche.acdh.oeaw.ac.at/browser/formats-filenames-and-metadata#metadata)  
 * **Oregon Digital** - Collections of the University of Oregon and Oregon State University: they are comprised of unique digitized and born-digital materials including photographs, articles, sheet music, manuscripts, ephemera, and more:
      * [Oregon Digital Metadata Dictionary](https://docs.google.com/spreadsheets/d/1umwlp3wqJZjfLMig84IxX2S6qVZWjOdIbzTIxrcTg7o/edit#gid=0)  
-* **UH Digital Library** (University of Houston):
+* **University of Houston Digital Library**:
     * [Metadata Dictionary](https://digital.lib.uh.edu/about/metadata)  
 * **reliures.bnf.fr** (Bibliothèque Nationale de France) - Database converted in a Semantic Web framework gathering a selection (200) of French **digitised bookbindings**:
     * [Modèle de données RDF](http://reliures.bnf.fr/websemantique)

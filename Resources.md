@@ -91,8 +91,8 @@ A list of resources that could be useful while working on the modelling of the R
 #### Local controlled vocabularies
 
 * [Oregon Digital controlled vocabularies](https://oregondigital.org/controlled_vocabularies) - Controlled vocabularies configured in Oregon Digital. 
-* [Vocabularies of the Bibliothèque nationale de France](https://data.bnf.fr/en/en/vocabulary/) - Vocabularies used at the Bibliothèque Nationale de France.
-* [UNT Vocabularies](https://digital2.library.unt.edu/vocabularies/) - Controlled Vocabularies manages vocabularies used by the UNT Libraries digital infrastructure which includes: The UNT Digital Library, The Portal to Texas History, and the Gateway to Oklahoma History.   
+* [UNT Vocabularies](https://digital2.library.unt.edu/vocabularies/) - Controlled Vocabularies manages vocabularies used by the University of North Texas Libraries digital infrastructure which includes: The UNT Digital Library, The Portal to Texas History, and the Gateway to Oklahoma History. 
+* [Vocabularies of the Bibliothèque nationale de France](https://data.bnf.fr/en/en/vocabulary/) - Vocabularies used at the Bibliothèque Nationale de France.  
 * [ACDH Vocabularies](https://vocabs.acdh.oeaw.ac.at/en/) - see for example [Iron-Age-Danube Thesaurus](https://vocabs.acdh.oeaw.ac.at/iad_thesaurus/en/), [travel!digital Thesaurus](https://vocabs.acdh.oeaw.ac.at/traveldigital_thesaurus/en/), [ARCHE Resource Type Category](https://vocabs.acdh.oeaw.ac.at/arche_category/en/)
         
 ### [List wiki SKOS Datasets](https://www.w3.org/2001/sw/wiki/SKOS/Datasets)

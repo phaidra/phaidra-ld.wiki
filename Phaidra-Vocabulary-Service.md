@@ -7,6 +7,7 @@ This document (:exclamation: in progress :exclamation:) will work as a supportin
 * [Semantic relations](#semantic-relations)
 * [Documentary notes](#documentary-notes)              
 * [References](#references)
+* [Resources](#resources)
 
 <br />
   
@@ -73,3 +74,10 @@ In quite all the cases, the meaning of the concepts of Phaidra vocabularies come
 [5] NISO, 2013. _Correspondence between ISO 25964 and SKOS/SKOS XL Models._ [online pdf] Available at: <https://groups.niso.org/apps/group_public/download.php/12351/Correspondence%20ISO25964-SKOSXL-MADS-2013-12-11.pdf>.                 
                           
 [6] Alexiev, V., and Cobb. J., 2017. _Getty Vocabularies: Linked Open Data - Semantic Representation._ Version 3.4. [HTML version] Available at: <http://vocab.getty.edu/doc>.
+             
+<br />
+         
+## Resources
+
+- [iQvoc editorial team tutorial](http://iqvoc.net/EditorialTeamTutorial.pdf)     
+              

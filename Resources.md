@@ -4,7 +4,7 @@ A list of resources that could be useful while working on the modelling of the R
      * [RDF Application Profiles](#rdf-application-profiles)  
      * [User guidelines](#user-guidelines)
 * [Vocabularies](#vocabularies)
-     * [Where to find controlled vocabularies/thesauri](#where-to-find-controlled-vocabularies)
+     * [Where to find controlled vocabularies/thesauri](#where-to-find-controlled-vocabulariesthesauri)
      * [Criteria for selecting vocabularies for reuse or defining new terms](#criteria-for-selecting-vocabularies-for-reuse-or-defining-new-terms)
      * [RDA Value Vocabularies](#rda-value-vocabularies)
      * [PBCore Controlled Vocabularies](#pbcore-controlled-vocabularies)

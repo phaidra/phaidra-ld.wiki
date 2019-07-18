@@ -14,6 +14,7 @@ A list of resources that could be useful while working on the modelling of the R
      * [List wiki SKOS Datasets](#list-wiki-skos-datasets)      
 * [Ontologies](#ontologies)
      * [Ontologies for the organisational structure of corporate bodies](#ontologies-for-the-organisational-structure-of-corporate-bodies)
+* [Digital repositories registries](#digital-repositories-registries)
 
 
 <br />
@@ -110,3 +111,11 @@ A list of resources that could be useful while working on the modelling of the R
      
 * [**CPOV (Core Public Organization Vocabulary)**](https://joinup.ec.europa.eu/solution/core-public-organisation-vocabulary/releases) - Data model for describing public organisations in the European Union.
 
+
+<br />
+
+## Digital repositories registries
+
+* [**DuraSpace Registry**](https://duraspace.org/registry/)           
+* [**ROAR**](https://web.archive.org/web/20121030222530/http://roar.eprints.org/)    
+* [**re3data.org**](https://www.re3data.org/) 

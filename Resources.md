@@ -117,5 +117,5 @@ A list of resources that could be useful while working on the modelling of the R
 ## Digital repositories registries
 
 * [**DuraSpace Registry**](https://duraspace.org/registry/)           
-* [**ROAR**](https://web.archive.org/web/20121030222530/http://roar.eprints.org/)    
+* [**ROAR**](http://roar.eprints.org/)    
 * [**re3data.org**](https://www.re3data.org/) 

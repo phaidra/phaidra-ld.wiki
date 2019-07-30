@@ -722,7 +722,7 @@ The temporalCoverage indicates the period that the content applies to, i.e. that
 #### JSON-LD Example
 
 ```json
-  "schema:temporalCoverage": [
+  "dcterms:temporal": [
     "72?",
     {
       "@type": "edm:TimeSpan",

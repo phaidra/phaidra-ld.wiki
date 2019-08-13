@@ -47,6 +47,9 @@ A list of resources that could be useful while working on the modelling of the R
               
 ### User guidelines   
       
+* **Phaidra Unipd**:
+     * [Help page](https://phaidra.cab.unipd.it/help_long)
+     * [Printable guide (in italian): "Guida all'archiviazione"](https://phaidra.cab.unipd.it/static/guida-all-archiviazione.pdf)
 * **UNT Digital Library** (University of North Texas):  
      * [Quick-Start Metadata Guide](https://library.unt.edu/digital-projects-unit/metadata/quick-start-guide/)    
      * [Metadata Input Guidelines](https://library.unt.edu/digital-projects-unit/metadata/input-guidelines-descriptive/#metadata-input-guidelines)     

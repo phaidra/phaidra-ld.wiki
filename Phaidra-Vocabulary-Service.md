@@ -79,5 +79,7 @@ In quite all the cases, the meaning of the concepts of Phaidra vocabularies come
          
 ## Resources
 
-- [iQvoc editorial team tutorial](http://iqvoc.net/EditorialTeamTutorial.pdf)     
+- [iQvoc editorial team tutorial](http://iqvoc.net/EditorialTeamTutorial.pdf)
+- [NISO (2017). Issues in vocabulary management: A
+technical report of the National Information Standards Organization, NISO TR-06-2017.](https://groups.niso.org/apps/group_public/download.php/18410/NISO_TR-06-2017_Iss%E2%80%A6)     
               

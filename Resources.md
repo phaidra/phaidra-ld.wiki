@@ -35,6 +35,8 @@ A list of resources that could be useful while working on the modelling of the R
     * [Metadata Dictionary](https://digital.lib.uh.edu/about/metadata)  
 * **UC San Diego Library**:
     * [DAMS OWL Ontology](https://github.com/ucsdlib/dams/tree/master/ontology) 
+* **DPLA (Digital Public Library of America)**:
+    * [MAP v.5.0](https://drive.google.com/file/d/1fJEWhnYy5Ch7_ef_-V48-FAViA72OieG/view): built on the foundations of the Europeana Data Model (EDM)
 * **reliures.bnf.fr** (Bibliothèque Nationale de France) - Database converted in a Semantic Web framework gathering a selection (200) of French **digitised bookbindings**:
     * [Modèle de données RDF](http://reliures.bnf.fr/websemantique)
 * **data.bnf.fr** (Bibliothèque Nationale de France) - Online platform where data coming from different databases (Gallica digital library, BnF general catalogue and BnF Archives & Manuscripts) is re-modelled in RDF (not replacing the existing catalogues but simply providing a “glue” between them): this application basically generates web pages providing standardized information, references and links about authors, works or subjects:

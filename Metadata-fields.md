@@ -555,7 +555,7 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
   "bf:note": [
     {
       "@type": "phaidra:ConditionNote",
-      "rdfs:label": {
+      "skos:prefLabel": {
         "@value": "Top-left corner damaged by plasma cannon",
         "@language": "eng"
       }

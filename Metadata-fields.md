@@ -32,6 +32,9 @@
 | [Contained In](#contained-in) | rdau:P60101 or rdau:P60193 |  |
 | [Citation](#citation) | see [citation predicates](#citation-predicates) |  |
 | [Adaptation Of](#adaptation-of) | rdau:P60227 |  |
+| [Number of pages](#number-of-pages) | schema:numberOfPages |  |
+| [Page start](#page-start) | schema:pageStart |  |
+| [Page end](#page-end) | schema:pageEnd |  |
 | [Supplementary material](#supplementary-material) | bf:supplementaryContent |  |
 | [Awards](#awards) | bf:awards |  |
 | [Audience](#audience) | dcterms:audience |  |
@@ -48,6 +51,7 @@
 | [Weight](#weight) | schema:weight |  |
 | [Provenance](#provenance) | dcterms:provenance |  |
 | [Georeference](#georeference) | see [spatial predicates](#spatial-predicates) |  |
+| [Scale](#scale) | bf:scale |  |
 | [Available language](#available-language) | schema:availableLanguage |  |
 | [Subtitle language](#subtitle-language) | schema:subtitleLanguage |  |
 | [Format](#format) | dce:format |  |
@@ -514,6 +518,48 @@ Relates a work to a work that has been modified for a purpose, use, or medium ot
         }
       ]
     }
+  ]
+```
+
+### Number of pages 
+
+#### Description
+
+The number of pages in the resource.
+
+#### JSON-LD example
+
+```json
+  "schema:numberOfPages": [
+    "123"
+  ]
+```
+
+### Page start
+
+#### Description
+
+The page on which the work starts; for example "135".
+
+#### JSON-LD example
+
+```json
+  "schema:pageStart": [
+    "135"
+  ]
+```
+
+### Page end
+
+#### Description
+
+The page on which the work ends; for example "138".
+
+#### JSON-LD example
+
+```json
+  "schema:pageEnd": [
+    "138"
   ]
 ```
 
@@ -1220,6 +1266,27 @@ A statement of any changes in ownership and custody of the resource since its cr
         {
           "@value": "Klokotnica",
           "@language": "sla"
+        }
+      ]
+    }
+  ]
+```
+
+### Scale
+
+#### Description
+
+Ratio of the dimensions of a form contained or embodied in a resource to the dimensions of the entity it represents, e.g., for images or cartographic resources.
+
+#### JSON-LD example
+
+```json
+  "bf:scale": [
+    {
+      "@type": "bf:Scale",
+      "skos:prefLabel": [
+        {
+          "@value": "1:20000"
         }
       ]
     }

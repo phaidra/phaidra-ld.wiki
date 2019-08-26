@@ -13,7 +13,6 @@ A list of resources that could be useful while working on the modelling of the R
           * [Local controlled vocabularies](#local-controlled-vocabularies)   
      * [List wiki SKOS Datasets](#list-wiki-skos-datasets)      
 * [Ontologies](#ontologies)
-     * [Ontologies for the organisational structure of corporate bodies](#ontologies-for-the-organisational-structure-of-corporate-bodies)
 * [Digital repositories registries](#digital-repositories-registries)
 
 
@@ -117,9 +116,12 @@ technical report of the National Information Standards Organization, NISO TR-06-
 
 ## Ontologies  
   
-### Ontologies for the organisational structure of corporate bodies     
-     
 * [**CPOV (Core Public Organization Vocabulary)**](https://joinup.ec.europa.eu/solution/core-public-organisation-vocabulary/releases) - Data model for describing public organisations in the European Union.
+             
+* [**Performed Music Ontology**](http://performedmusicontology.org/) - An extension of the BIBFRAME ontology for describing performed music, both for mainstream and archival performed music collections. The ontology also includes six associated specialized vocabularies:• Audio Carrier vocabulary • Disc Cutting vocabulary • Encoding Format vocabulary • Medium Part Type vocabulary • Playing speed vocabulary • Tonal Center Vocabulary
+                     
+* [**Art and Rare Materials (ARM) BIBFRAME Ontology Extensions**](https://ld4p.github.io/arm/) - BIBFRAME extension ontologies (released in 2018) for modeling bibliographic metadata in the art and rare materials domains. These extensions include a core module and three modularized ontologies, i.e. awards, custodial history, and measurements. To address specific descriptive concerns, the group has also released a set of controlled vocabularies for arrangement of physical objects (e.g., rolled and unrolled), origin (e.g., of titles), status (e.g., of identifiers), typefaces, and handwriting types.
+
 
 
 <br />

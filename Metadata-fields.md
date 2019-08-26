@@ -576,7 +576,7 @@ Information, usually in textual form, on attributes of a resource or some aspect
 | <default> | bf:Note | General description |
 | Abstract | bf:Summary | |
 | Remark | phaidra:Remark | Additional information |
-| Condition | phaidra:ConditionNote | Condition of the analogue object |
+| Condition | arm:ConditionAssessment | Assessment and/or documentation of the physical condition of an item, including damage, material vulnerabilities, special storage requirements, etc. The assessment is generally the output of a condition assessment activity, and may or may not result in a conservator activity. |
 | Reproduction note | phaidra:ReproductionNote | States if the analogue object is a copy or an original |
 | Digitization note | phaidra:DigitizationNote | Describes the digitization process (eg. scanner, OCR process...) |
 

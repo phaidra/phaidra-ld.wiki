@@ -16,7 +16,7 @@
 | [Language](#language) | dcterms:language |  |
 | [Roles](#roles) | role:`phaidra role code` | |
 | [Publisher](#publisher) | bf:provisionActivity | |
-| [Description / Note](#description-12) | bf:note | see [description type vocabulary](#description-type-vocabulary) |
+| [Description / Note](#description--note) | bf:note | see [description type vocabulary](#description-type-vocabulary) |
 | [Table of contents](#table-of-contents) | bf:TableOfContents | "@type": "bf:TableOfContents" |
 | [Simple subject](#simple-subject) | dcterms:subject | "@type":"skos:Concept" |
 | [Complex subject](#complex-subject) | dcterms:subject | "@type":"phaidra:Subject" |

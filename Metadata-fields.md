@@ -1439,6 +1439,7 @@ To specify the Mime type of a Resource.
 | EBUCore - the Dublin Core for media | ebucore | http://www.ebu.ch/metadata/ontologies/ebucore/ebucore |
 | Academic Institution Internal Structure Ontology | aiiso | http://purl.org/vocab/aiiso/schema# |
 | CiTO, the Citation Typing Ontology | cito | http://purl.org/spar/cito/ |
+| Art and Rare Materials Core Ontology | arm | https://ld4p.github.io/arm/core/ontology/0.1/ |
 
 # Resources
 * [Samvera MODS to RDF Working Group: MODS to RDF Mapping Recommendations](https://goo.gl/SGCfev)

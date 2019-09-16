@@ -61,6 +61,8 @@ A list of resources that could be useful while working on the modelling of the R
      * [Help page](https://deepblue.lib.umich.edu/data/help?locale=en) 
 * **Connecticut Digital Archive**:
      * [CTDA Implementation Guidelines for MODS Records](https://confluence.uits.uconn.edu/confluence/display/CTDA/Describing+Your+Objects?preview=/50922349/73859578/CTDA_Metadata_Guidelines_201605.pdf)
+* **OAK Trust** (Texas A&M University) - Open access digital repository for collecting, preserving, and distributing the scholarly output of the Texas A&M University and its partners: 
+     * [Submitting Items to OAKTrust](https://library.tamu.edu/services/scholarly_communication/deposit/submitting.html)
 
 <br />
 

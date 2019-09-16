@@ -54,7 +54,8 @@ A list of resources that could be useful while working on the modelling of the R
      * [Printable guide (in italian): "Guida all'archiviazione"](https://phaidra.cab.unipd.it/static/guida-all-archiviazione.pdf)
 * **UNT Digital Library** (University of North Texas):  
      * [Quick-Start Metadata Guide](https://library.unt.edu/digital-projects-unit/metadata/quick-start-guide/)    
-     * [Metadata Input Guidelines](https://library.unt.edu/digital-projects-unit/metadata/input-guidelines-descriptive/#metadata-input-guidelines)     
+     * [Metadata Input Guidelines](https://library.unt.edu/digital-projects-unit/metadata/input-guidelines-descriptive/#metadata-input-guidelines)
+     * [Creating Metadata: template forms](https://library.unt.edu/digital-projects-unit/partners/creating-metadata/)     
 * **Deep Blue Data** (University of Michigan) - Repository offered by the University of Michigan Library that provides access and preservation services for **digital research data** that were developed or used in the support of research activities at U-M: 
      * [Guide to Creating Metadata for Your Dataset in Deep Blue Data](https://deepblue.lib.umich.edu/data/metadata-guidance)
      * [Help page](https://deepblue.lib.umich.edu/data/help?locale=en) 

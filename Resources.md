@@ -44,7 +44,10 @@ A list of resources that could be useful while working on the modelling of the R
 * **BNB Linked Data Platform** (British Library) - A subset of the full British National Bibliography. It includes published books (including monographs published over time), serial publications and new and forthcoming books, representing approximately 3.9 million records:   
      * [Mapping MARC21 to RDF/XML](http://www.bl.uk/bibliographic/pdfs/mappingmarc2basicrdf.pdf)
      * [British Library Data Model - Book](http://www.bl.uk/bibliographic/pdfs/bldatamodelbook.pdf9)
-     * [British Library data Model - Serial](http://www.bl.uk/bibliographic/pdfs/bldatamodelserial.pdf)       
+     * [British Library data Model - Serial](http://www.bl.uk/bibliographic/pdfs/bldatamodelserial.pdf)    
+* **ASCH - _Developing interoperable metadata standards for contextualising heterogeneous objects, exemplified by objects of the provenance von Asch_** (a project funded by the DFG (German Research Foundation), running from 1 September 2014 to 28 February 2018) - The aim of the project is the creation of an application profile for the provenance description of collection items and the development of a generic metadata framework supporting the merging of resource descriptions of different schemes:
+     * [ASCH Application Profiles](http://asch.wiki.gwdg.de/index.php/ASCH_Model) --> see eg. the use of ido:hasDigitalRepresentation to relate the resource to its digital representation. 
+     * [Best Practice Guide for Application Profiles and Ontologies](http://asch.wiki.gwdg.de/images/3/39/BPG_v6.pdf)   
  
               
 ### User guidelines   

@@ -22,49 +22,49 @@ A list of resources that could be useful while working on the modelling of the R
   
 ### RDF Application Profiles     
      
-* **Amherst College Digital Collections** - This repository holds over one hundred thousand digitized art works, photographs, manuscripts, books, and other media from the Archives & Special Collections and the library’s Art & Architecture Collection:
+* [**Amherst College Digital Collections**](https://acdc.amherst.edu/) - This repository holds over one hundred thousand digitized art works, photographs, manuscripts, books, and other media from the Archives & Special Collections and the library’s Art & Architecture Collection:
     * [Draft Amherst College Digital Collections Metadata Profile](https://gitlab.amherst.edu/acdc/acdc-metadata-profile#manuscript)    
-* **ARCHE, A Resource Centre for HumanitiEs** (ACDH-OeAW) - Repository for humanities-related **research data** and resources for the Austrian community:   
+* [**ARCHE, A Resource Centre for HumanitiEs**](https://arche.acdh.oeaw.ac.at/browser/) (ACDH-OeAW) - Repository for humanities-related **research data** and resources for the Austrian community:   
      * RDF-based schema: [schema](https://teiminator.acdh.oeaw.ac.at/services/owl2html.xql?owl=https://arche.acdh.oeaw.ac.at/rest/1c/da/92/76/1cda9276-a3b7-45e3-80b2-9d2dd8453068/fa/19/8f/75/fa198f75-4962-4654-99fe-5fbdeca50fa4) or [in table](https://teiminator.acdh.oeaw.ac.at/services/owl2html.xql?owl=https%3A%2F%2Fraw.githubusercontent.com%2Facdh-oeaw%2Frepo-schema%2Fmaster%2Facdh-schema.owl&format=table)
      * [Metadata Fields](https://arche.acdh.oeaw.ac.at/browser/formats-filenames-and-metadata#metadata)  
-* **Oregon Digital** - Collections of the University of Oregon and Oregon State University: they are comprised of unique digitized and born-digital materials including photographs, articles, sheet music, manuscripts, ephemera, and more:
+* [**Oregon Digital**](https://www.oregondigital.org/catalog/) - Collections of the University of Oregon and Oregon State University: they are comprised of unique digitized and born-digital materials including photographs, articles, sheet music, manuscripts, ephemera, and more:
      * [Oregon Digital Metadata Dictionary](https://docs.google.com/spreadsheets/d/1umwlp3wqJZjfLMig84IxX2S6qVZWjOdIbzTIxrcTg7o/edit#gid=0)  
-* **University of Houston Digital Library**:
+* [**University of Houston Digital Library**](https://digital.lib.uh.edu/):
     * [BCDAMS Metadata Application Profile](https://uhlibraries-digital.github.io/bcdams-map/)
     * [Metadata Dictionary](https://digital.lib.uh.edu/about/metadata)  
-* **UC San Diego Library**:
+* [**UC San Diego Library**](https://library.ucsd.edu/dc):
     * [DAMS OWL Ontology](https://github.com/ucsdlib/dams/tree/master/ontology) 
-* **DPLA (Digital Public Library of America)**:
+* [**DPLA (Digital Public Library of America)**](https://dp.la/):
     * [MAP v.5.0](https://drive.google.com/file/d/1fJEWhnYy5Ch7_ef_-V48-FAViA72OieG/view): built on the foundations of the Europeana Data Model (EDM)
-* **reliures.bnf.fr** (Bibliothèque Nationale de France) - Database converted in a Semantic Web framework gathering a selection (200) of French **digitised bookbindings**:
+* [**reliures.bnf.fr**](http://reliures.bnf.fr/) (Bibliothèque Nationale de France) - Database converted in a Semantic Web framework gathering a selection (200) of French **digitised bookbindings**:
     * [Modèle de données RDF](http://reliures.bnf.fr/websemantique)
-* **data.bnf.fr** (Bibliothèque Nationale de France) - Online platform where data coming from different databases (Gallica digital library, BnF general catalogue and BnF Archives & Manuscripts) is re-modelled in RDF (not replacing the existing catalogues but simply providing a “glue” between them): this application basically generates web pages providing standardized information, references and links about authors, works or subjects:
+* [**data.bnf.fr**](https://data.bnf.fr/) (Bibliothèque Nationale de France) - Online platform where data coming from different databases (Gallica digital library, BnF general catalogue and BnF Archives & Manuscripts) is re-modelled in RDF (not replacing the existing catalogues but simply providing a “glue” between them): this application basically generates web pages providing standardized information, references and links about authors, works or subjects:
     * [BnF ontology bnf-onto](https://data.bnf.fr/ontology/bnf-onto/)
     * [bnf.fr Open Data](https://data.bnf.fr/en/opendata)
-* **BNB Linked Data Platform** (British Library) - A subset of the full British National Bibliography. It includes published books (including monographs published over time), serial publications and new and forthcoming books, representing approximately 3.9 million records:   
+* [**BNB Linked Data Platform**](https://bnb.data.bl.uk/) (British Library) - A subset of the full British National Bibliography. It includes published books (including monographs published over time), serial publications and new and forthcoming books, representing approximately 3.9 million records:   
      * [Mapping MARC21 to RDF/XML](http://www.bl.uk/bibliographic/pdfs/mappingmarc2basicrdf.pdf)
      * [British Library Data Model - Book](http://www.bl.uk/bibliographic/pdfs/bldatamodelbook.pdf9)
      * [British Library data Model - Serial](http://www.bl.uk/bibliographic/pdfs/bldatamodelserial.pdf)    
-* **ASCH - _Developing interoperable metadata standards for contextualising heterogeneous objects, exemplified by objects of the provenance von Asch_** (a project funded by the DFG (German Research Foundation), running from 1 September 2014 to 28 February 2018) - The aim of the project is the creation of an application profile for the provenance description of collection items and the development of a generic metadata framework supporting the merging of resource descriptions of different schemes:
+* [**ASCH - _Developing interoperable metadata standards for contextualising heterogeneous objects, exemplified by objects of the provenance von Asch_**](https://www.sub.uni-goettingen.de/en/projects-research/project-details/projekt/asch/) (a project funded by the DFG (German Research Foundation), running from 1 September 2014 to 28 February 2018) - The aim of the project is the creation of an application profile for the provenance description of collection items and the development of a generic metadata framework supporting the merging of resource descriptions of different schemes:
      * [ASCH Application Profiles](http://asch.wiki.gwdg.de/index.php/ASCH_Model) --> see eg. the use of ido:hasDigitalRepresentation to relate the resource to its digital representation. 
      * [Best Practice Guide for Application Profiles and Ontologies](http://asch.wiki.gwdg.de/images/3/39/BPG_v6.pdf)   
  
               
 ### User guidelines   
       
-* **Phaidra Unipd**:
+* [**Phaidra Unipd**](https://phaidra.cab.unipd.it/):
      * [Help page](https://phaidra.cab.unipd.it/help_long)
      * [Printable guide (in italian): "Guida all'archiviazione"](https://phaidra.cab.unipd.it/static/guida-all-archiviazione.pdf)
-* **UNT Digital Library** (University of North Texas):  
+* [**UNT Digital Library**](https://digital.library.unt.edu/) (University of North Texas):  
      * [Quick-Start Metadata Guide](https://library.unt.edu/digital-projects-unit/metadata/quick-start-guide/)    
      * [Metadata Input Guidelines](https://library.unt.edu/digital-projects-unit/metadata/input-guidelines-descriptive/#metadata-input-guidelines)
      * [Creating Metadata: template forms](https://library.unt.edu/digital-projects-unit/partners/creating-metadata/)     
-* **Deep Blue Data** (University of Michigan) - Repository offered by the University of Michigan Library that provides access and preservation services for **digital research data** that were developed or used in the support of research activities at U-M: 
+* [**Deep Blue Data**](https://deepblue.lib.umich.edu/data) (University of Michigan) - Repository offered by the University of Michigan Library that provides access and preservation services for **digital research data** that were developed or used in the support of research activities at U-M: 
      * [Guide to Creating Metadata for Your Dataset in Deep Blue Data](https://deepblue.lib.umich.edu/data/metadata-guidance)
      * [Help page](https://deepblue.lib.umich.edu/data/help?locale=en) 
-* **Connecticut Digital Archive**:
+* [**Connecticut Digital Archive**](https://ctdigitalarchive.org/):
      * [CTDA Implementation Guidelines for MODS Records](https://confluence.uits.uconn.edu/confluence/display/CTDA/Describing+Your+Objects?preview=/50922349/73859578/CTDA_Metadata_Guidelines_201605.pdf)
-* **OAK Trust** (Texas A&M University) - Open access digital repository for collecting, preserving, and distributing the scholarly output of the Texas A&M University and its partners: 
+* [**OAK Trust**](http://oaktrust.library.tamu.edu/) (Texas A&M University) - Open access digital repository for collecting, preserving, and distributing the scholarly output of the Texas A&M University and its partners: 
      * [Submitting Items to OAKTrust](https://library.tamu.edu/services/scholarly_communication/deposit/submitting.html)
 
 <br />

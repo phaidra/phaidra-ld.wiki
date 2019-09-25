@@ -1413,7 +1413,7 @@ To specify the Mime type of a Resource.
 
 | Vocabulary Name        | Abbreviation           | Vocabulary URL  |
 | ------------- | ------------- | ----- |
-| Phaidra | phaidra | https://phaidra.org/ns/ |
+| Phaidra | phaidra | https://phaidra.org/ontology/ |
 | BIBFRAME (v.2) | bf |	http://id.loc.gov/ontologies/bibframe/ |
 | The Bibliographic Ontology | bibo | http://purl.org/ontology/bibo/ |
 | Bibliotek-o | bib |	https://bibliotek-o.org/ |

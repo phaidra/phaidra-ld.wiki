@@ -3,6 +3,7 @@ A list of resources that could be useful while working on the modelling of the R
 * [Metadata](#metadata)        
      * [RDF Application Profiles](#rdf-application-profiles)  
      * [User guidelines](#user-guidelines)
+     * [Samvera Metadata Interest Group](#samvera-metadata-interest-group)
 * [Vocabularies](#vocabularies)
      * [Where to find controlled vocabularies/thesauri](#where-to-find-controlled-vocabulariesthesauri)
      * [Criteria for selecting vocabularies for reuse or defining new terms](#criteria-for-selecting-vocabularies-for-reuse-or-defining-new-terms)
@@ -49,6 +50,7 @@ A list of resources that could be useful while working on the modelling of the R
      * [ASCH Application Profiles](http://asch.wiki.gwdg.de/index.php/ASCH_Model) --> see eg. the use of ido:hasDigitalRepresentation to relate the resource to its digital representation. 
      * [Best Practice Guide for Application Profiles and Ontologies](http://asch.wiki.gwdg.de/images/3/39/BPG_v6.pdf)   
  
+<br />
               
 ### User guidelines   
       
@@ -66,6 +68,11 @@ A list of resources that could be useful while working on the modelling of the R
      * [CTDA Implementation Guidelines for MODS Records](https://confluence.uits.uconn.edu/confluence/display/CTDA/Describing+Your+Objects?preview=/50922349/73859578/CTDA_Metadata_Guidelines_201605.pdf)
 * [**OAK Trust**](http://oaktrust.library.tamu.edu/) (Texas A&M University) - Open access digital repository for collecting, preserving, and distributing the scholarly output of the Texas A&M University and its partners: 
      * [Submitting Items to OAKTrust](https://library.tamu.edu/services/scholarly_communication/deposit/submitting.html)
+
+<br />
+
+### [Samvera Metadata Interest Group](https://wiki.duraspace.org/display/samvera/Samvera+Metadata+Interest+Group):
+The scope of this group concentrates primarily on metadata as it relates to Samvera projects such as Hyrax, Avalon, Hyku, and migration to Fedora 4. Types of metadata for which the group has or intends to create recommendations include technical, structural, descriptive, and rights metadata.
 
 <br />
 

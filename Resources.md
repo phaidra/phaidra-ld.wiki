@@ -87,17 +87,25 @@ The scope of this group concentrates primarily on metadata as it relates to Samv
 * [**Open Metadata Registry**](http://metadataregistry.org/vocabulary/list.html) - It provides services to developers and consumers of controlled vocabularies and is one of the first production deployments of the RDF-based Semantic Web Community's SKOS.    
 * For a longer list, look into Appendix B of [NISO (2017). Issues in vocabulary management: A
 technical report of the National Information Standards Organization, NISO TR-06-2017.](https://groups.niso.org/apps/group_public/download.php/18410/NISO_TR-06-2017_Iss%E2%80%A6) 
+
+<br />
            
 ### Criteria for selecting vocabularies for reuse or defining new terms    
     
 * [Selecting vocabularies](http://linkeddatabook.com/editions/1.0/#htoc54)   
 * [Defining terms](http://linkeddatabook.com/editions/1.0/#htoc55)  
+
+<br />
             
 ### RDA Value Vocabularies
 * [**RDA Value Vocabularies**](http://www.rdaregistry.info/termList/)  
+
+<br />
        
 ### PBCore Controlled Vocabularies
 * [**PBCore Controlled Vocabularies**](http://pbcore.org/pbcore-controlled-vocabularies)  
+
+<br />
 
 ### Local controlled vocabularies in digital repositories 
   
@@ -121,6 +129,8 @@ technical report of the National Information Standards Organization, NISO TR-06-
 * [**UNT Vocabularies**](https://digital2.library.unt.edu/vocabularies/) - Controlled Vocabularies used by the **University of North Texas** Libraries digital infrastructure which includes: The UNT Digital Library, The Portal to Texas History, and the Gateway to Oklahoma History. 
 * [**Vocabularies of the Bibliothèque nationale de France**](https://data.bnf.fr/en/en/vocabulary/) - Vocabularies used at the **Bibliothèque Nationale de France**.  
 * [**ACDH Vocabularies**](https://vocabs.acdh.oeaw.ac.at/en/) - see for example [Iron-Age-Danube Thesaurus](https://vocabs.acdh.oeaw.ac.at/iad_thesaurus/en/), [travel!digital Thesaurus](https://vocabs.acdh.oeaw.ac.at/traveldigital_thesaurus/en/), [ARCHE Resource Type Category](https://vocabs.acdh.oeaw.ac.at/arche_category/en/)
+
+<br />
         
 ### [List wiki SKOS Datasets](https://www.w3.org/2001/sw/wiki/SKOS/Datasets)
 

@@ -63,6 +63,7 @@ A list of resources that could be useful while working on the modelling of the R
      * [Creating Metadata: template forms](https://library.unt.edu/digital-projects-unit/partners/creating-metadata/)     
 * [**University of Houston Library's Bayou City DAMS**](https://digital.lib.uh.edu/):
      * [Metadata Input Guidelines](https://vocab.lib.uh.edu/bcdams-map/guidelines)
+     * [Metadata Dictionary](https://digital.lib.uh.edu/about/metadata) 
 * [**Deep Blue Data**](https://deepblue.lib.umich.edu/data) (University of Michigan) - Repository offered by the University of Michigan Library that provides access and preservation services for **digital research data** that were developed or used in the support of research activities at U-M: 
      * [Guide to Creating Metadata for Your Dataset in Deep Blue Data](https://deepblue.lib.umich.edu/data/metadata-guidance)
      * [Help page](https://deepblue.lib.umich.edu/data/help?locale=en) 

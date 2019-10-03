@@ -1,7 +1,8 @@
 A list of resources that could be useful while working on the modelling of the RDF Phaidra Data Model.
 
 * [Metadata](#metadata)        
-     * [RDF Application Profiles](#rdf-application-profiles)  
+     * [Application Profiles](#application-profiles)       
+        * [RDF Application Profiles](#rdf-application-profiles)  
      * [User guidelines](#user-guidelines)
      * [Samvera Metadata Interest Group](#samvera-metadata-interest-group)
 * [Vocabularies](#vocabularies)
@@ -21,7 +22,11 @@ A list of resources that could be useful while working on the modelling of the R
 
 ## Metadata  
   
-### RDF Application Profiles     
+### Application Profiles
+
+* [**A Collection of Application Profiles for Digital Collections**](https://dlfmetadataassessment.github.io/MetadataSpecsClearinghouse/) - 26 Metadata Guideline documents provided by 18 institutions
+
+#### RDF Application Profiles     
      
 * [**Amherst College Digital Collections**](https://acdc.amherst.edu/) - This repository holds over one hundred thousand digitized art works, photographs, manuscripts, books, and other media from the Archives & Special Collections and the library’s Art & Architecture Collection:
     * [Draft Amherst College Digital Collections Metadata Profile](https://gitlab.amherst.edu/acdc/acdc-metadata-profile#manuscript)    

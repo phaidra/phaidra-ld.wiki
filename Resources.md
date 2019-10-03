@@ -30,7 +30,7 @@ A list of resources that could be useful while working on the modelling of the R
      * [Metadata Fields](https://arche.acdh.oeaw.ac.at/browser/formats-filenames-and-metadata#metadata)  
 * [**Oregon Digital**](https://www.oregondigital.org/catalog/) - Collections of the University of Oregon and Oregon State University: they are comprised of unique digitized and born-digital materials including photographs, articles, sheet music, manuscripts, ephemera, and more:
      * [Oregon Digital Metadata Dictionary](https://docs.google.com/spreadsheets/d/1umwlp3wqJZjfLMig84IxX2S6qVZWjOdIbzTIxrcTg7o/edit#gid=0)  
-* [**University of Houston Digital Library**](https://digital.lib.uh.edu/):
+* [**University of Houston Library's Bayou City DAMS**](https://digital.lib.uh.edu/):
     * [BCDAMS Metadata Application Profile](https://uhlibraries-digital.github.io/bcdams-map/)
     * [Metadata Dictionary](https://digital.lib.uh.edu/about/metadata)  
 * [**UC San Diego Library**](https://library.ucsd.edu/dc):
@@ -61,6 +61,8 @@ A list of resources that could be useful while working on the modelling of the R
      * [Quick-Start Metadata Guide](https://library.unt.edu/digital-projects-unit/metadata/quick-start-guide/)    
      * [Metadata Input Guidelines](https://library.unt.edu/digital-projects-unit/metadata/input-guidelines-descriptive/#metadata-input-guidelines)
      * [Creating Metadata: template forms](https://library.unt.edu/digital-projects-unit/partners/creating-metadata/)     
+* [**University of Houston Library's Bayou City DAMS**](https://digital.lib.uh.edu/):
+     * [Metadata Input Guidelines](https://vocab.lib.uh.edu/bcdams-map/guidelines)
 * [**Deep Blue Data**](https://deepblue.lib.umich.edu/data) (University of Michigan) - Repository offered by the University of Michigan Library that provides access and preservation services for **digital research data** that were developed or used in the support of research activities at U-M: 
      * [Guide to Creating Metadata for Your Dataset in Deep Blue Data](https://deepblue.lib.umich.edu/data/metadata-guidance)
      * [Help page](https://deepblue.lib.umich.edu/data/help?locale=en) 

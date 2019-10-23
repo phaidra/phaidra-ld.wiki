@@ -35,6 +35,7 @@
 | [Number of pages](#number-of-pages) | schema:numberOfPages |  |
 | [Page start](#page-start) | schema:pageStart |  |
 | [Page end](#page-end) | schema:pageEnd |  |
+| [Extent](#extent) | rdau:P60550  |  |
 | [Supplementary material](#supplementary-material) | bf:supplementaryContent |  |
 | [Awards](#awards) | bf:awards |  |
 | [Audience](#audience) | dcterms:audience |  |
@@ -562,6 +563,24 @@ The page on which the work ends; for example "138".
     "138"
   ]
 ```
+
+### Extent
+
+#### Description
+
+Use to represent the extent of a resource
+
+#### JSON-LD example
+
+```json
+  "rdau:P60550": [
+    {
+      "@value": "47 S. (Textteil), [24] Bl. (Bildteil) : zahlr. Ill.",
+      "@language": "deu"
+    }
+  ]
+```
+
 
 ### Description / Note
 

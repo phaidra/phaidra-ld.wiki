@@ -74,7 +74,7 @@ Relates a manifestation to an appellation of manifestation that consists of a co
 
 ### Identifier types
 
-Identifier types can be taken from http://id.loc.gov/vocabulary/identifiers.html
+Identifier types should be taken from http://id.loc.gov/vocabulary/identifiers.html if possible
 
 | Currently supported types | Type ID |
 | :----- | :----- |
@@ -82,6 +82,7 @@ Identifier types can be taken from http://id.loc.gov/vocabulary/identifiers.html
 | Handle | ids:hdl |
 | URI | ids:uri |
 | URN | ids:urn |
+| AC-Number | phaidra:acnumber |
 
 #### JSON-LD Example
 

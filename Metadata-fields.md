@@ -78,17 +78,17 @@ Identifier types can be taken from http://id.loc.gov/vocabulary/identifiers.html
 
 | Currently supported types | Type ID |
 | :----- | :----- |
-| DOI | http://id.loc.gov/vocabulary/identifiers/doi |
-| Handle | http://id.loc.gov/vocabulary/identifiers/hdl |
-| URI | http://id.loc.gov/vocabulary/identifiers/uri |
-| URN | http://id.loc.gov/vocabulary/identifiers/urn |
+| DOI | ids:doi |
+| Handle | ids:hdl |
+| URI | ids:uri |
+| URN | ids:urn |
 
 #### JSON-LD Example
 
 ```json
   "rdam:P30004": [
     {
-      "@type": "http://id.loc.gov/vocabulary/identifiers/doi",
+      "@type": "ids:doi",
       "@value": "10.5281/zenodo.579874"
     }
   ]
@@ -231,10 +231,10 @@ Identifier types can be taken from http://id.loc.gov/vocabulary/identifiers.html
 
 | Currently supported types | Type ID |
 | :----- | :----- |
-| ORCID | http://id.loc.gov/vocabulary/identifiers/orcid |
-| VIAF | http://id.loc.gov/vocabulary/identifiers/viaf |
-| GND | http://id.loc.gov/vocabulary/identifiers/gnd |
-| Wikidata | http://id.loc.gov/vocabulary/identifiers/wikidata |
+| ORCID | ids:orcid |
+| VIAF | ids:viaf |
+| GND | ids:gnd |
+| Wikidata | ids:wikidata |
 
 #### JSON-LD example
 
@@ -298,7 +298,7 @@ With ID
       ],
       "skos:exactMatch": [
         {
-           "@type": "http://id.loc.gov/vocabulary/identifiers/orcid",
+           "@type": "ids:orcid",
            "@value": "0000-0002-1825-0097"
         }
       ]
@@ -1480,6 +1480,7 @@ To specify the Mime type of a Resource.
 | ------------- | ------------- | ----- |
 | Phaidra | phaidra | https://phaidra.org/ontology/ |
 | BIBFRAME (v.2) | bf |	http://id.loc.gov/ontologies/bibframe/ |
+| LOC Standard Identifiers Scheme | ids | http://id.loc.gov/vocabulary/identifiers/ |
 | The Bibliographic Ontology | bibo | http://purl.org/ontology/bibo/ |
 | Bibliotek-o | bib |	https://bibliotek-o.org/ |
 | Classification Schemes | classSchemes | http://id.loc.gov/vocabulary/classSchemes |

@@ -76,7 +76,7 @@ Relates a manifestation to an appellation of manifestation that consists of a co
 
 Identifier types can be taken from http://id.loc.gov/vocabulary/identifiers.html
 
-| Currently supported types |
+| Currently supported types | Type ID |
 | :----- | :----- |
 | DOI | http://id.loc.gov/vocabulary/identifiers/doi |
 | Handle | http://id.loc.gov/vocabulary/identifiers/hdl |
@@ -229,7 +229,7 @@ The array of objects the role predicate is pointing at (eg authors) is [ordered 
 
 Identifier types can be taken from http://id.loc.gov/vocabulary/identifiers.html
 
-| Currently supported types |
+| Currently supported types | Type ID |
 | :----- | :----- |
 | ORCID | http://id.loc.gov/vocabulary/identifiers/orcid |
 | VIAF | http://id.loc.gov/vocabulary/identifiers/viaf |

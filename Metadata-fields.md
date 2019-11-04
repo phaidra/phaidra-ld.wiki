@@ -9,6 +9,7 @@
 
 | Field | Predicate | Note |
 | :---- | :---- | :---- |
+| [Alternate identifier](#alternate-identifier) | rdam:P30004 | for identifiers other than Phaidra PID |
 | [Type of resource](#type-of-resource) | dcterms:type | technical (eg audio) |
 | [Type of object](#type-of-object) | edm:hasType | type of described object (eg violin) |
 | [Genre](#genre) | schema:genre | content (eg comedy) |
@@ -63,6 +64,36 @@
 
 ## Fields
 
+### Alternate identifier
+
+#### Description
+
+An alternative identifier (other than Phaidra persistent identifier) that uniquely identifies the resource.
+
+Relates a manifestation to an appellation of manifestation that consists of a code, number, or other string, usually independent of natural language and social naming conventions, used to identify a manifestation.
+
+### Identifier types
+
+Identifier types can be taken from http://id.loc.gov/vocabulary/identifiers.html
+
+| Currently supported types |
+| :----- | :----- |
+| DOI | http://id.loc.gov/vocabulary/identifiers/doi |
+| Handle | http://id.loc.gov/vocabulary/identifiers/hdl |
+| URI | http://id.loc.gov/vocabulary/identifiers/uri |
+| URN | http://id.loc.gov/vocabulary/identifiers/urn |
+
+#### JSON-LD Example
+
+```json
+  "rdam:P30004": [
+    {
+      "@type": "http://id.loc.gov/vocabulary/identifiers/doi",
+      "@value": "10.5281/zenodo.579874"
+    }
+  ]
+```
+
 ### Type of resource
 
 #### Description
@@ -88,6 +119,7 @@ The Resource Type vocabulary defines concepts to identify the genre of a resourc
     }
   ]
 ```
+
 ### Type of object
 
 #### Description
@@ -193,6 +225,17 @@ TODO
 
 The array of objects the role predicate is pointing at (eg authors) is [ordered in @context](https://www.w3.org/2018/jsonld-cg-reports/json-ld/#sets-and-lists) as a @list.
 
+### Identifier types
+
+Identifier types can be taken from http://id.loc.gov/vocabulary/identifiers.html
+
+| Currently supported types |
+| :----- | :----- |
+| ORCID | http://id.loc.gov/vocabulary/identifiers/orcid |
+| VIAF | http://id.loc.gov/vocabulary/identifiers/viaf |
+| GND | http://id.loc.gov/vocabulary/identifiers/gnd |
+| Wikidata | http://id.loc.gov/vocabulary/identifiers/wikidata |
+
 #### JSON-LD example
 
 Personal
@@ -254,7 +297,10 @@ With ID
         }
       ],
       "skos:exactMatch": [
-        "http://id.loc.gov/rwo/agents/n50007142"
+        {
+           "@type": "http://id.loc.gov/vocabulary/identifiers/orcid",
+           "@value": "0000-0002-1825-0097"
+        }
       ]
     }
   ]

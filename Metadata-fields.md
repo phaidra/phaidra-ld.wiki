@@ -30,7 +30,8 @@
 | [Project](#project) | frapo:isOutputOf | "@type":"foaf:Project" |
 | [Study plan](#study-plan) | frapo:isOutputOf | "@type":"aaiso:Programme" |
 | [Associated with](#associated-with) | rdax:P00009 |  |
-| [Contained In](#contained-in) | rdau:P60101 or rdau:P60193 |  |
+| [Is contained in](#is-contained-in) | rdau:P60101 |  |
+| [Is in series](#is-in-series) | rdau:P60193 |  |
 | [Citation](#citation) | see [citation predicates](#citation-predicates) |  |
 | [Adaptation Of](#adaptation-of) | rdau:P60227 |  |
 | [Number of pages](#number-of-pages) | schema:numberOfPages |  |
@@ -427,13 +428,85 @@ Relates a resource to a designation for one or more regions of the world for whi
 ]
 ```
 
-### Contained In
+### Is contained in
 
 #### Description
 
-TODO
-
 rdau:P60101 (is contained in) - eg. part of a book - "Relates a resource to a larger resource of which a part is a discrete component."
+
+#### JSON-LD example
+
+```json
+"schema:pageStart": [
+  "4387"
+],
+"schema:pageEnd": [
+  "4394"
+],
+"rdau:P60101": [
+  {
+    "dce:title": [
+      {
+        "@type": "bf:Title",
+        "bf:mainTitle": [
+          {
+            "@value": "This is the main title",
+            "@language": "deu"
+          }
+        ],
+        "bf:subtitle": [
+          {
+            "@value": "This is subtitle",
+            "@language": "deu"
+          }
+        ]
+      }
+    ],
+    "role:edt": [
+      {
+        "@type": "schema:Person",
+        "schema:givenName": {
+          "@value": "Maxwell"
+        },
+        "schema:familyName": {
+          "@value": "Perkins"
+        }
+      }
+    ],
+    "rdau:P60193": [
+      {
+        "@type": "schema:CreativeWork",
+        "dce:title": [
+          {
+            "@type": "bf:Title",
+            "bf:mainTitle": [
+              {
+                "@value": "Book title"
+              }
+            ]
+          }
+        ],
+        "bibo:volume": [
+          "1"
+        ],
+        "bibo:issue": [
+          "10"
+        ],
+        "identifiers:issn": [
+          "0021-9738"
+        ],
+        "dcterms:issued": [
+          "2017-05"
+        ]
+      }
+    ]
+  }
+]
+```
+
+### Is in series
+
+#### Description
 
 rdau:P60193 (is in series) - eg. article in journal - "Relates a resource to a resource in which a part has been issued; a title of a larger resource appears on a part."
 

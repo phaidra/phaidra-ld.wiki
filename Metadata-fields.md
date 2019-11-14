@@ -1,5 +1,3 @@
-:exclamation: This specification is a draft :exclamation:
-
 * [Overview](#Overview) 
 * [Fields](#fields) 
 * [Namespaces](#namespaces) 

@@ -60,6 +60,7 @@
 | [Duration](#duration) | schema:duration |  |
 | [File name](#file-name) | ebucore:filename |  |
 | [MIME type](#mime-type) | ebucore:hasMimeType |  |
+| [System fields](#system-fields) | various | not visible in display component |
 
 ## Fields
 
@@ -1543,6 +1544,24 @@ To specify the Mime type of a Resource.
 ```json
   "ebucore:hasMimeType": [
     "image/tiff"
+  ]
+```
+
+### System fields
+
+#### Description
+
+These fields are meant to support system logic and are not relevant for the user.
+
+| Name        | Predicate           | Usage  |
+| ------------- | ------------- | ----- |
+| Tag | phaidra:systemTag | a tag for the purpose of identification or to give other information |
+
+#### JSON-LD example
+
+```json
+  "phaidra:systemTag": [
+    "whatever"
   ]
 ```
 

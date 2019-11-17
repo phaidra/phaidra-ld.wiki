@@ -60,7 +60,7 @@
 | [Duration](#duration) | schema:duration |  |
 | [File name](#file-name) | ebucore:filename |  |
 | [MIME type](#mime-type) | ebucore:hasMimeType |  |
-| [System fields](#system-fields) | various | not visible in display component |
+| [System fields](#system-fields) | various | by default not visible in display component |
 
 ## Fields
 

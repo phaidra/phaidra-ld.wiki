@@ -833,17 +833,21 @@ Keywords
   "dce:subject": [
     {
       "@type": "skos:Concept",
-      "skos:prefLabel": {
-        "@language": "eng",
-        "@value": "barbaricum"
-      }
+      "skos:prefLabel": [
+        {
+          "@language": "eng",
+          "@value": "barbaricum"
+        }
+      ]
     },
     {
       "@type": "skos:Concept",
-      "skos:prefLabel": {
-        "@language": "eng",
-        "@value": "rome"
-      }
+      "skos:prefLabel": [
+        {
+          "@language": "eng",
+          "@value": "rome"
+        }
+      ]
     }
   ]
 ```

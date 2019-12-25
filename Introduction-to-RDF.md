@@ -396,9 +396,10 @@ Now, in JSON-LD syntax:
            
 <br /><br />
          
-## Interesting resources
+## Interesting Resources
 
-**GLAM flavoured semantic web list**: https://github.com/ncarboni/GLAM-Semantic-Web                    
+* **GLAM flavoured semantic web list**: https://github.com/ncarboni/GLAM-Semantic-Web
+* **Awesome Ontologies for Digital Humanities**: https://github.com/albertmeronyo/awesome-humanities-ontologies
                         
               
                  

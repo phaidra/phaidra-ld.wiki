@@ -36,7 +36,7 @@ Nevertheless, as argued by Alexiev and Cobb [[6](#ref-6)], some limitations stil
      
 SKOS provides a means (i.e. **<skos:hasTopConcept>**) to highlight which concepts are “topmost in the hierarchical relations for that scheme” [[3](#ref-3)], thus assuring an efficient access to the entry points in the hierarchy [[4](#ref-4)]. There are “no integrity conditions enforcing this convention”, though [[3](#ref-3)].
                             
-In our case, the real navigation-enablers and entry points are represented by the facets, encoded in SKOS as **<skos:Collection>**. Although **<skos:hasTopConcept>** refers to concepts, not to collections, the use of this property within this context would be not only quite useless but also tricky, because it would display a “false” vocabulary structure. We thus decided to omit **<skos:HasTopConcept>**, adhering to the similar choice made in the Getty Vocabulary Program (GVP) ontology [[6](#ref-6)].
+In our case, the real navigation-enablers and entry points are represented by the facets, encoded in SKOS as **<skos:Collection>**. First, **<skos:hasTopConcept>** should refer to concepts, not to collections. Secondly, the use of this property within this context would be not only quite useless but also tricky, because it would display a “false” vocabulary structure. We thus decided to omit **<skos:HasTopConcept>**, adhering to the similar choice made in the Getty Vocabulary Program (GVP) ontology [[6](#ref-6)].
                        
 <br />     
                   

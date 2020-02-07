@@ -206,7 +206,7 @@ A name given to the resource. Typically, a Title will be a name by which the res
 
 #### Description
 
-[BCP 47 language tag](https://tools.ietf.org/html/bcp47)
+[MARC List for Languages](http://id.loc.gov/vocabulary/languages.html), see also [lang.js](https://github.com/phaidra/phaidra-vue-components/blob/master/src/utils/lang.js)
 
 #### JSON-LD example
 

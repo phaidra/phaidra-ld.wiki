@@ -990,9 +990,13 @@ Additional rights statement.
   ]
 ```
 
+### Funder
+
 #### Description
 
 Describes the funding agency associated with the resource.
+
+This field can also be nested inside [Project](#project)
 
 #### JSON-LD example
 
@@ -1040,6 +1044,18 @@ Describes the project that is associated with the resource.
       ],
       "skos:exactMatch": [
         "P25958"
+      ],
+      "frapo:hasFundingAgency": [
+        {
+          "@type": "frapo:FundingAgency",
+          "skos:prefLabel": {
+            "@value": "Austrian Science Fund",
+            "@language": "eng"
+          },
+          "skos:exactMatch": [
+            "http://dx.doi.org/10.13039/501100002428"
+          ]
+       }
       ]
     }
   ]

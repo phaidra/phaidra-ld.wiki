@@ -1038,7 +1038,7 @@ Describes the project that is associated with the resource.
       "foaf:homepage": [
         "http://meketre.org/"
       ],
-      "skos:notation": [
+      "skos:exactMatch": [
         "P25958"
       ]
     }

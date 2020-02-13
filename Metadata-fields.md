@@ -11,7 +11,7 @@
 | [Type of resource](#type-of-resource) | dcterms:type | technical (eg audio) |
 | [Type of object](#type-of-object) | edm:hasType | type of described object (eg violin) |
 | [Genre](#genre) | schema:genre | content (eg comedy) |
-| [Title](#title) | dce:title | |
+| [Title](#title) | dce:title | see [title type vocabulary](#title-type-vocabulary) |
 | [Language](#language) | dcterms:language |  |
 | [Roles](#roles) | role:`phaidra role code` | |
 | [Publisher](#publisher) | bf:provisionActivity | |
@@ -180,6 +180,13 @@ TODO see mods:relatedItem in samvera mapping
 #### Description
 
 A name given to the resource. Typically, a Title will be a name by which the resource is formally known.
+
+#### Title type vocabulary
+
+| Label | Class | Comment |
+| ----------------------- | ------------------------ | ----------------- |
+| <default> | bf:Title |  |
+| Parallel title | bf:ParallelTitle | Title in another language and/or script |
 
 #### JSON-LD Example
 

@@ -185,7 +185,7 @@ A name given to the resource. Typically, a Title will be a name by which the res
 
 | Label | Class | Comment |
 | ----------------------- | ------------------------ | ----------------- |
-| <default> | bf:Title |  |
+| Title | bf:Title |  |
 | Parallel title | bf:ParallelTitle | Title in another language and/or script |
 
 #### JSON-LD Example
@@ -718,7 +718,7 @@ Information, usually in textual form, on attributes of a resource or some aspect
 
 | Label | Class | Comment |
 | ----------------------- | ------------------------ | ----------------- |
-| <default> | bf:Note | General description |
+| Description | bf:Note | General description |
 | Abstract | bf:Summary | |
 | Remark | phaidra:Remark | Additional information |
 | Condition | arm:ConditionAssessment | Assessment and/or documentation of the physical condition of an item, including damage, material vulnerabilities, special storage requirements, etc. The assessment is generally the output of a condition assessment activity, and may or may not result in a conservator activity. |

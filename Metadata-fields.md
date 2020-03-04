@@ -731,10 +731,12 @@ Information, usually in textual form, on attributes of a resource or some aspect
   "bf:note": [
     {
       "@type": "bf:Note",
-      "skos:prefLabel": {
-        "@value": "This is a description",
-        "@language": "deu"
-      }
+      "skos:prefLabel": [
+        {
+          "@value": "This is a description",
+          "@language": "deu"
+        }
+      ]
     }
   ]
 ```
@@ -746,10 +748,12 @@ BIBFRAME, so the class would be from our own [vocabulary](#description-type-voca
   "bf:note": [
     {
       "@type": "phaidra:ConditionNote",
-      "skos:prefLabel": {
-        "@value": "Top-left corner damaged by plasma cannon",
-        "@language": "eng"
-      }
+      "skos:prefLabel": [
+        {
+          "@value": "Top-left corner damaged by plasma cannon",
+          "@language": "eng"
+        }
+      ]
     }
   ]
 ```
@@ -766,10 +770,12 @@ Table of contents of the described resource.
   "bf:tableOfContents": [
     {
       "@type": "bf:TableOfContents",
-      "skos:prefLabel": {
-        "@value": "Chapter 1\\nChapter 2",
-        "@language": "eng"
-      }
+      "skos:prefLabel": [
+        {
+          "@value": "Chapter 1\\nChapter 2",
+          "@language": "eng"
+        }
+      ]
     }
   ]
 ```
@@ -1011,10 +1017,12 @@ This field can also be nested inside [Project](#project)
   "frapo:hasFundingAgency": [
     {
       "@type": "frapo:FundingAgency",
-      "skos:prefLabel": {
-        "@value": "Austrian Science Fund",
-        "@language": "eng"
-      },
+      "skos:prefLabel": [
+        {
+          "@value": "Austrian Science Fund",
+          "@language": "eng"
+        }
+      ],
       "skos:exactMatch": [
         "http://dx.doi.org/10.13039/501100002428"
       ]
@@ -1055,10 +1063,12 @@ Describes the project that is associated with the resource.
       "frapo:hasFundingAgency": [
         {
           "@type": "frapo:FundingAgency",
-          "skos:prefLabel": {
-            "@value": "Austrian Science Fund",
-            "@language": "eng"
-          },
+          "skos:prefLabel": [
+            {
+              "@value": "Austrian Science Fund",
+              "@language": "eng"
+            }
+          ],
           "skos:exactMatch": [
             "http://dx.doi.org/10.13039/501100002428"
           ]

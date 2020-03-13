@@ -458,6 +458,8 @@ Relates a resource to a designation for one or more regions of the world for whi
 
 rdau:P60101 (is contained in) - eg. part of a book - "Relates a resource to a larger resource of which a part is a discrete component."
 
+Inside is-contained-in metadata, metadata about is-in-series and provision activity (publisher) can be nested.
+
 #### JSON-LD example
 
 ```json

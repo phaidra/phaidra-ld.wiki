@@ -523,7 +523,38 @@ rdau:P60101 (is contained in) - eg. part of a book - "Relates a resource to a la
           "2017-05"
         ]
       }
-    ]
+    ],
+    "bf:provisionActivity": [
+    {
+      "@type": "bf:Publication",
+      "bf:agent": [
+        {
+          "@type": "schema:Organization",
+          "schema:name": [
+            {
+              "@value": "Example Publishing"
+            }
+          ]
+        }
+      ],
+      "bf:place": [
+        {
+          "@type": "schema:Place",
+          "skos:prefLabel": [
+            {
+              "@value": "Graz"
+            }
+          ],
+          "skos:exactMatch": [
+            "http://vocab.getty.edu/page/tgn/7003097"
+          ],
+        }
+      ],
+      "bf:date": [
+        "1996"
+      ]
+    }
+  ]
   }
 ]
 ```

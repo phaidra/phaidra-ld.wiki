@@ -213,13 +213,31 @@ A name given to the resource. Typically, a Title will be a name by which the res
 
 #### Description
 
-[MARC List for Languages](http://id.loc.gov/vocabulary/languages.html), see also [lang.js](https://github.com/phaidra/phaidra-vue-components/blob/master/src/utils/lang.js)
+It could be a code from [MARC List for Languages](http://id.loc.gov/vocabulary/languages.html), see also [lang.js](https://github.com/phaidra/phaidra-vue-components/blob/master/src/utils/lang.js)
+
+or a vocabulary value.
 
 #### JSON-LD example
 
 ```json
   "dcterms:language": [
-    "deu"
+    "ara",
+    {
+      "@type": "skos:Concept",
+      "skos:prefLabel": [
+        {
+          "@value": "Lebanese",
+          "@language": "eng"
+        },
+        {
+          "@value": "Libanesisch-Arabisch",
+          "@language": "deu"
+        }
+      ],
+      "skos:exactMatch": [
+        "https://pid.phaidra.org/vocabulary/MKXZ-SARM"
+      ]
+    }
   ]
 ```
 
@@ -1478,8 +1496,23 @@ Languages in which subtitles/captions are available.
 
 ```json
   "schema:subtitleLanguage": [
-    "eng",
-    "deu"
+    "ara",
+    {
+      "@type": "skos:Concept",
+      "skos:prefLabel": [
+        {
+          "@value": "Lebanese",
+          "@language": "eng"
+        },
+        {
+          "@value": "Libanesisch-Arabisch",
+          "@language": "deu"
+        }
+      ],
+      "skos:exactMatch": [
+        "https://pid.phaidra.org/vocabulary/MKXZ-SARM"
+      ]
+    }
   ]
 ```
 
@@ -1493,8 +1526,23 @@ A language someone may use with or at the item, service or place.
 
 ```json
   "schema:availableLanguage": [
-    "eng",
-    "deu"
+    "ara",
+    {
+      "@type": "skos:Concept",
+      "skos:prefLabel": [
+        {
+          "@value": "Lebanese",
+          "@language": "eng"
+        },
+        {
+          "@value": "Libanesisch-Arabisch",
+          "@language": "deu"
+        }
+      ],
+      "skos:exactMatch": [
+        "https://pid.phaidra.org/vocabulary/MKXZ-SARM"
+      ]
+    }
   ]
 ```
 

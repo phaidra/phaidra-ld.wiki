@@ -499,6 +499,15 @@ Inside is-contained-in metadata, metadata about series (rdau:P60193) and publish
         }
       }
     ],
+    "schema:pageStart": [
+      "11"
+    ],
+    "schema:pageEnd": [
+      "12"
+    ],
+    "ids:isbn": [
+      "0021-9738"
+    ],
     "rdau:P60193": [
       {
         "@type": "schema:CreativeWork",
@@ -518,7 +527,7 @@ Inside is-contained-in metadata, metadata about series (rdau:P60193) and publish
         "bibo:issue": [
           "10"
         ],
-        "identifiers:issn": [
+        "ids:issn": [
           "0021-9738"
         ],
         "dcterms:issued": [
@@ -595,7 +604,7 @@ rdau:P60193 (is in series) - eg. article in journal - "Relates a resource to a r
       "bibo:issue": [
         "10"
       ],
-      "identifiers:issn": [
+      "ids:issn": [
         "0021-9738"
       ],
       "dcterms:issued": [

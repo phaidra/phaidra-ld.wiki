@@ -4,7 +4,7 @@
 
 ## Imported metadata
 
-| Field | Maps to predicate | Comment |
+| Field (HoPla system) | Maps to predicate | Comment |
 | :---- | :---- | :---- |
 | title | dce:title | in language of `lang` |
 | title_eng | dce:title | `"@type": "bf:ParallelTitle"` |

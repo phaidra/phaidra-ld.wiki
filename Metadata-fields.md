@@ -499,12 +499,6 @@ Inside is-contained-in metadata, metadata about series (rdau:P60193) and publish
         }
       }
     ],
-    "schema:pageStart": [
-      "11"
-    ],
-    "schema:pageEnd": [
-      "12"
-    ],
     "ids:isbn": [
       "0021-9738"
     ],

@@ -111,7 +111,7 @@ The Resource Type vocabulary defines concepts to identify the genre of a resourc
       "@type": "skos:Concept",
       "skos:prefLabel": [
         {
-          "@value": "still image"
+          "@value": "image"
         }
       ],
       "skos:exactMatch": [

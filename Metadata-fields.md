@@ -115,7 +115,7 @@ The Resource Type vocabulary defines concepts to identify the genre of a resourc
         }
       ],
       "skos:exactMatch": [
-        "http://purl.org/coar/resource_type/c_ecc8"
+        "https://pid.phaidra.org/vocabulary/44TN-P1S0"
       ]
     }
   ]

@@ -1591,10 +1591,20 @@ Technical specification relating to the encoding of a resource.
 #### JSON-LD example
 
 ```json
-  "dce:format": [
-    "Dolby Digital 5.1",
-    "Stereo 2.0"
-  ]
+dce:format: [
+  {
+    @type: "skos:Concept",
+    skos:exactMatch: [
+      "https://pid.phaidra.org/vocabulary/FRJJ-4376"
+    ],
+    skos:prefLabel: [
+      {
+        @value: "DTS",
+        @language: "eng"
+      }
+    ]
+  }
+]
 ```
 
 ### Carrier type

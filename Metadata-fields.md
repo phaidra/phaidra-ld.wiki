@@ -160,12 +160,12 @@ Genre of the creative work, broadcast channel or group.
       "@type": "skos:Concept",
       "rdfs:label": [
         {
-          "@value": "science-fiction film",
+          "@value": "science-fiction",
           "@language": "eng"
         }
       ],
       "skos:exactMatch": [
-        "http://vocab.getty.edu/aat/300375155"
+        "https://pid.phaidra.org/vocabulary/YV6T-SWAF"
       ]
     }
   ]

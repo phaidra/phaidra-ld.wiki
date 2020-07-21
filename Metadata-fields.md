@@ -1195,8 +1195,15 @@ A URL linking to a related resource.
   "rdfs:seeAlso": [
     {
       "@type": "schema:URL",
-      "schema:url": "http://users.unimi.it/museozoo/TavoleParietali/Cd/html/0079.html",
-      "rdfs:label": "Università degli Studi di Milano, Leuckart Tafel XXXVIII"
+      "schema:url": [
+        "http://users.unimi.it/museozoo/TavoleParietali/Cd/html/0079.html"
+      ],
+      "skos:prefLabel": [
+        {
+          "@value": "Università degli Studi di Milano, Leuckart Tafel XXXVIII",
+          "@language": "deu"
+        }
+      ]
     }
   ]
 ```

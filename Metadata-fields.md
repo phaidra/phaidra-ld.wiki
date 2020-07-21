@@ -28,6 +28,7 @@
 | [Project](#project) | frapo:isOutputOf | "@type":"foaf:Project" |
 | [Study plan](#study-plan) | frapo:isOutputOf | "@type":"aaiso:Programme" |
 | [Associated with](#associated-with) | rdax:P00009 |  |
+| [Link](#link) | rdfs:seeAlso |  |
 | [Is contained in](#is-contained-in) | rdau:P60101 |  |
 | [Is in series](#is-in-series) | rdau:P60193 |  |
 | [Citation](#citation) | see [citation predicates](#citation-predicates) |  |
@@ -1178,6 +1179,24 @@ Relates an RDA entity to a corporate body who is associated with an entity.
       "skos:exactMatch": [
         "https://pid.phaidra.org/univie-org/WWYA-96YK"
       ]
+    }
+  ]
+```
+
+### Link
+
+#### Description
+
+A URL linking to a related resource.
+
+#### JSON-LD example
+
+```json
+  "rdfs:seeAlso": [
+    {
+      "@type": "schema:URL",
+      "schema:url": "http://users.unimi.it/museozoo/TavoleParietali/Cd/html/0079.html",
+      "rdfs:label": "Università degli Studi di Milano, Leuckart Tafel XXXVIII"
     }
   ]
 ```

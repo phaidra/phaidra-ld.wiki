@@ -50,6 +50,7 @@
 | [Width](#width) | schema:width |  |
 | [Height](#height) | schema:height |  |
 | [Depth](#depth) | schema:depth |  |
+| [Diameter](#diameter) | vra:diameter |  |
 | [Weight](#weight) | schema:weight |  |
 | [Provenance](#provenance) | dcterms:provenance |  |
 | [Georeference](#georeference) | see [spatial predicates](#spatial-predicates) |  |
@@ -1415,6 +1416,28 @@ The depth of the item.
 
 ```json
   "schema:depth": [
+    {
+      "@type": "schema:QuantitativeValue",
+      "schema:unitCode": [
+        "CMT"
+      ],
+      "schema:value": [
+        "10"
+      ]
+    }
+  ]
+```
+
+### Diameter
+
+#### Description
+
+The diameter of the item.
+
+#### JSON-LD example
+
+```json
+  "vra:diameter": [
     {
       "@type": "schema:QuantitativeValue",
       "schema:unitCode": [

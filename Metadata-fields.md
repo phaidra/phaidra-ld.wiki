@@ -32,7 +32,7 @@
 | [Is contained in](#is-contained-in) | rdau:P60101 |  |
 | [Is in series](#is-in-series) | rdau:P60193 |  |
 | [Citation](#citation) | see [citation predicates](#citation-predicates) |  |
-| [Adaptation Of](#adaptation-of) | rdau:P60227 |  |
+| [Motion picture adaptation of](#motion-picture-adaptation-of) | rdau:P60227 |  |
 | [Number of pages](#number-of-pages) | schema:numberOfPages |  |
 | [Page start](#page-start) | schema:pageStart |  |
 | [Page end](#page-end) | schema:pageEnd |  |
@@ -668,11 +668,11 @@ The citations characterized may be either direct and explicit (as in the referen
 ]
 ```
 
-### Adaptation of
+### Motion picture adaptation of
 
 #### Description
 
-Relates a work to a work that has been modified for a purpose, use, or medium other than that for which it was originally intended.
+Relates a resource to a resource that is adapted as a motion picture.
 
 #### JSON-LD example
 

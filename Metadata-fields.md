@@ -1679,7 +1679,7 @@ Relates a resource to a categorization reflecting a format of a storage medium a
         }
       ],
       "skos:exactMatch": [
-        "https://vocab.phaidra.org/vocabulary/X627-FCV9"
+        "https://pid.phaidra.org/vocabulary/X627-FCV9"
       ]
     }
   ]

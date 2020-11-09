@@ -1482,7 +1482,7 @@ A statement of any changes in ownership and custody of the resource since its cr
 #### JSON-LD example
 
 ```json
-  "dctems:provenance": [
+  "dcterms:provenance": [
     {
       "@type": "dcterms:ProvenanceStatement",
       "skos:prefLabel": [

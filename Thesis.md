@@ -30,8 +30,6 @@
 
 ## Decisions
 
-* We'll subtype the "main theses file" member, the relationship stays the same "pcdm:hasMember"
-* We will not duplicate any metadata in the member objects - except for main theses title
 * Members not in search results, only containers - but ev list them in containers's search result box
 
 Hopla2 meeting 26.11.2018
@@ -233,68 +231,6 @@ Hopla2 meeting 26.11.2018
 
 ```
 
-## Thesis PDF JSON-LD example
-
-In most of the cases when someone/something asks for PDS metadata this should be automatically merged with the container metadata.
-
-```json
-{
-  "metadata": {
-    "json-ld": {
-      "dce:title": [
-        {
-          "@type": "bf:Title",
-          "bf:mainTitle": [
-            {
-              "@language": "eng",
-              "@value": "title deckblatt, falls vorhanden"
-            }
-          ],
-          "bf:subtitle": [
-            {
-              "@language": "eng",
-              "@value": "example subtitle"
-            }
-          ]
-        }
-      ],
-      "dcterms:language": [
-        "deu"
-      ],
-      "dcterms:type": [
-        {
-          "@type": "skos:Concept",
-          "rdfs:label": [
-            {
-              "@language": "deu",
-              "@value": "text"
-            }
-          ],
-          "skos:exactMatch": [
-            "http://purl.org/coar/resource_type/c_18cf"
-          ]
-        }
-      ],
-      "dcterms:issued": [
-        "2018-10-29"
-      ],
-      "schema:numberOfPages": [
-        "60"
-      ],
-      "ebucore:filename": [
-        "test.pdf"
-      ],
-      "ebucore:hasMimeType": [
-        "application/pdf"
-      ],
-      "edm:rights": [
-        "http://rightsstatements.org/vocab/InC/1.0/"
-      ]
-    }
-  }
-}
-
-```
 
 ## See also
 

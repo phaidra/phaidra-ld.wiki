@@ -32,8 +32,8 @@
 | [Is contained in](#is-contained-in) | rdau:P60101 |  |
 | [Is in series](#is-in-series) | rdau:P60193 |  |
 | [Citation](#citation) | see [citation predicates](#citation-predicates) |  |
-| [Instance of work](#instance-of-work) | bf:instanceOf | "@type":"bf:Work" |
-| [Motion picture adaptation of](#motion-picture-adaptation-of) | rdau:P60227 |  |
+| [Instance of work](#instance-of-work) | bf:instanceOf | "@type":"schema:CreativeWork" |
+| [Motion picture adaptation of](#motion-picture-adaptation-of) | rdau:P60227 | "@type":"schema:CreativeWork"  |
 | [Number of pages](#number-of-pages) | schema:numberOfPages |  |
 | [Page start](#page-start) | schema:pageStart |  |
 | [Page end](#page-end) | schema:pageEnd |  |

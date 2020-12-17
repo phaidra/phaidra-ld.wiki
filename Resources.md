@@ -94,7 +94,8 @@ The scope of this group concentrates primarily on metadata as it relates to Samv
 * [**LOV (Linked Open Vocabularies)**](https://lov.linkeddata.es/dataset/lov/vocabs) - The vocabulary collection is maintained by the LOV team of curators in charge of validating and inserting vocabularies in the LOV data base and assigning them a detailed review (updated on a yearly basis).
 * [**BARTOC**](https://bartoc.org/) - A database of Knowledge Organization Systems and KOS related Registries, developed by the Basel University Library, Switzerland. BARTOC includes any kind of KOS from any subject area, in any language, any publication format, and any form of accessibility.    
 * [**BARTOC Skosmos Browser**](https://bartoc-skosmos.unibas.ch/en/) - It provides access to SKOS concepts & vocabularies via BARTOC's SPARQL endpoint.
-* [**Open Metadata Registry**](http://metadataregistry.org/vocabulary/list.html) - It provides services to developers and consumers of controlled vocabularies and is one of the first production deployments of the RDF-based Semantic Web Community's SKOS.    
+* [**Open Metadata Registry**](http://metadataregistry.org/vocabulary/list.html) - It provides services to developers and consumers of controlled vocabularies and is one of the first production deployments of the RDF-based Semantic Web Community's SKOS.  
+* [**CESSDA Vocabulary Service**](https://vocabularies.cessda.eu/) - The service is provided by the Consortium of European Social Science Data Archives (CESSDA).  
 * For a longer list, look into Appendix B of [NISO (2017). Issues in vocabulary management: A
 technical report of the National Information Standards Organization, NISO TR-06-2017.](https://groups.niso.org/apps/group_public/download.php/18410/NISO_TR-06-2017_Iss%E2%80%A6) 
 

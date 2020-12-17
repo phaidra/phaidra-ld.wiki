@@ -141,6 +141,7 @@ technical report of the National Information Standards Organization, NISO TR-06-
 * [**UNT Vocabularies**](https://digital2.library.unt.edu/vocabularies/) - Controlled Vocabularies used by the **University of North Texas** Libraries digital infrastructure which includes: The UNT Digital Library, The Portal to Texas History, and the Gateway to Oklahoma History. 
 * [**Vocabularies of the Bibliothèque nationale de France**](https://data.bnf.fr/en/en/vocabulary/) - Vocabularies used at the **Bibliothèque Nationale de France**.  
 * [**ACDH Vocabularies**](https://vocabs.acdh.oeaw.ac.at/en/) - see for example [Iron-Age-Danube Thesaurus](https://vocabs.acdh.oeaw.ac.at/iad_thesaurus/en/), [travel!digital Thesaurus](https://vocabs.acdh.oeaw.ac.at/traveldigital_thesaurus/en/), [ARCHE Resource Type Category](https://vocabs.acdh.oeaw.ac.at/arche_category/en/)
+* [**ELSST Thesaurus**](https://thesauri.cessda.eu/elsst/en/index/D) - The European Language Social Science Thesaurus (ELSST) is a broad-based, multilingual thesaurus for the social sciences. It is owned and published by the Consortium of European Social Science Data Archives (CESSDA) and its national Service Providers. The thesaurus consists of over 3,000 concepts and covers the core social science disciplines: politics, sociology, economics, education, law, crime, demography, health, employment, information and communication technology and, increasingly, environmental science.
 
 <br />
         

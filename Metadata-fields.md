@@ -9,7 +9,7 @@
 | :---- | :---- | :---- |
 | [Alternate identifier](#alternate-identifier) | rdam:P30004 | for identifiers other than Phaidra PID |
 | [Type of resource](#type-of-resource) | dcterms:type | technical (eg audio) |
-| [Type of object](#type-of-object) | edm:hasType | type of described object (eg violin) |
+| [Type of object](#type-of-object) | edm:hasType | type of described object (eg journal article) |
 | [Genre](#genre) | schema:genre | content (eg comedy) |
 | [Title](#title) | dce:title | see [title type vocabulary](#title-type-vocabulary) |
 | [Language](#language) | dcterms:language |  |

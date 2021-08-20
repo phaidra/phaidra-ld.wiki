@@ -138,12 +138,12 @@ A term or terms that designate a category characterizing a particular style, for
       "@type": "skos:Concept",
       "skos:prefLabel": [
         {
-          "@value": "railroad bridge",
+          "@value": "astronomical photography",
           "@language": "eng"
         }
       ],
       "skos:exactMatch": [
-        "http://vocab.getty.edu/aat/300007893"
+        "http://vocab.getty.edu/aat/300134506"
       ]
     }
   ]

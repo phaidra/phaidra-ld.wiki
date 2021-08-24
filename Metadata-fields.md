@@ -1306,12 +1306,12 @@ The substance of which a work or an image is composed.
       "@type": "vra:Material",
       "skos:prefLabel": [
         {
-          "@value": "shampoo",
+          "@value": "black marble",
           "@language": "eng"
         }
       ],
       "skos:exactMatch": [
-        "http://vocab.getty.edu/aat/300265588"
+        "http://vocab.getty.edu/aat/300011484"
       ]
     },
     {

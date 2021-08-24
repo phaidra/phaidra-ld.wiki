@@ -1641,16 +1641,16 @@ Technical specification relating to the encoding of a resource.
 #### JSON-LD example
 
 ```json
-dce:format: [
+"dce:format": [
   {
-    @type: "skos:Concept",
-    skos:exactMatch: [
+    "@type": "skos:Concept",
+    "skos:exactMatch": [
       "https://pid.phaidra.org/vocabulary/FRJJ-4376"
     ],
-    skos:prefLabel: [
+    "skos:prefLabel": [
       {
-        @value: "DTS",
-        @language: "eng"
+        "@value": "DTS",
+        "@language": "eng"
       }
     ]
   }

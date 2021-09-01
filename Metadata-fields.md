@@ -186,10 +186,10 @@ A name given to the resource. Typically, a Title will be a name by which the res
 
 #### Title type vocabulary
 
-| Label | Class | Comment |
-| ----------------------- | ------------------------ | ----------------- |
-| Title | bf:Title |  |
-| Parallel title | bf:ParallelTitle | Title in another language and/or script |
+| Label | Class |
+| ----------------------- | ------------------------ |
+| Title | bf:Title |
+| Parallel title | bf:ParallelTitle |
 
 #### JSON-LD Example
 

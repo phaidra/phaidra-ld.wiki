@@ -264,6 +264,9 @@ Identifier types can be taken from http://id.loc.gov/vocabulary/identifiers.html
 | VIAF | ids:viaf |
 | GND | ids:gnd |
 | Wikidata | ids:wikidata |
+| LCNAF | ids:lcnaf |
+| ISNI | ids:isni |
+| URI | ids:uri |
 
 #### JSON-LD example
 

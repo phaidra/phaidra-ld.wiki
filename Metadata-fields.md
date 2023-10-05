@@ -779,7 +779,7 @@ Information, usually in textual form, on attributes of a resource or some aspect
 | Label | Class | Comment |
 | ----------------------- | ------------------------ | ----------------- |
 | Description | bf:Note | General description |
-| Abstract | bf:Summary | |
+| Abstract | bf:Summary | Abstract |
 | Remark | phaidra:Remark | Additional information |
 | Condition | arm:ConditionAssessment | Assessment and/or documentation of the physical condition of an item, including damage, material vulnerabilities, special storage requirements, etc. The assessment is generally the output of a condition assessment activity, and may or may not result in a conservator activity. |
 | Reproduction note | phaidra:ReproductionNote | States if the analogue object is a copy or an original |

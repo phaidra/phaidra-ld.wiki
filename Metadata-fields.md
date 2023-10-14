@@ -77,7 +77,7 @@ Relates a manifestation to an appellation of manifestation that consists of a co
 
 ### Identifier types
 
-Identifier types should be taken from http://id.loc.gov/vocabulary/identifiers.html if possible
+Identifier types should be taken from http://id.loc.gov/vocabulary/identifiers.html if possible.
 
 | Currently supported types | Type ID |
 | :----- | :----- |
@@ -176,13 +176,13 @@ Genre of the creative work, broadcast channel or group.
 
 ### Membership
 
-TODO see mods:relatedItem in samvera mapping
+TODO See mods:relatedItem in Samvera mapping.
 
 ### Title 
 
 #### Description
 
-A name given to the resource. Typically, a Title will be a name by which the resource is formally known.
+A name given to the resource. Typically, a title will be a name by which the resource is formally known.
 
 #### Title type vocabulary
 
@@ -216,9 +216,7 @@ A name given to the resource. Typically, a Title will be a name by which the res
 
 #### Description
 
-It could be a code from [MARC List for Languages](http://id.loc.gov/vocabulary/languages.html), see also [lang.js](https://github.com/phaidra/phaidra-vue-components/blob/master/src/utils/lang.js)
-
-or a vocabulary value.
+It could be a code from [MARC List for Languages](http://id.loc.gov/vocabulary/languages.html), see also [lang.js](https://github.com/phaidra/phaidra-vue-components/blob/master/src/utils/lang.js) or a vocabulary value.
 
 #### JSON-LD example
 
@@ -248,15 +246,15 @@ or a vocabulary value.
 
 #### Description
 
-Contributors. The list of possible roles comes from [MARC Code List for Relators](https://www.loc.gov/marc/relators/relaterm.html) with following Phaidra extensions:
+Contributors. The list of possible roles comes from [MARC Code List for Relators](https://www.loc.gov/marc/relators/relaterm.html) with the following Phaidra extensions:
 
 TODO
 
-The array of objects the role predicate is pointing at (eg authors) is [ordered in @context](https://www.w3.org/2018/jsonld-cg-reports/json-ld/#sets-and-lists) as a @list.
+The array of objects the role predicate is pointing at (e.g. authors) is [ordered in @context](https://www.w3.org/2018/jsonld-cg-reports/json-ld/#sets-and-lists) as a @list.
 
 ### Identifier types
 
-Identifier types can be taken from http://id.loc.gov/vocabulary/identifiers.html
+Identifier types can be taken from http://id.loc.gov/vocabulary/identifiers.html.
 
 | Currently supported types | Type ID |
 | :----- | :----- |
@@ -386,7 +384,7 @@ With ID
 
 Information on awards associated with the described resource.
 
-:exclamation: Bibframe says this should be literal, but I can see it being exactMatch to some awards vocabulary? So I keep it as skos:Concept.
+:exclamation: BIBFRAME says this should be literal, but I can see it being exactMatch to some awards vocabulary? So I keep it as skos:Concept.
 
 #### JSON-LD example
 
@@ -416,7 +414,7 @@ Information on awards associated with the described resource.
 
 #### Description
 
-A class of entity for whom the resource is intended or useful. Eg. age restriction.
+A class of entity for whom the resource is intended or useful, e.g. age restriction.
 
 #### JSON-LD example
 
@@ -462,7 +460,7 @@ Relates a resource to a designation for one or more regions of the world for whi
 
 #### Description
 
-rdau:P60101 (is contained in) - eg. part of a book - "Relates a resource to a larger resource of which a part is a discrete component."
+rdau:P60101 (is contained in) - eg. part of a book - "Relates a resource to a larger resource of which a part is a discrete component".
 
 Inside is-contained-in metadata, metadata about series (rdau:P60193) and publisher (bf:provisionActivity) can be nested.
 
@@ -574,7 +572,7 @@ Inside is-contained-in metadata, metadata about series (rdau:P60193) and publish
 
 #### Description
 
-rdau:P60193 (is in series) - eg. article in journal - "Relates a resource to a resource in which a part has been issued; a title of a larger resource appears on a part."
+rdau:P60193 (is in series) - eg. article in journal - "Relates a resource to a resource in which a part has been issued; a title of a larger resource appears on a part".
 
 #### JSON-LD example
 
@@ -726,7 +724,7 @@ The number of pages in the resource.
 
 #### Description
 
-The page on which the work starts; for example "135".
+The page on which the work starts; for example, "135".
 
 #### JSON-LD example
 
@@ -754,7 +752,7 @@ The page on which the work ends; for example "138".
 
 #### Description
 
-Use to represent the extent of a resource
+Use to represent the extent of a resource.
 
 #### JSON-LD example
 
@@ -801,8 +799,7 @@ Information, usually in textual form, on attributes of a resource or some aspect
   ]
 ```
 
-A note may have a type, expressed by class. There are no specific note classes defined within
-BIBFRAME, so the class would be from our own [vocabulary](#description-type-vocabulary). 
+A note may have a type, expressed by class. There are no specific note classes defined within BIBFRAME, so the class would be from our own [vocabulary](#description-type-vocabulary). 
 
 ```json
   "bf:note": [
@@ -1003,7 +1000,7 @@ The temporalCoverage indicates the period that the content applies to, i.e. that
 
 #### Description
 
-Material such as an index, bibliography, appendix intended to supplement the primary content of a resource.
+Material such as an index, bibliography, and appendix intended to supplement the primary content of a resource.
 
 #### JSON-LD example
 
@@ -1069,7 +1066,7 @@ Additional rights statement.
 
 Describes the funding agency associated with the resource.
 
-This field can also be nested inside [Project](#project)
+This field can also be nested inside [Project](#project).
 
 #### JSON-LD example
 
@@ -1167,7 +1164,7 @@ Study plan that is associated with the resource.
 
 #### Description
 
-Relates an RDA entity to a corporate body who is associated with an entity.
+Relates an RDA entity to a corporate body that is associated with an entity.
 
 #### JSON-LD example
 
@@ -1262,15 +1259,13 @@ Location in the holding agency where the item is shelved or stored.
 
 #### Description
 
-All marks or written words added to the object at the time of production or in its subsequent
-history, including signatures, dates, dedications, texts, and colophons, as well as marks, such as the
-stamps of silversmiths, publishers, or printers.
+All marks or written words added to the object at the time of production or in its subsequent history, including signatures, dates, dedications, texts, and colophons, as well as marks, such as the stamps of silversmiths, publishers, or printers.
 
 TODO component variants
 
 #### JSON-LD example
 
-:exclamation: The text should probably be under vra:text but it does not bring much (?) so I stay with skos:prefLabel
+:exclamation: The text should probably be under vra:text but it does not bring much (?) so I stay with skos:prefLabel.
 
 ```json
   "vra:hasInscription": [
@@ -1333,8 +1328,7 @@ The substance of which a work or an image is composed.
 
 #### Description
 
-The production or manufacturing processes, techniques, and methods incorporated in the
-fabrication or alteration of the work or image.
+The production or manufacturing processes, techniques, and methods incorporated in the fabrication or alteration of the work or image.
 
 TODO component variants
 
@@ -1558,7 +1552,7 @@ A statement of any changes in ownership and custody of the resource since its cr
 
 #### Description
 
-Ratio of the dimensions of a form contained or embodied in a resource to the dimensions of the entity it represents, e.g., for images or cartographic resources.
+The ratio of the dimensions of a form contained or embodied in a resource to the dimensions of the entity it represents, e.g., for images or cartographic resources.
 
 #### JSON-LD example
 
@@ -1721,7 +1715,7 @@ The name of the file containing the Resource.
 
 #### Description
 
-To specify the Mime type of a Resource.
+To specify the MIME type of a resource.
 
 #### JSON-LD example
 
@@ -1735,7 +1729,7 @@ To specify the Mime type of a Resource.
 
 #### Description
 
-These fields are meant to support system logic and are not relevant for the user.
+These fields are meant to support system logic and are not relevant to the user.
 
 | Name        | Predicate           | Usage  |
 | ------------- | ------------- | ----- |

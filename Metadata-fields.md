@@ -8,9 +8,9 @@
 | Field | Predicate | Note |
 | :---- | :---- | :---- |
 | [Alternate identifier](#alternate-identifier) | rdam:P30004 | for identifiers other than Phaidra PID |
-| [Type of resource](#type-of-resource) | dcterms:type | technical (eg audio) |
-| [Type of object](#type-of-object) | edm:hasType | type of described object (eg journal article) |
-| [Genre](#genre) | schema:genre | content (eg comedy) |
+| [Type of resource](#type-of-resource) | dcterms:type | technical (e.g. audio) |
+| [Type of object](#type-of-object) | edm:hasType | type of described object (e.g. journal article) |
+| [Genre](#genre) | schema:genre | content (e.g. comedy) |
 | [Title](#title) | dce:title | see [title type vocabulary](#title-type-vocabulary) |
 | [Language](#language) | dcterms:language |  |
 | [Roles](#roles) | role:`phaidra role code` | |
@@ -572,7 +572,7 @@ Inside is-contained-in metadata, metadata about series (rdau:P60193) and publish
 
 #### Description
 
-rdau:P60193 (is in series) - eg. article in journal - "Relates a resource to a resource in which a part has been issued; a title of a larger resource appears on a part".
+rdau:P60193 (is in series) - e.g. article in journal - "Relates a resource to a resource in which a part has been issued; a title of a larger resource appears on a part".
 
 #### JSON-LD example
 
@@ -724,7 +724,7 @@ The number of pages in the resource.
 
 #### Description
 
-The page on which the work starts; for example, "135".
+The page on which the work starts. For example, "135".
 
 #### JSON-LD example
 
@@ -738,7 +738,7 @@ The page on which the work starts; for example, "135".
 
 #### Description
 
-The page on which the work ends; for example "138".
+The page on which the work ends. For example, "138".
 
 #### JSON-LD example
 
@@ -781,7 +781,7 @@ Information, usually in textual form, on attributes of a resource or some aspect
 | Remark | phaidra:Remark | Additional information |
 | Condition | arm:ConditionAssessment | Assessment and/or documentation of the physical condition of an item, including damage, material vulnerabilities, special storage requirements, etc. The assessment is generally the output of a condition assessment activity, and may or may not result in a conservator activity. |
 | Reproduction note | phaidra:ReproductionNote | States if the analogue object is a copy or an original |
-| Digitization note | phaidra:DigitizationNote | Describes the digitization process (eg. scanner, OCR process...) |
+| Digitization note | phaidra:DigitizationNote | Describes the digitization process (e.g. scanner, OCR process...) |
 
 #### JSON-LD example
 
@@ -1552,7 +1552,7 @@ A statement of any changes in ownership and custody of the resource since its cr
 
 #### Description
 
-The ratio of the dimensions of a form contained or embodied in a resource to the dimensions of the entity it represents, e.g., for images or cartographic resources.
+The ratio of the dimensions of a form contained or embodied in a resource to the dimensions of the entity it represents, e.g. for images or cartographic resources.
 
 #### JSON-LD example
 

@@ -514,7 +514,7 @@ Inside is-contained-in metadata, metadata about series (rdau:P60193) and publish
             "@type": "bf:Title",
             "bf:mainTitle": [
               {
-                "@value": "Book title"
+                "@value": "Book or series title"
               }
             ]
           }

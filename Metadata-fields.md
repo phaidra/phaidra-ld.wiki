@@ -19,6 +19,7 @@
 | [Table of contents](#table-of-contents) | bf:TableOfContents | "@type": "bf:TableOfContents" |
 | [Simple subject](#simple-subject) | dcterms:subject | "@type":"skos:Concept" |
 | [Complex subject](#complex-subject) | dcterms:subject | "@type":"phaidra:Subject" |
+| [Level of description](#level-of-description) | phaidra:levelOfDescription | |
 | [Keywords](#keywords) | dce:subject | |
 | [Date](#date) | see [date predicates](#date-predicates) | |
 | [Temporal coverage](#temporal-coverage) | dcterms:temporal | |
@@ -882,11 +883,47 @@ Points to an external concept (`skos:exactMatch`).
 
 Defines an RDF object describing a particular subject of the digital object.
 
+#### JSON-LD example
+
 ```json
   "dcterms:subject": [ 
     {
       "@type":"phaidra:Subject",
       ... can contain all fields ...
+    }
+  ]
+```
+
+### Level of description
+
+#### Description
+
+Can be used inside [Complex subject](#complex-subject) to specify what the subject metadata are describing. Important in cases where the same metadata fields have to be used on different description levels (ie dimensions - of the photography vs dimensions of the instrument depicted on the photography -, creation date, etc).
+
+Currently 2 values are possible:
+
+* Digitized object - the metadata are describing the physical object which was digitized, eg an old photography
+* Represented object - the metadata are describing the content of the digital (or digitized) object, eg an instrument depicted on the photography
+
+#### JSON-LD example
+
+```json
+  "phaidra:levelOfDescription": [ 
+    {
+      "@type": "skos:Concept",
+      "skos:prefLabel": [
+        {
+          "@value": "Digitized object",
+          "@language": "eng"
+        },
+        {
+          "@value": "Digitalisiertes Objekt",
+          "@language": "deu"
+        }
+      ],
+      "skos:exactMatch": [
+        "https://pid.phaidra.org/vocabulary/XXX-XXX1 (TBD)"
+      ]
     }
   ]
 ```

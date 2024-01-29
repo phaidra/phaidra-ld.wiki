@@ -1091,6 +1091,10 @@ Additional rights statement.
 ```json
   "dce:rights": [
     {
+      "@value": "© The Author(s) 2023",
+      "@language": "eng"
+    },
+    {
       "@value": "You may find additional information about the copyright status of the Item on the website of the organization that has made the Item available.",
       "@language": "eng"
     }

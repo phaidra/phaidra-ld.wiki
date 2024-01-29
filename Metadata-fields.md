@@ -902,8 +902,8 @@ Can be used inside [Complex subject](#complex-subject) to specify what the subje
 
 Currently 2 values are possible:
 
-* Digitized object - the metadata are describing the physical object which was digitized, eg an old photography
-* Represented object - the metadata are describing the content of the digital (or digitized) object, eg an instrument depicted on the photography
+* [Digitized object](https://pid.phaidra.org/vocabulary/HQ7N-3Q2W) - the metadata are describing the physical object which was digitized, eg an old photography
+* [Represented object](https://pid.phaidra.org/vocabulary/TG30-5EM3) - the metadata are describing the content of the digital (or digitized) object, eg an instrument depicted on the photography
 
 #### JSON-LD example
 
@@ -922,7 +922,7 @@ Currently 2 values are possible:
         }
       ],
       "skos:exactMatch": [
-        "https://pid.phaidra.org/vocabulary/XXX-XXX1 (TBD)"
+        "https://pid.phaidra.org/vocabulary/HQ7N-3Q2W"
       ]
     }
   ]

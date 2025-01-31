@@ -399,7 +399,7 @@ Now, in JSON-LD syntax:
 ## Interesting Resources
 
 * **GLAM flavoured semantic web list**: https://github.com/ncarboni/GLAM-Semantic-Web
-* **Awesome Ontologies for Digital Humanities**: https://github.com/albertmeronyo/awesome-humanities-ontologies
+* **Awesome Ontologies for Digital Humanities**: https://github.com/CLARIAH/awesome-humanities-ontologies
                         
               
                  
